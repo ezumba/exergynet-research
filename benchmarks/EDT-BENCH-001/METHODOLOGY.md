@@ -51,7 +51,7 @@ ExergyNet's xLMP Semantic Router retrieves at turn level, with per-turn BM25 ind
 - **Retrieval granularity:** Turn-level (user and assistant turns indexed separately)
 - **Retrieval algorithm:** VMN (Vanguard Memory Node) turn-level BM25
 - **Top-k:** 10 turns per question
-- **Context window:** Bounded (900 character per indexed turn at ingest; retrieval returns top-10 turn chunks)
+- **Context window:** Bounded per-turn recall window at retrieval; top-10 turn chunks returned
 - **Mean tokens/query (provider-reported):** 2,456
 - **Total tokens (provider-reported):** 1,227,949 across 500 questions
 - **Indexed content:** Both user and assistant conversational content

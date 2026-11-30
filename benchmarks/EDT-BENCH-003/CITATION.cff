@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference EDT-BENCH-003-GBENCH, please cite this benchmark report."
+title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
+authors:
+  - name: "EDT INC"
+    email: "ai@exergynet.org"
+date-released: "2026-11-29"
+url: "https://exergynet.org/research-edt-bench-003.html"
+repository-code: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-003"
+keywords:
+  - ExergyNet
+  - LongMemEval
+  - gBench
+  - context efficiency
+  - persistent memory
+  - xLMP

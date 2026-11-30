@@ -1,0 +1,71 @@
+{
+  "schema": "EDT_BENCH_003_PUBLIC_EVALUATION_CONFIG_V2",
+  "benchmark_id": "EDT-BENCH-003-GBENCH",
+  "published_date": "2026-11-29",
+  "dataset": {
+    "name": "LongMemEval-S",
+    "n_questions": 500,
+    "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "oracle_sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+    "categories": {
+      "knowledge-update": 78,
+      "multi-session": 133,
+      "single-session-assistant": 56,
+      "single-session-preference": 30,
+      "single-session-user": 70,
+      "temporal-reasoning": 133
+    }
+  },
+  "packages": {
+    "exergynet": "0.1.0",
+    "exergynet_gbench": "0.1.0",
+    "gbench": "0.5.0.post1",
+    "vanguard_memory_node": "2.1.2",
+    "rank_bm25": "0.2.2"
+  },
+  "arms": {
+    "conventional": {
+      "arm_id": "conventional_bm25_top5",
+      "description": "Session-level BM25Okapi (k1=1.5, b=0.75) indexing both user and assistant turns, retrieving top-5 sessions ordered chronologically."
+    },
+    "xlmp": {
+      "arm_id": "exergynet_xlmp",
+      "description": "The governed experimental arm uses ExergyNet's published persistent-context integration to prepare question-specific context, followed by inference through the same Vanguard Pro serving interface used by the conventional comparison arm.",
+      "published_package": "@lnes/vanguard-memory-node@2.1.2"
+    },
+    "oracle": {
+      "arm_id": "oracle_reference",
+      "description": "Official LongMemEval-Oracle benchmark evidence sessions only (reference ceiling, not conventional production RAG)."
+    }
+  },
+  "generation": {
+    "model": "vanguard-pro",
+    "underlying_model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+    "effective_context_capacity": 32768,
+    "endpoint": "https://portal.exergynet.org/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 512,
+    "stream": false,
+    "concurrency": 2,
+    "max_retries": 3,
+    "batch_size_questions": 25,
+    "interleaving_order": "cyclic_rotation_per_question_index"
+  },
+  "scoring": {
+    "judge_model": "vanguard-ultra",
+    "judge_underlying_model": "Qwen/Qwen2.5-32B-Instruct-AWQ",
+    "judge_temperature": 0.0,
+    "judge_max_tokens": 16,
+    "judge_blinded": true,
+    "judge_shuffle_seed": 20261129,
+    "templates": "LongMemEval official get_anscheck_prompt",
+    "stratified_audit_questions": 60
+  },
+  "statistics": {
+    "primary_paired_test": "exact_two_tailed_mcnemar",
+    "ci_level": 0.95,
+    "exploratory_non_inferiority_margin_pp": -3.0,
+    "token_reduction_formula": "1 - (xlmp_input_tokens / conventional_input_tokens)",
+    "cost_per_correct_formula": "total_attributed_evaluation_cost / number_of_correct_answers"
+  }
+}

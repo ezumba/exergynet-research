@@ -3,8 +3,46 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-29",
   "publications": [
+    {
+      "id": "EDT-BENCH-003",
+      "type": "benchmark_report",
+      "title": "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench",
+      "date": "2026-11-29",
+      "status": "PUBLISHED",
+      "authorization_date": "2026-11-29",
+      "doi": null,
+      "doi_pending": false,
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench",
+      "path": "benchmarks/EDT-BENCH-003/",
+      "report_file": "benchmarks/EDT-BENCH-003/EDT_BENCH_003_PUBLIC_REPORT.md",
+      "validator_checks": "60/60 PASS",
+      "arm_b_attribution": "The governed experimental arm uses ExergyNet's published persistent-context integration to prepare question-specific context, followed by inference through the same Vanguard Pro serving interface used by the conventional comparison arm.",
+      "website_url": "https://exergynet.org/research-edt-bench-003.html",
+      "key_results": {
+        "model": "vanguard-pro (Qwen/Qwen2.5-14B-Instruct-AWQ)",
+        "judge": "vanguard-ultra (Qwen/Qwen2.5-32B-Instruct-AWQ, blinded)",
+        "framework": "gbench==0.5.0.post1",
+        "xlmp_accuracy": "59.80% (299/500)",
+        "conventional_accuracy": "57.80% (289/500)",
+        "oracle_accuracy": "69.20% (346/500)",
+        "mcnemar_xlmp_vs_conventional_p": 0.377584,
+        "token_reduction_vs_bm25": "88.06%",
+        "median_latency_reduction_vs_bm25": "72.27%",
+        "cost_per_correct_reduction_vs_bm25": "87.63%",
+        "mean_tokens_per_query_xlmp": 1716.2,
+        "n_questions": 500,
+        "benchmark": "LongMemEval-S"
+      },
+      "citation": {
+        "authors": ["EDT INC"],
+        "year": 2026,
+        "venue": "ExergyNet Research",
+        "arxiv": null,
+        "bibtex_key": "EDT-BENCH-003"
+      }
+    },
     {
       "id": "EDT-BENCH-001",
       "type": "benchmark_report",

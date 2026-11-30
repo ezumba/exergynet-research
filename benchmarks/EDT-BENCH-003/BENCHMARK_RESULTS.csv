@@ -1,0 +1,4 @@
+arm,evaluated_questions,correct_answers,accuracy_pct,mean_prompt_tokens,total_prompt_tokens,total_output_tokens,prompt_tokens_per_correct,median_e2e_latency_ms,p95_e2e_latency_ms,mean_one_time_ingest_ms,attributed_cost_usd,cost_per_correct_usd,failed_requests
+conventional,500,289,57.8,14372.536,7186268,21777,24865.98,16854.18,29536.249,21.764,29.093504,0.10066956,0
+xlmp,500,299,59.8,1716.188,858094,18280,2869.88,4673.025,16773.928,36468.34,3.724856,0.01245771,0
+oracle,500,346,69.2,5892.33,2946165,20638,8514.93,9477.795,23677.834,0.0,12.114868,0.03501407,0

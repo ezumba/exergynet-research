@@ -4,9 +4,26 @@ Official ExergyNet research publications, computational efficiency evaluations, 
 
 ---
 
-## Featured Benchmark: EDT-BENCH-001
+## Featured Benchmarks
 
-### ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption
+### EDT-BENCH-003 (2026-11-29): Controlled Evaluation of Model-Independent Context Delivery Through gBench
+
+Across all **500 questions** of LongMemEval-S executed through Google DeepMind's `gbench==0.5.0.post1` framework using published PyPI packages (`exergynet==0.1.0`, `exergynet-gbench==0.1.0`) on matched model `vanguard-pro` (`Qwen/Qwen2.5-14B-Instruct-AWQ`, `temperature=0.0`, cyclically interleaved arms, blinded `vanguard-ultra` judge). The governed experimental arm uses ExergyNet's published persistent-context integration to prepare question-specific context, followed by inference through the same Vanguard Pro serving interface used by the conventional comparison arm:
+
+| Evaluation Condition | Accuracy (n=500) | Mean Prompt Tokens | Median E2E Latency | Attributed Cost / Correct |
+|---|---:|---:|---:|---:|
+| Conventional BM25 (Top-5, User+Assistant) | 57.80% (289/500) | 14,372.5 | 16,854 ms | $0.10067 |
+| **ExergyNet xLMP** | **59.80% (299/500)** | **1,716.2 (-88.1%)** | **4,673 ms (-72.3%)** | **$0.01246 (-87.6%)** |
+| Evidence-Only Oracle (Reference) | 69.20% (346/500) | 5,892.3 | 9,478 ms | $0.03501 |
+
+- **Statistical qualification:** xLMP vs Conventional BM25 paired delta = `+2.00 pp` (95% CI `[-1.99, +5.99] pp`, exact two-tailed McNemar `p = 0.377584`, not statistically significant for accuracy superiority; meets exploratory `-3.0 pp` non-inferiority margin). xLMP vs Oracle = `-9.40 pp` (exact McNemar `p = 0.000032`).
+- **Full Report & Standalone Verifier:** [benchmarks/EDT-BENCH-003/README.md](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face Dataset](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) · [Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer)
+
+---
+
+### EDT-BENCH-001 (Historical Separate Campaign, 2026-11-25)
+
+#### ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption
 
 Across 500 standardized conversational memory questions, ExergyNet's xLMP Semantic Router delivered 381 correct answers while consuming 91.6% fewer provider-reported prompt tokens than the evaluated session-level BM25 baseline.
 
@@ -47,6 +64,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 
 | ID | Title | Type | Date | DOI | Links |
 |---|---|---|---|---|---|
+| EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | — | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
 | ExergyNet V5 | Memory Grows. Context Does Not Have To. | Research Paper | 2026-11-06 | [10.5281/zenodo.24021817](https://doi.org/10.5281/zenodo.24021817) | [GitHub](https://github.com/ezumba/exergynet-whitepaper) · [ExergyNet](https://exergynet.org/whitepaper.html) |
 

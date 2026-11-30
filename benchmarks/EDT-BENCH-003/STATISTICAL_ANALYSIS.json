@@ -1,0 +1,231 @@
+{
+  "schema": "EDT_BENCH_003_STATISTICAL_ANALYSIS_V1",
+  "generated_utc": "2026-11-29T21:30:42.227481+00:00",
+  "primary_xlmp_vs_conventional": {
+    "comparison": "xlmp vs conventional",
+    "arm_a": "conventional",
+    "arm_b": "xlmp",
+    "n_paired": 500,
+    "contingency_table": {
+      "both_correct_n11": 242,
+      "b_only_correct_n10": 57,
+      "a_only_correct_n01": 47,
+      "both_incorrect_n00": 154
+    },
+    "accuracy_a_pct": 57.8,
+    "accuracy_b_pct": 59.8,
+    "diff_b_minus_a_pp": 2.0,
+    "paired_95pct_ci_pp": [
+      -1.994,
+      5.994
+    ],
+    "mcnemar_chi2_cc": 0.7788,
+    "mcnemar_exact_two_tailed_p": 0.377584,
+    "statistically_significant_alpha_0_05": false,
+    "exploratory_non_inferiority_margin_pp": -3.0,
+    "meets_exploratory_non_inferiority": true,
+    "statistical_qualification": "Not statistically significant at alpha=0.05 (exact two-tailed McNemar p = 0.377584; 95% CI [-1.99, +5.99] pp). Non-significance does not prove statistical equivalence."
+  },
+  "secondary_xlmp_vs_oracle": {
+    "comparison": "xlmp vs oracle",
+    "arm_a": "oracle",
+    "arm_b": "xlmp",
+    "n_paired": 500,
+    "contingency_table": {
+      "both_correct_n11": 260,
+      "b_only_correct_n10": 39,
+      "a_only_correct_n01": 86,
+      "both_incorrect_n00": 115
+    },
+    "accuracy_a_pct": 69.2,
+    "accuracy_b_pct": 59.8,
+    "diff_b_minus_a_pp": -9.4,
+    "paired_95pct_ci_pp": [
+      -13.704,
+      -5.096
+    ],
+    "mcnemar_chi2_cc": 16.928,
+    "mcnemar_exact_two_tailed_p": 3.2e-05,
+    "statistically_significant_alpha_0_05": true,
+    "exploratory_non_inferiority_margin_pp": -3.0,
+    "meets_exploratory_non_inferiority": false,
+    "statistical_qualification": "Statistically significant difference (exact two-tailed McNemar p = 0.000032 < 0.05; 95% CI [-13.70, -5.10] pp)."
+  },
+  "reference_conventional_vs_oracle": {
+    "comparison": "conventional vs oracle",
+    "arm_a": "oracle",
+    "arm_b": "conventional",
+    "n_paired": 500,
+    "contingency_table": {
+      "both_correct_n11": 263,
+      "b_only_correct_n10": 26,
+      "a_only_correct_n01": 83,
+      "both_incorrect_n00": 128
+    },
+    "accuracy_a_pct": 69.2,
+    "accuracy_b_pct": 57.8,
+    "diff_b_minus_a_pp": -11.4,
+    "paired_95pct_ci_pp": [
+      -15.369,
+      -7.431
+    ],
+    "mcnemar_chi2_cc": 28.7706,
+    "mcnemar_exact_two_tailed_p": 0.0,
+    "statistically_significant_alpha_0_05": true,
+    "exploratory_non_inferiority_margin_pp": -3.0,
+    "meets_exploratory_non_inferiority": false,
+    "statistical_qualification": "Statistically significant difference (exact two-tailed McNemar p = 0.000000 < 0.05; 95% CI [-15.37, -7.43] pp)."
+  },
+  "by_category_xlmp_vs_conventional": {
+    "knowledge-update": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 78,
+      "contingency_table": {
+        "both_correct_n11": 61,
+        "b_only_correct_n10": 8,
+        "a_only_correct_n01": 1,
+        "both_incorrect_n00": 8
+      },
+      "accuracy_a_pct": 79.487,
+      "accuracy_b_pct": 88.462,
+      "diff_b_minus_a_pp": 8.974,
+      "paired_95pct_ci_pp": [
+        1.704,
+        16.245
+      ],
+      "mcnemar_chi2_cc": 4.0,
+      "mcnemar_exact_two_tailed_p": 0.039062,
+      "statistically_significant_alpha_0_05": true,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": true,
+      "statistical_qualification": "Statistically significant difference (exact two-tailed McNemar p = 0.039062 < 0.05; 95% CI [+1.70, +16.24] pp)."
+    },
+    "multi-session": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 133,
+      "contingency_table": {
+        "both_correct_n11": 35,
+        "b_only_correct_n10": 19,
+        "a_only_correct_n01": 15,
+        "both_incorrect_n00": 64
+      },
+      "accuracy_a_pct": 37.594,
+      "accuracy_b_pct": 40.602,
+      "diff_b_minus_a_pp": 3.008,
+      "paired_95pct_ci_pp": [
+        -5.57,
+        11.585
+      ],
+      "mcnemar_chi2_cc": 0.2647,
+      "mcnemar_exact_two_tailed_p": 0.607591,
+      "statistically_significant_alpha_0_05": false,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": false,
+      "statistical_qualification": "Not statistically significant at alpha=0.05 (exact two-tailed McNemar p = 0.607591; 95% CI [-5.57, +11.59] pp). Non-significance does not prove statistical equivalence."
+    },
+    "single-session-assistant": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 56,
+      "contingency_table": {
+        "both_correct_n11": 39,
+        "b_only_correct_n10": 0,
+        "a_only_correct_n01": 15,
+        "both_incorrect_n00": 2
+      },
+      "accuracy_a_pct": 96.429,
+      "accuracy_b_pct": 69.643,
+      "diff_b_minus_a_pp": -26.786,
+      "paired_95pct_ci_pp": [
+        -38.384,
+        -15.187
+      ],
+      "mcnemar_chi2_cc": 13.0667,
+      "mcnemar_exact_two_tailed_p": 6.1e-05,
+      "statistically_significant_alpha_0_05": true,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": false,
+      "statistical_qualification": "Statistically significant difference (exact two-tailed McNemar p = 0.000061 < 0.05; 95% CI [-38.38, -15.19] pp)."
+    },
+    "single-session-preference": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 30,
+      "contingency_table": {
+        "both_correct_n11": 3,
+        "b_only_correct_n10": 4,
+        "a_only_correct_n01": 2,
+        "both_incorrect_n00": 21
+      },
+      "accuracy_a_pct": 16.667,
+      "accuracy_b_pct": 23.333,
+      "diff_b_minus_a_pp": 6.667,
+      "paired_95pct_ci_pp": [
+        -9.158,
+        22.491
+      ],
+      "mcnemar_chi2_cc": 0.1667,
+      "mcnemar_exact_two_tailed_p": 0.6875,
+      "statistically_significant_alpha_0_05": false,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": false,
+      "statistical_qualification": "Not statistically significant at alpha=0.05 (exact two-tailed McNemar p = 0.687500; 95% CI [-9.16, +22.49] pp). Non-significance does not prove statistical equivalence."
+    },
+    "single-session-user": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 70,
+      "contingency_table": {
+        "both_correct_n11": 62,
+        "b_only_correct_n10": 2,
+        "a_only_correct_n01": 4,
+        "both_incorrect_n00": 2
+      },
+      "accuracy_a_pct": 94.286,
+      "accuracy_b_pct": 91.429,
+      "diff_b_minus_a_pp": -2.857,
+      "paired_95pct_ci_pp": [
+        -9.683,
+        3.969
+      ],
+      "mcnemar_chi2_cc": 0.1667,
+      "mcnemar_exact_two_tailed_p": 0.6875,
+      "statistically_significant_alpha_0_05": false,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": false,
+      "statistical_qualification": "Not statistically significant at alpha=0.05 (exact two-tailed McNemar p = 0.687500; 95% CI [-9.68, +3.97] pp). Non-significance does not prove statistical equivalence."
+    },
+    "temporal-reasoning": {
+      "comparison": "xlmp vs conventional",
+      "arm_a": "conventional",
+      "arm_b": "xlmp",
+      "n_paired": 133,
+      "contingency_table": {
+        "both_correct_n11": 42,
+        "b_only_correct_n10": 24,
+        "a_only_correct_n01": 10,
+        "both_incorrect_n00": 57
+      },
+      "accuracy_a_pct": 39.098,
+      "accuracy_b_pct": 49.624,
+      "diff_b_minus_a_pp": 10.526,
+      "paired_95pct_ci_pp": [
+        2.122,
+        18.931
+      ],
+      "mcnemar_chi2_cc": 4.9706,
+      "mcnemar_exact_two_tailed_p": 0.024307,
+      "statistically_significant_alpha_0_05": true,
+      "exploratory_non_inferiority_margin_pp": -3.0,
+      "meets_exploratory_non_inferiority": true,
+      "statistical_qualification": "Statistically significant difference (exact two-tailed McNemar p = 0.024307 < 0.05; 95% CI [+2.12, +18.93] pp)."
+    }
+  }
+}

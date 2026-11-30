@@ -1,12 +1,21 @@
 cff-version: 1.2.0
 message: "If you reference EDT-BENCH-003-GBENCH, please cite this benchmark report."
 title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
+version: "1.0.0"
+doi: "10.5281/zenodo.24685204"
 authors:
   - name: "EDT INC"
     email: "ai@exergynet.org"
-date-released: "2026-11-29"
+date-released: "2026-11-30"
 url: "https://exergynet.org/research-edt-bench-003.html"
 repository-code: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-003"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24685204"
+    description: "Zenodo Version 1.0.0 DOI for EDT-BENCH-003-GBENCH"
+  - type: doi
+    value: "10.5281/zenodo.24685203"
+    description: "Zenodo Concept DOI for EDT-BENCH-003-GBENCH"
 keywords:
   - ExergyNet
   - LongMemEval

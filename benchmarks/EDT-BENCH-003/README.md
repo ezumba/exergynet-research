@@ -2,7 +2,8 @@
 
 **ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench**
 
-- **Date:** `2026-11-29`
+- **Date:** `2026-11-29` (Zenodo archival deposit `2026-11-30`)
+- **Permanent DOI:** [`10.5281/zenodo.24685204`](https://doi.org/10.5281/zenodo.24685204) (Concept DOI: `10.5281/zenodo.24685203`)
 - **Publisher:** EDT INC (`ai@exergynet.org`)
 - **Evaluation Framework:** Google DeepMind `gbench==0.5.0.post1` via published `exergynet==0.1.0` & `exergynet-gbench==0.1.0`
 - **Dataset:** LongMemEval-S (`n = 500`, MIT License)
@@ -28,6 +29,7 @@
 
 ## Public Links
 
+- Permanent Zenodo Archival Deposit: https://doi.org/10.5281/zenodo.24685204
 - Full Report: [EDT_BENCH_003_PUBLIC_REPORT.md](EDT_BENCH_003_PUBLIC_REPORT.md)
 - Public Methodology: [METHODOLOGY.md](METHODOLOGY.md)
 - ExergyNet Research Portal: https://exergynet.org/research-edt-bench-003.html

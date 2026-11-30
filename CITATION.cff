@@ -1,16 +1,15 @@
 cff-version: 1.2.0
-message: "To cite the benchmark report contained in this repository, use the preferred-citation below. To cite the repository itself, use the repository-level metadata."
+message: "To cite the latest benchmark report contained in this repository (EDT-BENCH-003), use the preferred-citation below. Historical EDT-BENCH-001 (doi: 10.5281/zenodo.24544305) and ExergyNet V5 (doi: 10.5281/zenodo.24021817) are preserved independently."
 title: "ExergyNet Research"
 type: dataset
-date-released: "2026-11-25"
+date-released: "2026-11-30"
 url: "https://exergynet.org/research.html"
 repository-code: "https://github.com/ezumba/exergynet-research"
 abstract: >-
   Official ExergyNet research publications, computational efficiency evaluations,
   benchmark results and approved reproducibility materials. Published by EDT INC.
-  Includes EDT-BENCH-001: a LongMemEval-S evaluation of ExergyNet's xLMP
-  Semantic Router demonstrating 76.2% accuracy with 91.6% lower context
-  consumption versus session-level BM25 (doi: 10.5281/zenodo.24544305).
+  Includes EDT-BENCH-003 (controlled matched-model LongMemEval-S gBench evaluation,
+  doi: 10.5281/zenodo.24685204) and historical EDT-BENCH-001 (doi: 10.5281/zenodo.24544305).
 authors:
   - name: "EDT INC"
     website: "https://exergynet.org"
@@ -20,21 +19,40 @@ keywords:
   - conversational AI
   - context efficiency
   - LongMemEval
+  - gBench
   - benchmark
 license-url: "https://github.com/ezumba/exergynet-research/blob/main/LICENSE-STATUS.md"
 preferred-citation:
   type: report
-  title: "ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption"
+  title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
   authors:
     - name: "EDT INC"
       website: "https://exergynet.org"
       email: "ai@exergynet.org"
   year: 2026
   version: "1.0.0"
-  doi: 10.5281/zenodo.24544305
-  url: "https://exergynet.org/research-edt-bench-001.html"
-  repository-code: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-001"
+  doi: "10.5281/zenodo.24685204"
+  url: "https://exergynet.org/research-edt-bench-003.html"
+  repository-code: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-003"
   identifiers:
     - type: doi
-      value: "10.5281/zenodo.24544305"
-      description: "Zenodo DOI for EDT-BENCH-001 benchmark report"
+      value: "10.5281/zenodo.24685204"
+      description: "Zenodo Version 1.0.0 DOI for EDT-BENCH-003-GBENCH"
+    - type: doi
+      value: "10.5281/zenodo.24685203"
+      description: "Zenodo Concept DOI for EDT-BENCH-003-GBENCH"
+references:
+  - type: report
+    title: "ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption (EDT-BENCH-001)"
+    authors:
+      - name: "EDT INC"
+    year: 2026
+    doi: "10.5281/zenodo.24544305"
+    url: "https://exergynet.org/research-edt-bench-001.html"
+  - type: report
+    title: "Memory Grows. Context Does Not Have To. (ExergyNet V5)"
+    authors:
+      - name: "EDT INC"
+    year: 2026
+    doi: "10.5281/zenodo.24021817"
+    url: "https://exergynet.org/whitepaper.html"

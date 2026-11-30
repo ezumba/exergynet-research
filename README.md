@@ -17,7 +17,7 @@ Across all **500 questions** of LongMemEval-S executed through Google DeepMind's
 | Evidence-Only Oracle (Reference) | 69.20% (346/500) | 5,892.3 | 9,478 ms | $0.03501 |
 
 - **Statistical qualification:** xLMP vs Conventional BM25 paired delta = `+2.00 pp` (95% CI `[-1.99, +5.99] pp`, exact two-tailed McNemar `p = 0.377584`, not statistically significant for accuracy superiority; meets exploratory `-3.0 pp` non-inferiority margin). xLMP vs Oracle = `-9.40 pp` (exact McNemar `p = 0.000032`).
-- **Full Report & Standalone Verifier:** [benchmarks/EDT-BENCH-003/README.md](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face Dataset](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) · [Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer)
+- **Full Report & Standalone Verifier:** [benchmarks/EDT-BENCH-003/README.md](benchmarks/EDT-BENCH-003/README.md) · [DOI: 10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face Dataset](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) · [Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer)
 
 ---
 
@@ -64,7 +64,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 
 | ID | Title | Type | Date | DOI | Links |
 |---|---|---|---|---|---|
-| EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | — | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
+| EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
 | ExergyNet V5 | Memory Grows. Context Does Not Have To. | Research Paper | 2026-11-06 | [10.5281/zenodo.24021817](https://doi.org/10.5281/zenodo.24021817) | [GitHub](https://github.com/ezumba/exergynet-whitepaper) · [ExergyNet](https://exergynet.org/whitepaper.html) |
 

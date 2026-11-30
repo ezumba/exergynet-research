@@ -3,7 +3,7 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "publications": [
     {
       "id": "EDT-BENCH-003",
@@ -12,8 +12,12 @@
       "date": "2026-11-29",
       "status": "PUBLISHED",
       "authorization_date": "2026-11-29",
-      "doi": null,
+      "doi": "10.5281/zenodo.24685204",
+      "concept_doi": "10.5281/zenodo.24685203",
       "doi_pending": false,
+      "doi_registrar": "Zenodo",
+      "doi_url": "https://doi.org/10.5281/zenodo.24685204",
+      "zenodo_url": "https://zenodo.org/records/24685204",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench",
       "path": "benchmarks/EDT-BENCH-003/",
       "report_file": "benchmarks/EDT-BENCH-003/EDT_BENCH_003_PUBLIC_REPORT.md",

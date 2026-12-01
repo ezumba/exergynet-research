@@ -4,6 +4,18 @@ Official ExergyNet research publications, computational efficiency evaluations, 
 
 ---
 
+## Foundational Research Papers
+
+### CDCP-2026 (2026-12-01): The Computational Demand Control Plane — Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence
+
+*Author: Seven Ezumba ([ORCID: 0009-0008-4212-1739](https://orcid.org/0009-0008-4212-1739)) · ExergyNet Research / EDT INC · License: CC BY 4.0*
+
+Introduces the **Computational Demand Control Plane (CDCP)**, establishing computational demand as an independently governed multidimensional variable $\mathcal{N}_q = (\pi^*, \mathbf{W}^*)$ upstream of placement and hardware execution. Formalizes computational surplus $\Sigma_J(q, \pi) = J(\pi) - J^*(q) \geq 0$ with non-overlapping six-component lifecycle accounting, generalized baseline selection-cost admissibility, policy-conditioned context sufficiency frontiers ($\mathcal{K}_q$), rational metareasoning, and First/Second Law thermodynamic boundaries across Type-I dissipative and prospective Type-II substrates, grounded in published empirical records (`EDT-BENCH-003-GBENCH`, `EDT-BENCH-001`, and `ExergyNet V5`).
+
+- **Preprint, Figures & BibTeX:** [publications/CDCP-2026/README.md](publications/CDCP-2026/README.md) · [PDF](publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf) · [DOI: 10.5281/zenodo.24728558](https://doi.org/10.5281/zenodo.24728558) · [ExergyNet](https://exergynet.org/research-cdcp.html)
+
+---
+
 ## Featured Benchmarks
 
 ### EDT-BENCH-003 (2026-11-29): Controlled Evaluation of Model-Independent Context Delivery Through gBench
@@ -64,6 +76,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 
 | ID | Title | Type | Date | DOI | Links |
 |---|---|---|---|---|---|
+| CDCP-2026 | The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence | Scientific Preprint | 2026-12-01 | [10.5281/zenodo.24728558](https://doi.org/10.5281/zenodo.24728558) | [Preprint](publications/CDCP-2026/README.md) · [PDF](publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf) · [ExergyNet](https://exergynet.org/research-cdcp.html) |
 | EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
 | ExergyNet V5 | Memory Grows. Context Does Not Have To. | Research Paper | 2026-11-06 | [10.5281/zenodo.24021817](https://doi.org/10.5281/zenodo.24021817) | [GitHub](https://github.com/ezumba/exergynet-whitepaper) · [ExergyNet](https://exergynet.org/whitepaper.html) |
@@ -79,18 +92,10 @@ exergynet-research/
 ├── LICENSE-STATUS.md                   Publication license terms
 ├── publication-index.json              Machine-readable publication index
 ├── publications/
-│   └── exergynet-v5/                   ExergyNet V5 Whitepaper reference
+│   └── CDCP-2026/                      Computational Demand Control Plane preprint (CC BY 4.0)
 └── benchmarks/
-    └── EDT-BENCH-001/                  LongMemEval-S benchmark
-        ├── README.md                   Benchmark overview
-        ├── EDT_BENCH_001_FINAL_REPORT.md  Full technical report
-        ├── BENCHMARK_RESULTS.csv       Machine-readable results
-        ├── BENCHMARK_RESULTS.json      Structured results data
-        ├── METHODOLOGY.md              Methodology documentation
-        ├── PUBLIC_REPRODUCIBILITY_MANIFEST.json
-        ├── CITATION.cff                How to cite EDT-BENCH-001
-        ├── SHA256SUMS.txt              Artifact integrity
-        └── figures/                   Research visualizations
+    ├── EDT-BENCH-003/                  Controlled LongMemEval-S gBench evaluation
+    └── EDT-BENCH-001/                  Historical LongMemEval-S benchmark
 ```
 
 ---

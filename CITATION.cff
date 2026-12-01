@@ -1,58 +1,74 @@
 cff-version: 1.2.0
-message: "To cite the latest benchmark report contained in this repository (EDT-BENCH-003), use the preferred-citation below. Historical EDT-BENCH-001 (doi: 10.5281/zenodo.24544305) and ExergyNet V5 (doi: 10.5281/zenodo.24021817) are preserved independently."
+message: "To cite the foundational Computational Demand Control Plane preprint in this repository, use the preferred-citation below. Benchmark deposits EDT-BENCH-003 (doi: 10.5281/zenodo.24685204), EDT-BENCH-001 (doi: 10.5281/zenodo.24544305), and ExergyNet V5 (doi: 10.5281/zenodo.24021817) are preserved independently."
 title: "ExergyNet Research"
 type: dataset
-date-released: "2026-11-30"
+date-released: "2026-12-01"
 url: "https://exergynet.org/research.html"
 repository-code: "https://github.com/ezumba/exergynet-research"
 abstract: >-
-  Official ExergyNet research publications, computational efficiency evaluations,
-  benchmark results and approved reproducibility materials. Published by EDT INC.
-  Includes EDT-BENCH-003 (controlled matched-model LongMemEval-S gBench evaluation,
-  doi: 10.5281/zenodo.24685204) and historical EDT-BENCH-001 (doi: 10.5281/zenodo.24544305).
+  Official ExergyNet research publications, computational necessity formalisms,
+  computational efficiency evaluations, benchmark results, and approved reproducibility
+  materials. Published by ExergyNet Research / EDT INC. Includes CDCP-2026
+  (The Computational Demand Control Plane, doi: 10.5281/zenodo.24728558),
+  EDT-BENCH-003 (doi: 10.5281/zenodo.24685204), EDT-BENCH-001 (doi: 10.5281/zenodo.24544305),
+  and ExergyNet V5 (doi: 10.5281/zenodo.24021817).
 authors:
   - name: "EDT INC"
     website: "https://exergynet.org"
     email: "ai@exergynet.org"
 keywords:
+  - Computational Demand Control Plane
+  - computational necessity
+  - computational surplus
   - persistent memory
-  - conversational AI
   - context efficiency
   - LongMemEval
   - gBench
-  - benchmark
 license-url: "https://github.com/ezumba/exergynet-research/blob/main/LICENSE-STATUS.md"
 preferred-citation:
-  type: report
-  title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
+  type: article
+  title: "The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence"
   authors:
-    - name: "EDT INC"
-      website: "https://exergynet.org"
-      email: "ai@exergynet.org"
+    - family-names: "Ezumba"
+      given-names: "Seven"
+      affiliation: "ExergyNet Research / EDT INC"
+      orcid: "https://orcid.org/0009-0008-4212-1739"
   year: 2026
   version: "1.0.0"
-  doi: "10.5281/zenodo.24685204"
-  url: "https://exergynet.org/research-edt-bench-003.html"
-  repository-code: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-003"
+  license: "CC-BY-4.0"
+  doi: "10.5281/zenodo.24728558"
+  url: "https://exergynet.org/research-cdcp.html"
+  repository-code: "https://github.com/ezumba/exergynet-research/tree/main/publications/CDCP-2026"
   identifiers:
     - type: doi
-      value: "10.5281/zenodo.24685204"
-      description: "Zenodo Version 1.0.0 DOI for EDT-BENCH-003-GBENCH"
+      value: "10.5281/zenodo.24728558"
+      description: "Zenodo Version 1.0.0 DOI for CDCP-2026"
     - type: doi
-      value: "10.5281/zenodo.24685203"
-      description: "Zenodo Concept DOI for EDT-BENCH-003-GBENCH"
+      value: "10.5281/zenodo.24728557"
+      description: "Zenodo Concept DOI for CDCP-2026"
 references:
   - type: report
-    title: "ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption (EDT-BENCH-001)"
+    title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
     authors:
       - name: "EDT INC"
     year: 2026
+    doi: "10.5281/zenodo.24685204"
+    url: "https://exergynet.org/research-edt-bench-003.html"
+  - type: report
+    title: "ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption (EDT-BENCH-001)"
+    authors:
+      - family-names: "Ezumba"
+        given-names: "Seven"
+    year: 2026
     doi: "10.5281/zenodo.24544305"
     url: "https://exergynet.org/research-edt-bench-001.html"
-  - type: report
+  - type: article
     title: "Memory Grows. Context Does Not Have To. (ExergyNet V5)"
     authors:
-      - name: "EDT INC"
+      - family-names: "Ezumba"
+        given-names: "Seven"
+      - family-names: "Bontu"
+        given-names: "Veena"
     year: 2026
     doi: "10.5281/zenodo.24021817"
     url: "https://exergynet.org/whitepaper.html"

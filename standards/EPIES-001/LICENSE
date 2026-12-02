@@ -1,0 +1,5 @@
+Dual Licensing for EPIES-001-v1.1-RC1 Public Evaluation Infrastructure:
+- Code, Validator (epies_verify.py), JSON Schema, and Runners: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+- Specification, Reports, and Documentation: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+- Third-Party Benchmark Dataset Reference: LongMemEval (Wu et al., 2024) is MIT Licensed (https://github.com/xiaowu0162/LongMemEval)
+- ExergyNet proprietary runtime internals are NOT licensed under open-source terms.

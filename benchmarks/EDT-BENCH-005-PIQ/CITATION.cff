@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use the EPIES-001-v1.1-RC1 evaluation standard, validator, or EDT-BENCH-005-PIQ benchmark evidence, please cite this publication."
+title: "ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard"
+version: "EPIES-001-v1.1-RC1"
+date-released: "2026-12-02"
+license: "CC-BY-4.0"
+url: "https://exergynet.org/research-edt-bench-005-piq.html"
+repository-code: "https://github.com/ezumba/exergynet-research/tree/main/standards/EPIES-001"
+authors:
+  - name: "EDT INC"
+    website: "https://exergynet.org"
+    email: "ai@exergynet.org"
+keywords:
+  - ExergyNet
+  - EPIES-001
+  - persistent intelligence
+  - persistent memory
+  - LongMemEval-S
+  - benchmark standard
+  - computational productivity
+  - symmetrical lifecycle accounting
+references:
+  - type: report
+    title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
+    authors:
+      - name: "EDT INC"
+    year: 2026
+    doi: "10.5281/zenodo.24685204"
+  - type: report
+    title: "ExergyNet Achieves 76.2% Accuracy on LongMemEval-S with 91.6% Lower Context Consumption (EDT-BENCH-001)"
+    authors:
+      - family-names: "Ezumba"
+        given-names: "Seven"
+    year: 2026
+    doi: "10.5281/zenodo.24544305"
+  - type: article
+    title: "Memory Grows. Context Does Not Have To. (ExergyNet V5)"
+    authors:
+      - family-names: "Ezumba"
+        given-names: "Seven"
+      - family-names: "Bontu"
+        given-names: "Veena"
+    year: 2026
+    doi: "10.5281/zenodo.24021817"
+  - type: article
+    title: "The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence"
+    authors:
+      - family-names: "Ezumba"
+        given-names: "Seven"
+    year: 2026
+    doi: "10.5281/zenodo.24728558"

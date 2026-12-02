@@ -1,0 +1,9 @@
+{
+  "n": 60,
+  "correct": 29,
+  "wilson_95_ci_pct": [
+    36.36,
+    60.51
+  ],
+  "paired_comparisons": []
+}

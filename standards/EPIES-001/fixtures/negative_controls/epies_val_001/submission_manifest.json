@@ -1,0 +1,18 @@
+{
+  "standard_version": "EPIES-001-v1.0",
+  "campaign_id": "placeholder_campaign",
+  "submission_utc": "not-a-timestamp",
+  "track": "TRACK_A_CONTROLLED",
+  "dataset": "placeholder_dataset",
+  "dataset_sha256": "not_a_sha256",
+  "arm_id": "placeholder_arm",
+  "implementation_type": "UNSUPPORTED_CUSTOM_TYPE",
+  "answer_model": "placeholder_model",
+  "judge_model": "placeholder_judge",
+  "metrics": {
+    "n": 500,
+    "correct": 500,
+    "accuracy_pct": 100.0
+  },
+  "artifacts_sha256": {}
+}

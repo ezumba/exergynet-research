@@ -16,7 +16,25 @@ Introduces the **Computational Demand Control Plane (CDCP)**, establishing compu
 
 ---
 
-## Featured Benchmarks
+## Featured Benchmarks & Evaluation Standards
+
+### EDT-BENCH-005-PIQ & EPIES-001-v1.1-RC1 (2026-12-02): Competitive Memory Architecture Evaluation and Open Candidate Standard
+
+Controlled matched-model evaluation across all **500 questions** of LongMemEval-S comparing ExergyNet `xLMP RC v2` against conventional baselines and open-source self-hosted persistent memory libraries, paired with the hardened **`EPIES-001-v1.1-RC1`** candidate evaluation standard, Draft 2020-12 JSON Schema, and independent evidence validator (`20/20` qualification tests PASS):
+
+| Architecture (LongMemEval-S, Full n=500) | Model | Correct / 500 | Accuracy | Mean Prompt Tok | Ingest API ($) | Lifecycle / Correct ($) |
+|---|---|---:|---:|---:|---:|---:|
+| **ExergyNet xLMP RC v2** | `gemini-4-argon` | **404/500** | **80.80%** | 2,697.4 | $0.0000 | $0.015369 |
+| BM25 Top-5 Baseline | `gemini-3.8-flash` | 403/500 | 80.60% | 14,782.5 | $0.0000 | $0.014028 |
+| **ExergyNet xLMP RC v2** | `gemini-3.8-flash` | **394/500** | **78.80%** | **2,673.3 (-81.9%)** | $0.0000 | **$0.002879 (-79.5%)** |
+| **ExergyNet xLMP RC v2** | `gemini-3.5-flash-lite` | **339/500** | **67.80%** | **2,673.3** | $0.0000 | **$0.001466** |
+| EverMemOS OSS (`806ad055`) | `gemini-3.5-flash-lite` | 306/500 | 61.20% | 3,267.6 | $43.4720 | $0.145916 |
+| Hindsight OSS (`v1.3.0`, 18/500 failures) | `gemini-3.5-flash-lite` | 274/500 | 54.80% | 4,310.4 | $51.2266 | $0.193015 |
+
+- **Statistical & Integrity Disclosures:** ExergyNet vs EverMemOS OSS (`n=500`, matched `gemini-3.5-flash-lite`): `+6.60 pp` (paired bootstrap 95% CI `[+2.00, +11.20] pp`, exact McNemar `p = 0.00683`, Holm-adjusted `p = 0.04781`). Matched `gemini-3.8-flash` vs BM25 Top-5: `-81.92%` prompt tokens, `-80.18%` generation cost per correct answer (`5.05x` correct answers/dollar), observed accuracy delta `-1.80 pp` (`95% CI [-5.0, +1.4] pp`, McNemar `p = 0.3284`; non-inferiority at `-3.00 pp` NOT statistically established). Bounded OSS subsets reported separately: MemOS OSS `62/100 (62.00%)`, Mem0 OSS `55/100 (55.00%)`, Graphiti OSS `17/50 (34.00%)`. Open-source self-hosted configurations are strictly distinguished from hosted commercial SaaS platforms.
+- **Standard, Validator & Report:** [standards/EPIES-001/README.md](standards/EPIES-001/README.md) · [benchmarks/EDT-BENCH-005-PIQ/README.md](benchmarks/EDT-BENCH-005-PIQ/README.md) · [ExergyNet Report](https://exergynet.org/research-edt-bench-005-piq.html) · [Developer Onboarding](https://exergynet.org/epies-001-onboarding.html) · [Hugging Face Dataset](https://huggingface.co/datasets/ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ) · [Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer) · PyPI `pip install exergynet-gbench==0.2.0` (`exergynet-epies`)
+
+---
 
 ### EDT-BENCH-003 (2026-11-29): Controlled Evaluation of Model-Independent Context Delivery Through gBench
 
@@ -76,6 +94,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 
 | ID | Title | Type | Date | DOI | Links |
 |---|---|---|---|---|---|
+| EDT-BENCH-005-PIQ / EPIES-001-v1.1-RC1 | ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard | Benchmark & Standard | 2026-12-02 | Pending Zenodo minting (package sealed) | [Standard & Validator](standards/EPIES-001/README.md) · [Report](benchmarks/EDT-BENCH-005-PIQ/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-005-piq.html) · [Hugging Face](https://huggingface.co/datasets/ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ) |
 | CDCP-2026 | The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence | Scientific Preprint | 2026-12-01 | [10.5281/zenodo.24728558](https://doi.org/10.5281/zenodo.24728558) | [Preprint](publications/CDCP-2026/README.md) · [PDF](publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf) · [ExergyNet](https://exergynet.org/research-cdcp.html) |
 | EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
@@ -93,7 +112,10 @@ exergynet-research/
 ├── publication-index.json              Machine-readable publication index
 ├── publications/
 │   └── CDCP-2026/                      Computational Demand Control Plane preprint (CC BY 4.0)
+├── standards/
+│   └── EPIES-001/                      EPIES-001-v1.1-RC1 standard, schema, validator, examples & runners
 └── benchmarks/
+    ├── EDT-BENCH-005-PIQ/              Competitive memory evaluation, paired stats & symmetrical costs
     ├── EDT-BENCH-003/                  Controlled LongMemEval-S gBench evaluation
     └── EDT-BENCH-001/                  Historical LongMemEval-S benchmark
 ```

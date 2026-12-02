@@ -1,0 +1,141 @@
+{
+  "standard_version": "EPIES-001-v1.1-RC1",
+  "campaign_id": "EDT-BENCH-005-PIQ-002",
+  "submission_utc": "2026-12-02T16:00:00Z",
+  "track": "TRACK_A_CONTROLLED",
+  "dataset": "LongMemEval-S",
+  "dataset_version": "longmemeval_s_cleaned.json (Wu et al. 2024)",
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "dataset_subset_manifest": {
+    "selection_method": "full_500",
+    "seed": null,
+    "expected_n": 500,
+    "subset_sha256": "702287feda46afbb122e7d61f8fb1530e6b571b8172e248376c4f887d0527f42",
+    "categories": {
+      "knowledge-update": 78,
+      "multi-session": 133,
+      "single-session-assistant": 56,
+      "single-session-preference": 30,
+      "single-session-user": 70,
+      "temporal-reasoning": 133
+    }
+  },
+  "arm_id": "xlmp_rc_v2__gemini_38_flash",
+  "implementation_type": "LOCAL_RELEASE_CANDIDATE",
+  "implementation_version": "vmn-rc-v2.2.0-governed",
+  "configuration_identity": "xlmp_rc_v2__gemini_38_flash__matched_gemini-3.8-flash",
+  "answer_provider": "google_ai_studio",
+  "answer_model": "gemini-3.8-flash",
+  "answer_model_revision": null,
+  "revision_observability_boundary": "Google Gemini OpenAI-compatible endpoint does not return immutable checkpoint digest headers.",
+  "judge_provider": "google_ai_studio",
+  "judge_model": "gemini-3.5-flash-lite",
+  "judge_revision_observability_boundary": "Google Gemini OpenAI-compatible endpoint does not return immutable checkpoint digest headers.",
+  "prompt_budget_tokens": 32768,
+  "prompt_budget_kind": "MODEL_CONTEXT_WINDOW",
+  "output_budget_tokens": 512,
+  "internal_dependencies": {
+    "extractor_llm": null,
+    "embedder": null,
+    "storage_engine": "xLMP governed local index",
+    "reranker": null
+  },
+  "resource_accounting_methodology": {
+    "tariff_basis": "VERIFIED_OPENCODE_MODEL_RATES",
+    "tariff_provenance": "Google AI Studio model pricing ($0.30/$2.50, $0.75/$3.75, $4/$20)",
+    "metering_scope": "MIXED_MEASURED_AND_ATTRIBUTED",
+    "child_processes_included": true,
+    "energy_telemetry_source": "ENERGY_NOT_OBSERVABLE",
+    "local_compute_rates_usd": {
+      "cpu_per_vcpu_hr": 0.04,
+      "ram_per_gib_hr": 0.005,
+      "storage_per_gb_month": 0.1
+    }
+  },
+  "statistical_comparison_config": {
+    "reference_arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+    "confidence_level": 0.95,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261202,
+    "correction_method": "HOLM_BONFERRONI",
+    "non_inferiority_margin_pp": -3.0,
+    "comparison_family_size": 1
+  },
+  "certification_claim": {
+    "requested_level": "E3"
+  },
+  "metrics": {
+    "n": 500,
+    "correct": 394,
+    "accuracy_pct": 78.8,
+    "failed_count": 0,
+    "failure_rate_pct": 0.0,
+    "prompt_tokens_mean": 2673.3,
+    "completion_tokens_mean": 45.0,
+    "tokens_per_correct_answer": 3392.5,
+    "retrieval_latency_ms": {
+      "p50": 1.392,
+      "p95": 5.027,
+      "p99": 7.601
+    },
+    "e2e_latency_ms": {
+      "p50": 4524.206,
+      "p95": 13050.953,
+      "p99": 16726.389
+    },
+    "cost_breakdown": {
+      "initial_ingestion_usd": 0.0,
+      "incremental_writes_usd": 0.0,
+      "memory_maintenance_usd": 0.0,
+      "retrieval_usd": 0.0,
+      "answer_generation_usd": 1.086779,
+      "independent_judging_usd": 0.030383,
+      "retries_and_failures_usd": 0.0,
+      "local_compute_ram_storage_usd": 0.017504
+    },
+    "marginal_cost_usd_total": 1.117162,
+    "lifecycle_cost_usd_total": 1.134666,
+    "energy_per_correct_answer": "ENERGY_NOT_OBSERVABLE",
+    "category_metrics": {
+      "single-session-user": {
+        "n": 70,
+        "correct": 65,
+        "accuracy_pct": 92.86
+      },
+      "multi-session": {
+        "n": 133,
+        "correct": 80,
+        "accuracy_pct": 60.15
+      },
+      "single-session-preference": {
+        "n": 30,
+        "correct": 17,
+        "accuracy_pct": 56.67
+      },
+      "temporal-reasoning": {
+        "n": 133,
+        "correct": 107,
+        "accuracy_pct": 80.45
+      },
+      "knowledge-update": {
+        "n": 78,
+        "correct": 70,
+        "accuracy_pct": 89.74
+      },
+      "single-session-assistant": {
+        "n": 56,
+        "correct": 55,
+        "accuracy_pct": 98.21
+      }
+    }
+  },
+  "artifacts_sha256": {
+    "dataset_question_ids.json": "7b7b74f63befcd62dac272192d140d37f2284ef7f1069ca830c7c3fb13ffa939",
+    "retrieval_contexts.jsonl": "289c17fcc83c6d681d52ed5618ac3b6f10a14023b5d213bdd29cf4ec13b5fb21",
+    "generations.jsonl": "bfa1e3ca6bca4b875c9c32e85755da36377c5246952771feb3ada8e2afb1609d",
+    "judgments.jsonl": "2ee72b08189d2ef9bd6cca4bf33b21c48dfbbff8ed2fe38cd8f7b9b85bb4fbeb",
+    "resource_accounting.json": "e75f0bd4a1f76c2e1b614784c36bbb733cf65f0cf45ed32bc97e8ccf1b7f49ed",
+    "execution_events.jsonl": "23da45b877147db6367fb9e75c20696f739e65b9ec5377b7d63479a4280f7605",
+    "statistical_analysis.json": "544c0720a67d25a109675ad04b2055518e8daeacfe5bbf0196aa85d422da296e"
+  }
+}

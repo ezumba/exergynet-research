@@ -1,0 +1,3327 @@
+{
+  "schema_version": "EPIES_001_PUBLIC_LEADERBOARD_V1",
+  "standard_version": "EPIES-001-v1.1-RC1",
+  "generated_utc": "2026-12-02T18:02:15Z",
+  "composite_score_policy": "PROHIBITED \u2014 Five orthogonal performance axes are reported independently without synthetic weighting.",
+  "independent_reproduction_e4_count": 0,
+  "e4_disclosure": "No external third-party E4 independent reproduction campaign has been submitted yet. Submissions from competing architectures are welcomed and the leaderboard records competitors outperforming ExergyNet on any axis.",
+  "views": {
+    "1_accuracy_full_500": [
+      {
+        "arm_id": "evidence_oracle__gemini_38_flash",
+        "architecture": "Evidence Oracle (Diagnostic Upper Bound)",
+        "implementation_version": "longmemeval_oracle.json",
+        "implementation_class": "DIAGNOSTIC_REFERENCE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 444,
+        "accuracy_pct": 88.8,
+        "wilson_95_ci_pct": [
+          85.75,
+          91.26
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 6041.4,
+        "completion_tokens_mean": 35.7,
+        "prompt_tokens_per_correct": 6803.38,
+        "median_e2e_latency_ms": 4219.2,
+        "p95_e2e_latency_ms": 12468.8,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 2.332432,
+        "independent_judging_usd": 0.028994,
+        "local_compute_ram_storage_usd": 0.01662,
+        "marginal_operating_usd": 2.361426,
+        "fully_declared_lifecycle_usd": 2.378046,
+        "generation_cost_per_correct_usd": 0.005253,
+        "correct_per_generation_dollar": 190.36,
+        "marginal_cost_per_correct_usd": 0.005319,
+        "lifecycle_cost_per_correct_usd": 0.005356,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 67,
+            "accuracy_pct": 95.71
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 117,
+            "accuracy_pct": 87.97
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 74,
+            "accuracy_pct": 94.87
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 9,
+            "accuracy_pct": 30.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 123,
+            "accuracy_pct": 92.48
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 54,
+            "accuracy_pct": 96.43
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_4_argon",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-4-argon",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 404,
+        "accuracy_pct": 80.8,
+        "wilson_95_ci_pct": [
+          77.13,
+          84.0
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2697.4,
+        "completion_tokens_mean": 76.2,
+        "prompt_tokens_per_correct": 3338.37,
+        "median_e2e_latency_ms": 6339.0,
+        "p95_e2e_latency_ms": 12777.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 6.157236,
+        "independent_judging_usd": 0.034546,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 6.191782,
+        "fully_declared_lifecycle_usd": 6.208924,
+        "generation_cost_per_correct_usd": 0.015241,
+        "correct_per_generation_dollar": 65.61,
+        "marginal_cost_per_correct_usd": 0.015326,
+        "lifecycle_cost_per_correct_usd": 0.015369,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 68,
+            "accuracy_pct": 97.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 81,
+            "accuracy_pct": 60.9
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 23,
+            "accuracy_pct": 76.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 105,
+            "accuracy_pct": 78.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 54,
+            "accuracy_pct": 96.43
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "bm25_top5__gemini_38_flash",
+        "architecture": "BM25 Top-5 Baseline",
+        "implementation_version": "rank-bm25==0.2.2",
+        "implementation_class": "LOCAL_REFERENCE_BASELINE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 403,
+        "accuracy_pct": 80.6,
+        "wilson_95_ci_pct": [
+          76.92,
+          83.82
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 14782.5,
+        "completion_tokens_mean": 34.4,
+        "prompt_tokens_per_correct": 18340.57,
+        "median_e2e_latency_ms": 4368.7,
+        "p95_e2e_latency_ms": 13461.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 5.607832,
+        "independent_judging_usd": 0.028824,
+        "local_compute_ram_storage_usd": 0.01662,
+        "marginal_operating_usd": 5.636656,
+        "fully_declared_lifecycle_usd": 5.653276,
+        "generation_cost_per_correct_usd": 0.013915,
+        "correct_per_generation_dollar": 71.86,
+        "marginal_cost_per_correct_usd": 0.013987,
+        "lifecycle_cost_per_correct_usd": 0.014028,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 67,
+            "accuracy_pct": 95.71
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 87,
+            "accuracy_pct": 65.41
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 12,
+            "accuracy_pct": 40.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 109,
+            "accuracy_pct": 81.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_38_flash",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 394,
+        "accuracy_pct": 78.8,
+        "wilson_95_ci_pct": [
+          75.01,
+          82.15
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 45.0,
+        "prompt_tokens_per_correct": 3392.51,
+        "median_e2e_latency_ms": 4520.0,
+        "p95_e2e_latency_ms": 13050.7,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 1.086779,
+        "independent_judging_usd": 0.030383,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 1.117162,
+        "fully_declared_lifecycle_usd": 1.134304,
+        "generation_cost_per_correct_usd": 0.002758,
+        "correct_per_generation_dollar": 362.54,
+        "marginal_cost_per_correct_usd": 0.002835,
+        "lifecycle_cost_per_correct_usd": 0.002879,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 65,
+            "accuracy_pct": 92.86
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 80,
+            "accuracy_pct": 60.15
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 70,
+            "accuracy_pct": 89.74
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 17,
+            "accuracy_pct": 56.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 107,
+            "accuracy_pct": 80.45
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/xlmp_rc_v2_gemini38_n500/"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 339,
+        "accuracy_pct": 67.8,
+        "wilson_95_ci_pct": [
+          63.59,
+          71.74
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 39.5,
+        "prompt_tokens_per_correct": 3942.92,
+        "median_e2e_latency_ms": 678.1,
+        "p95_e2e_latency_ms": 967.3,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 0.450378,
+        "independent_judging_usd": 0.029593,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 0.479971,
+        "fully_declared_lifecycle_usd": 0.497113,
+        "generation_cost_per_correct_usd": 0.001329,
+        "correct_per_generation_dollar": 752.7,
+        "marginal_cost_per_correct_usd": 0.001416,
+        "lifecycle_cost_per_correct_usd": 0.001466,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 61,
+            "accuracy_pct": 87.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 64,
+            "accuracy_pct": 48.12
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 66,
+            "accuracy_pct": 84.62
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 6,
+            "accuracy_pct": 20.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 89,
+            "accuracy_pct": 66.92
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 53,
+            "accuracy_pct": 94.64
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "evermemos_oss",
+        "architecture": "EverMemOS OSS",
+        "implementation_version": "NetMindAI-Open/EverMemOS@806ad055",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 306,
+        "accuracy_pct": 61.2,
+        "wilson_95_ci_pct": [
+          56.87,
+          65.36
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 3267.6,
+        "completion_tokens_mean": 32.2,
+        "prompt_tokens_per_correct": 5339.22,
+        "median_e2e_latency_ms": 791.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 43.471982,
+        "answer_generation_usd": 0.530346,
+        "independent_judging_usd": 0.02849,
+        "local_compute_ram_storage_usd": 0.619328,
+        "marginal_operating_usd": 0.558835,
+        "fully_declared_lifecycle_usd": 44.650146,
+        "generation_cost_per_correct_usd": 0.001733,
+        "correct_per_generation_dollar": 576.98,
+        "marginal_cost_per_correct_usd": 0.001826,
+        "lifecycle_cost_per_correct_usd": 0.145916,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/evermemos_oss_gemini35fl_n500/ (HF & Zenodo)",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "hindsight_oss",
+        "architecture": "Hindsight OSS",
+        "implementation_version": "hindsight-all-slim==1.3.0 + pg0",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 274,
+        "accuracy_pct": 54.8,
+        "wilson_95_ci_pct": [
+          50.43,
+          59.1
+        ],
+        "failed_count": 18,
+        "failure_rate_pct": 3.6,
+        "prompt_tokens_mean": 4310.4,
+        "completion_tokens_mean": 29.4,
+        "prompt_tokens_per_correct": 7865.69,
+        "median_e2e_latency_ms": 1828.8,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator)",
+        "initial_ingestion_api_usd": 51.226624,
+        "answer_generation_usd": 0.683259,
+        "independent_judging_usd": 0.026904,
+        "local_compute_ram_storage_usd": 0.949232,
+        "marginal_operating_usd": 0.710163,
+        "fully_declared_lifecycle_usd": 52.886019,
+        "generation_cost_per_correct_usd": 0.002494,
+        "correct_per_generation_dollar": 401.02,
+        "marginal_cost_per_correct_usd": 0.002592,
+        "lifecycle_cost_per_correct_usd": 0.193015,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator"
+      }
+    ],
+    "1b_accuracy_bounded_subsets_separate": [
+      {
+        "arm_id": "memos_oss",
+        "architecture": "MemOS OSS",
+        "implementation_version": "MemoryOS==2.0.33 + Qdrant",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "BOUNDED_SUBSET_100",
+        "n": 100,
+        "correct": 62,
+        "accuracy_pct": 62.0,
+        "wilson_95_ci_pct": [
+          52.3,
+          70.81
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 1104.5,
+        "completion_tokens_mean": 31.1,
+        "prompt_tokens_per_correct": 1781.45,
+        "median_e2e_latency_ms": 3884.5,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Bounded n=100 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 11.652412,
+        "answer_generation_usd": 0.040917,
+        "independent_judging_usd": 0.005695,
+        "local_compute_ram_storage_usd": 0.070948,
+        "marginal_operating_usd": 0.046613,
+        "fully_declared_lifecycle_usd": 11.769973,
+        "generation_cost_per_correct_usd": 0.00066,
+        "correct_per_generation_dollar": 1515.26,
+        "marginal_cost_per_correct_usd": 0.000752,
+        "lifecycle_cost_per_correct_usd": 0.189838,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Bounded n=100 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "mem0_oss",
+        "architecture": "Mem0 OSS",
+        "implementation_version": "mem0ai==2.2.1 + Qdrant",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "BOUNDED_SUBSET_100",
+        "n": 100,
+        "correct": 55,
+        "accuracy_pct": 55.0,
+        "wilson_95_ci_pct": [
+          45.33,
+          64.3
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 1151.0,
+        "completion_tokens_mean": 36.4,
+        "prompt_tokens_per_correct": 2092.73,
+        "median_e2e_latency_ms": 1656.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Bounded n=100 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 19.01816,
+        "answer_generation_usd": 0.043622,
+        "independent_judging_usd": 0.00588,
+        "local_compute_ram_storage_usd": 0.278909,
+        "marginal_operating_usd": 0.049502,
+        "fully_declared_lifecycle_usd": 19.346571,
+        "generation_cost_per_correct_usd": 0.000793,
+        "correct_per_generation_dollar": 1260.83,
+        "marginal_cost_per_correct_usd": 0.0009,
+        "lifecycle_cost_per_correct_usd": 0.351756,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Bounded n=100 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "graphiti_oss",
+        "architecture": "Graphiti OSS",
+        "implementation_version": "graphiti-core==0.32.1 + FalkorDB",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "BOUNDED_SUBSET_50",
+        "n": 50,
+        "correct": 17,
+        "accuracy_pct": 34.0,
+        "wilson_95_ci_pct": [
+          22.68,
+          47.6
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 603.1,
+        "completion_tokens_mean": 21.0,
+        "prompt_tokens_per_correct": 1773.82,
+        "median_e2e_latency_ms": 817.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Bounded n=50 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 26.229843,
+        "answer_generation_usd": 0.011676,
+        "independent_judging_usd": 0.002702,
+        "local_compute_ram_storage_usd": 0.098832,
+        "marginal_operating_usd": 0.014379,
+        "fully_declared_lifecycle_usd": 26.343053,
+        "generation_cost_per_correct_usd": 0.000687,
+        "correct_per_generation_dollar": 1455.98,
+        "marginal_cost_per_correct_usd": 0.000846,
+        "lifecycle_cost_per_correct_usd": 1.549591,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Bounded n=50 subset (NOT a full 500-question evaluation); open-source self-hosted; MEASURED_PROVIDER_USAGE"
+      }
+    ],
+    "2_computational_efficiency_full_500": [
+      {
+        "arm_id": "xlmp_rc_v2__gemini_4_argon",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-4-argon",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 404,
+        "accuracy_pct": 80.8,
+        "wilson_95_ci_pct": [
+          77.13,
+          84.0
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2697.4,
+        "completion_tokens_mean": 76.2,
+        "prompt_tokens_per_correct": 3338.37,
+        "median_e2e_latency_ms": 6339.0,
+        "p95_e2e_latency_ms": 12777.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 6.157236,
+        "independent_judging_usd": 0.034546,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 6.191782,
+        "fully_declared_lifecycle_usd": 6.208924,
+        "generation_cost_per_correct_usd": 0.015241,
+        "correct_per_generation_dollar": 65.61,
+        "marginal_cost_per_correct_usd": 0.015326,
+        "lifecycle_cost_per_correct_usd": 0.015369,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 68,
+            "accuracy_pct": 97.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 81,
+            "accuracy_pct": 60.9
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 23,
+            "accuracy_pct": 76.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 105,
+            "accuracy_pct": 78.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 54,
+            "accuracy_pct": 96.43
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_38_flash",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 394,
+        "accuracy_pct": 78.8,
+        "wilson_95_ci_pct": [
+          75.01,
+          82.15
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 45.0,
+        "prompt_tokens_per_correct": 3392.51,
+        "median_e2e_latency_ms": 4520.0,
+        "p95_e2e_latency_ms": 13050.7,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 1.086779,
+        "independent_judging_usd": 0.030383,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 1.117162,
+        "fully_declared_lifecycle_usd": 1.134304,
+        "generation_cost_per_correct_usd": 0.002758,
+        "correct_per_generation_dollar": 362.54,
+        "marginal_cost_per_correct_usd": 0.002835,
+        "lifecycle_cost_per_correct_usd": 0.002879,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 65,
+            "accuracy_pct": 92.86
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 80,
+            "accuracy_pct": 60.15
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 70,
+            "accuracy_pct": 89.74
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 17,
+            "accuracy_pct": 56.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 107,
+            "accuracy_pct": 80.45
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/xlmp_rc_v2_gemini38_n500/"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 339,
+        "accuracy_pct": 67.8,
+        "wilson_95_ci_pct": [
+          63.59,
+          71.74
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 39.5,
+        "prompt_tokens_per_correct": 3942.92,
+        "median_e2e_latency_ms": 678.1,
+        "p95_e2e_latency_ms": 967.3,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 0.450378,
+        "independent_judging_usd": 0.029593,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 0.479971,
+        "fully_declared_lifecycle_usd": 0.497113,
+        "generation_cost_per_correct_usd": 0.001329,
+        "correct_per_generation_dollar": 752.7,
+        "marginal_cost_per_correct_usd": 0.001416,
+        "lifecycle_cost_per_correct_usd": 0.001466,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 61,
+            "accuracy_pct": 87.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 64,
+            "accuracy_pct": 48.12
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 66,
+            "accuracy_pct": 84.62
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 6,
+            "accuracy_pct": 20.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 89,
+            "accuracy_pct": 66.92
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 53,
+            "accuracy_pct": 94.64
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "evermemos_oss",
+        "architecture": "EverMemOS OSS",
+        "implementation_version": "NetMindAI-Open/EverMemOS@806ad055",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 306,
+        "accuracy_pct": 61.2,
+        "wilson_95_ci_pct": [
+          56.87,
+          65.36
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 3267.6,
+        "completion_tokens_mean": 32.2,
+        "prompt_tokens_per_correct": 5339.22,
+        "median_e2e_latency_ms": 791.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 43.471982,
+        "answer_generation_usd": 0.530346,
+        "independent_judging_usd": 0.02849,
+        "local_compute_ram_storage_usd": 0.619328,
+        "marginal_operating_usd": 0.558835,
+        "fully_declared_lifecycle_usd": 44.650146,
+        "generation_cost_per_correct_usd": 0.001733,
+        "correct_per_generation_dollar": 576.98,
+        "marginal_cost_per_correct_usd": 0.001826,
+        "lifecycle_cost_per_correct_usd": 0.145916,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/evermemos_oss_gemini35fl_n500/ (HF & Zenodo)",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "hindsight_oss",
+        "architecture": "Hindsight OSS",
+        "implementation_version": "hindsight-all-slim==1.3.0 + pg0",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 274,
+        "accuracy_pct": 54.8,
+        "wilson_95_ci_pct": [
+          50.43,
+          59.1
+        ],
+        "failed_count": 18,
+        "failure_rate_pct": 3.6,
+        "prompt_tokens_mean": 4310.4,
+        "completion_tokens_mean": 29.4,
+        "prompt_tokens_per_correct": 7865.69,
+        "median_e2e_latency_ms": 1828.8,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator)",
+        "initial_ingestion_api_usd": 51.226624,
+        "answer_generation_usd": 0.683259,
+        "independent_judging_usd": 0.026904,
+        "local_compute_ram_storage_usd": 0.949232,
+        "marginal_operating_usd": 0.710163,
+        "fully_declared_lifecycle_usd": 52.886019,
+        "generation_cost_per_correct_usd": 0.002494,
+        "correct_per_generation_dollar": 401.02,
+        "marginal_cost_per_correct_usd": 0.002592,
+        "lifecycle_cost_per_correct_usd": 0.193015,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator"
+      },
+      {
+        "arm_id": "bm25_top5__gemini_38_flash",
+        "architecture": "BM25 Top-5 Baseline",
+        "implementation_version": "rank-bm25==0.2.2",
+        "implementation_class": "LOCAL_REFERENCE_BASELINE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 403,
+        "accuracy_pct": 80.6,
+        "wilson_95_ci_pct": [
+          76.92,
+          83.82
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 14782.5,
+        "completion_tokens_mean": 34.4,
+        "prompt_tokens_per_correct": 18340.57,
+        "median_e2e_latency_ms": 4368.7,
+        "p95_e2e_latency_ms": 13461.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 5.607832,
+        "independent_judging_usd": 0.028824,
+        "local_compute_ram_storage_usd": 0.01662,
+        "marginal_operating_usd": 5.636656,
+        "fully_declared_lifecycle_usd": 5.653276,
+        "generation_cost_per_correct_usd": 0.013915,
+        "correct_per_generation_dollar": 71.86,
+        "marginal_cost_per_correct_usd": 0.013987,
+        "lifecycle_cost_per_correct_usd": 0.014028,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 67,
+            "accuracy_pct": 95.71
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 87,
+            "accuracy_pct": 65.41
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 12,
+            "accuracy_pct": 40.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 109,
+            "accuracy_pct": 81.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      }
+    ],
+    "3_economic_efficiency_full_500": [
+      {
+        "arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 339,
+        "accuracy_pct": 67.8,
+        "wilson_95_ci_pct": [
+          63.59,
+          71.74
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 39.5,
+        "prompt_tokens_per_correct": 3942.92,
+        "median_e2e_latency_ms": 678.1,
+        "p95_e2e_latency_ms": 967.3,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 0.450378,
+        "independent_judging_usd": 0.029593,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 0.479971,
+        "fully_declared_lifecycle_usd": 0.497113,
+        "generation_cost_per_correct_usd": 0.001329,
+        "correct_per_generation_dollar": 752.7,
+        "marginal_cost_per_correct_usd": 0.001416,
+        "lifecycle_cost_per_correct_usd": 0.001466,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 61,
+            "accuracy_pct": 87.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 64,
+            "accuracy_pct": 48.12
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 66,
+            "accuracy_pct": 84.62
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 6,
+            "accuracy_pct": 20.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 89,
+            "accuracy_pct": 66.92
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 53,
+            "accuracy_pct": 94.64
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_38_flash",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 394,
+        "accuracy_pct": 78.8,
+        "wilson_95_ci_pct": [
+          75.01,
+          82.15
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 45.0,
+        "prompt_tokens_per_correct": 3392.51,
+        "median_e2e_latency_ms": 4520.0,
+        "p95_e2e_latency_ms": 13050.7,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 1.086779,
+        "independent_judging_usd": 0.030383,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 1.117162,
+        "fully_declared_lifecycle_usd": 1.134304,
+        "generation_cost_per_correct_usd": 0.002758,
+        "correct_per_generation_dollar": 362.54,
+        "marginal_cost_per_correct_usd": 0.002835,
+        "lifecycle_cost_per_correct_usd": 0.002879,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 65,
+            "accuracy_pct": 92.86
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 80,
+            "accuracy_pct": 60.15
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 70,
+            "accuracy_pct": 89.74
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 17,
+            "accuracy_pct": 56.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 107,
+            "accuracy_pct": 80.45
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/xlmp_rc_v2_gemini38_n500/"
+      },
+      {
+        "arm_id": "bm25_top5__gemini_38_flash",
+        "architecture": "BM25 Top-5 Baseline",
+        "implementation_version": "rank-bm25==0.2.2",
+        "implementation_class": "LOCAL_REFERENCE_BASELINE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 403,
+        "accuracy_pct": 80.6,
+        "wilson_95_ci_pct": [
+          76.92,
+          83.82
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 14782.5,
+        "completion_tokens_mean": 34.4,
+        "prompt_tokens_per_correct": 18340.57,
+        "median_e2e_latency_ms": 4368.7,
+        "p95_e2e_latency_ms": 13461.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 5.607832,
+        "independent_judging_usd": 0.028824,
+        "local_compute_ram_storage_usd": 0.01662,
+        "marginal_operating_usd": 5.636656,
+        "fully_declared_lifecycle_usd": 5.653276,
+        "generation_cost_per_correct_usd": 0.013915,
+        "correct_per_generation_dollar": 71.86,
+        "marginal_cost_per_correct_usd": 0.013987,
+        "lifecycle_cost_per_correct_usd": 0.014028,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 67,
+            "accuracy_pct": 95.71
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 87,
+            "accuracy_pct": 65.41
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 12,
+            "accuracy_pct": 40.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 109,
+            "accuracy_pct": 81.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_4_argon",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-4-argon",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 404,
+        "accuracy_pct": 80.8,
+        "wilson_95_ci_pct": [
+          77.13,
+          84.0
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2697.4,
+        "completion_tokens_mean": 76.2,
+        "prompt_tokens_per_correct": 3338.37,
+        "median_e2e_latency_ms": 6339.0,
+        "p95_e2e_latency_ms": 12777.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 6.157236,
+        "independent_judging_usd": 0.034546,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 6.191782,
+        "fully_declared_lifecycle_usd": 6.208924,
+        "generation_cost_per_correct_usd": 0.015241,
+        "correct_per_generation_dollar": 65.61,
+        "marginal_cost_per_correct_usd": 0.015326,
+        "lifecycle_cost_per_correct_usd": 0.015369,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 68,
+            "accuracy_pct": 97.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 81,
+            "accuracy_pct": 60.9
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 23,
+            "accuracy_pct": 76.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 105,
+            "accuracy_pct": 78.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 54,
+            "accuracy_pct": 96.43
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "evermemos_oss",
+        "architecture": "EverMemOS OSS",
+        "implementation_version": "NetMindAI-Open/EverMemOS@806ad055",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 306,
+        "accuracy_pct": 61.2,
+        "wilson_95_ci_pct": [
+          56.87,
+          65.36
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 3267.6,
+        "completion_tokens_mean": 32.2,
+        "prompt_tokens_per_correct": 5339.22,
+        "median_e2e_latency_ms": 791.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 43.471982,
+        "answer_generation_usd": 0.530346,
+        "independent_judging_usd": 0.02849,
+        "local_compute_ram_storage_usd": 0.619328,
+        "marginal_operating_usd": 0.558835,
+        "fully_declared_lifecycle_usd": 44.650146,
+        "generation_cost_per_correct_usd": 0.001733,
+        "correct_per_generation_dollar": 576.98,
+        "marginal_cost_per_correct_usd": 0.001826,
+        "lifecycle_cost_per_correct_usd": 0.145916,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/evermemos_oss_gemini35fl_n500/ (HF & Zenodo)",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "hindsight_oss",
+        "architecture": "Hindsight OSS",
+        "implementation_version": "hindsight-all-slim==1.3.0 + pg0",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 274,
+        "accuracy_pct": 54.8,
+        "wilson_95_ci_pct": [
+          50.43,
+          59.1
+        ],
+        "failed_count": 18,
+        "failure_rate_pct": 3.6,
+        "prompt_tokens_mean": 4310.4,
+        "completion_tokens_mean": 29.4,
+        "prompt_tokens_per_correct": 7865.69,
+        "median_e2e_latency_ms": 1828.8,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator)",
+        "initial_ingestion_api_usd": 51.226624,
+        "answer_generation_usd": 0.683259,
+        "independent_judging_usd": 0.026904,
+        "local_compute_ram_storage_usd": 0.949232,
+        "marginal_operating_usd": 0.710163,
+        "fully_declared_lifecycle_usd": 52.886019,
+        "generation_cost_per_correct_usd": 0.002494,
+        "correct_per_generation_dollar": 401.02,
+        "marginal_cost_per_correct_usd": 0.002592,
+        "lifecycle_cost_per_correct_usd": 0.193015,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator"
+      }
+    ],
+    "4_latency_full_500": [
+      {
+        "arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 339,
+        "accuracy_pct": 67.8,
+        "wilson_95_ci_pct": [
+          63.59,
+          71.74
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 39.5,
+        "prompt_tokens_per_correct": 3942.92,
+        "median_e2e_latency_ms": 678.1,
+        "p95_e2e_latency_ms": 967.3,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 0.450378,
+        "independent_judging_usd": 0.029593,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 0.479971,
+        "fully_declared_lifecycle_usd": 0.497113,
+        "generation_cost_per_correct_usd": 0.001329,
+        "correct_per_generation_dollar": 752.7,
+        "marginal_cost_per_correct_usd": 0.001416,
+        "lifecycle_cost_per_correct_usd": 0.001466,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 61,
+            "accuracy_pct": 87.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 64,
+            "accuracy_pct": 48.12
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 66,
+            "accuracy_pct": 84.62
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 6,
+            "accuracy_pct": 20.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 89,
+            "accuracy_pct": 66.92
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 53,
+            "accuracy_pct": 94.64
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "evermemos_oss",
+        "architecture": "EverMemOS OSS",
+        "implementation_version": "NetMindAI-Open/EverMemOS@806ad055",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 306,
+        "accuracy_pct": 61.2,
+        "wilson_95_ci_pct": [
+          56.87,
+          65.36
+        ],
+        "failed_count": 0,
+        "failure_rate_pct": 0.0,
+        "prompt_tokens_mean": 3267.6,
+        "completion_tokens_mean": 32.2,
+        "prompt_tokens_per_correct": 5339.22,
+        "median_e2e_latency_ms": 791.6,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE)",
+        "initial_ingestion_api_usd": 43.471982,
+        "answer_generation_usd": 0.530346,
+        "independent_judging_usd": 0.02849,
+        "local_compute_ram_storage_usd": 0.619328,
+        "marginal_operating_usd": 0.558835,
+        "fully_declared_lifecycle_usd": 44.650146,
+        "generation_cost_per_correct_usd": 0.001733,
+        "correct_per_generation_dollar": 576.98,
+        "marginal_cost_per_correct_usd": 0.001826,
+        "lifecycle_cost_per_correct_usd": 0.145916,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/evermemos_oss_gemini35fl_n500/ (HF & Zenodo)",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); MEASURED_PROVIDER_USAGE"
+      },
+      {
+        "arm_id": "hindsight_oss",
+        "architecture": "Hindsight OSS",
+        "implementation_version": "hindsight-all-slim==1.3.0 + pg0",
+        "implementation_class": "OPEN_SOURCE_SELF_HOSTED",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.5-flash-lite",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 274,
+        "accuracy_pct": 54.8,
+        "wilson_95_ci_pct": [
+          50.43,
+          59.1
+        ],
+        "failed_count": 18,
+        "failure_rate_pct": 3.6,
+        "prompt_tokens_mean": 4310.4,
+        "completion_tokens_mean": 29.4,
+        "prompt_tokens_per_correct": 7865.69,
+        "median_e2e_latency_ms": 1828.8,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator)",
+        "initial_ingestion_api_usd": 51.226624,
+        "answer_generation_usd": 0.683259,
+        "independent_judging_usd": 0.026904,
+        "local_compute_ram_storage_usd": 0.949232,
+        "marginal_operating_usd": 0.710163,
+        "fully_declared_lifecycle_usd": 52.886019,
+        "generation_cost_per_correct_usd": 0.002494,
+        "correct_per_generation_dollar": 401.02,
+        "marginal_cost_per_correct_usd": 0.002592,
+        "lifecycle_cost_per_correct_usd": 0.193015,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json",
+        "disclosure_note": "Open-source self-hosted library (not hosted SaaS); ingest API cost ESTIMATED_FROM_TOKENS; 91 pre-retry failures -> 18/500 final failures retained as incorrect in denominator"
+      },
+      {
+        "arm_id": "bm25_top5__gemini_38_flash",
+        "architecture": "BM25 Top-5 Baseline",
+        "implementation_version": "rank-bm25==0.2.2",
+        "implementation_class": "LOCAL_REFERENCE_BASELINE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 403,
+        "accuracy_pct": 80.6,
+        "wilson_95_ci_pct": [
+          76.92,
+          83.82
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 1,
+        "prompt_tokens_mean": 14782.5,
+        "completion_tokens_mean": 34.4,
+        "prompt_tokens_per_correct": 18340.57,
+        "median_e2e_latency_ms": 4368.7,
+        "p95_e2e_latency_ms": 13461.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 5.607832,
+        "independent_judging_usd": 0.028824,
+        "local_compute_ram_storage_usd": 0.01662,
+        "marginal_operating_usd": 5.636656,
+        "fully_declared_lifecycle_usd": 5.653276,
+        "generation_cost_per_correct_usd": 0.013915,
+        "correct_per_generation_dollar": 71.86,
+        "marginal_cost_per_correct_usd": 0.013987,
+        "lifecycle_cost_per_correct_usd": 0.014028,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 67,
+            "accuracy_pct": 95.71
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 87,
+            "accuracy_pct": 65.41
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 12,
+            "accuracy_pct": 40.0
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 109,
+            "accuracy_pct": 81.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_38_flash",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-3.8-flash",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 394,
+        "accuracy_pct": 78.8,
+        "wilson_95_ci_pct": [
+          75.01,
+          82.15
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2673.3,
+        "completion_tokens_mean": 45.0,
+        "prompt_tokens_per_correct": 3392.51,
+        "median_e2e_latency_ms": 4520.0,
+        "p95_e2e_latency_ms": 13050.7,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 1.086779,
+        "independent_judging_usd": 0.030383,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 1.117162,
+        "fully_declared_lifecycle_usd": 1.134304,
+        "generation_cost_per_correct_usd": 0.002758,
+        "correct_per_generation_dollar": 362.54,
+        "marginal_cost_per_correct_usd": 0.002835,
+        "lifecycle_cost_per_correct_usd": 0.002879,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 65,
+            "accuracy_pct": 92.86
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 80,
+            "accuracy_pct": 60.15
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 70,
+            "accuracy_pct": 89.74
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 17,
+            "accuracy_pct": 56.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 107,
+            "accuracy_pct": 80.45
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 55,
+            "accuracy_pct": 98.21
+          }
+        },
+        "verification_level": "E3_PROTOCOL_QUALIFIED",
+        "evidence_source": "standards/EPIES-001/examples/xlmp_rc_v2_gemini38_n500/"
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_4_argon",
+        "architecture": "ExergyNet xLMP RC v2",
+        "implementation_version": "vmn-rc-v2.2.0-governed",
+        "implementation_class": "LOCAL_RELEASE_CANDIDATE",
+        "answering_provider": "google_ai_studio (https://generativelanguage.googleapis.com/v1beta/openai)",
+        "answering_model": "gemini-4-argon",
+        "model_revision_observability": "Provider OpenAI-compatible endpoint does not expose immutable checkpoint digest headers.",
+        "judge_configuration": "gemini-3.5-flash-lite (temperature=0.0, binary equivalence prompt)",
+        "track": "TRACK_A_CONTROLLED",
+        "dataset": "LongMemEval-S (longmemeval_s_cleaned.json, Wu et al. 2024)",
+        "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+        "evaluation_scope": "FULL_DATASET_500",
+        "n": 500,
+        "correct": 404,
+        "accuracy_pct": 80.8,
+        "wilson_95_ci_pct": [
+          77.13,
+          84.0
+        ],
+        "failed_count": 0,
+        "reconstructed_empty_or_error_rows": 0,
+        "prompt_tokens_mean": 2697.4,
+        "completion_tokens_mean": 76.2,
+        "prompt_tokens_per_correct": 3338.37,
+        "median_e2e_latency_ms": 6339.0,
+        "p95_e2e_latency_ms": 12777.2,
+        "accounting_boundary": "SYMMETRICAL_LIFECYCLE (initial_ingest_api + generation + judge + metered_local_cpu_ram_ssd)",
+        "initial_ingestion_api_usd": 0.0,
+        "answer_generation_usd": 6.157236,
+        "independent_judging_usd": 0.034546,
+        "local_compute_ram_storage_usd": 0.017142,
+        "marginal_operating_usd": 6.191782,
+        "fully_declared_lifecycle_usd": 6.208924,
+        "generation_cost_per_correct_usd": 0.015241,
+        "correct_per_generation_dollar": 65.61,
+        "marginal_cost_per_correct_usd": 0.015326,
+        "lifecycle_cost_per_correct_usd": 0.015369,
+        "energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+        "category_accuracy": {
+          "single-session-user": {
+            "n": 70,
+            "correct": 68,
+            "accuracy_pct": 97.14
+          },
+          "multi-session": {
+            "n": 133,
+            "correct": 81,
+            "accuracy_pct": 60.9
+          },
+          "knowledge-update": {
+            "n": 78,
+            "correct": 73,
+            "accuracy_pct": 93.59
+          },
+          "single-session-preference": {
+            "n": 30,
+            "correct": 23,
+            "accuracy_pct": 76.67
+          },
+          "temporal-reasoning": {
+            "n": 133,
+            "correct": 105,
+            "accuracy_pct": 78.95
+          },
+          "single-session-assistant": {
+            "n": 56,
+            "correct": 54,
+            "accuracy_pct": 96.43
+          }
+        },
+        "verification_level": "E2_METRICS_RECONSTRUCTED",
+        "evidence_source": "benchmarks/EDT-BENCH-005-PIQ/BENCHMARK_METRIC_RECONSTRUCTION.json"
+      }
+    ],
+    "5_lifecycle_and_scaling": {
+      "class_1_synthetic_compact_index_retrieval": {
+        "harness_sha256": "81f361d20712fb8dc2d00a043b63db4bb898de465b201b7e33e0a91073729660",
+        "scales": {
+          "2.5M_tok_10MB": {
+            "target_bytes": 10485760,
+            "actual_bytes": 10485816,
+            "est_corpus_tokens": 2621454,
+            "n_records": 50796,
+            "corpus_gen_ms": 333.0,
+            "ingest_ms": 505.14,
+            "p50_retrieval_ms": 0.423,
+            "p95_retrieval_ms": 0.551,
+            "p99_retrieval_ms": 1.352,
+            "mean_context_tokens": 85.0,
+            "needle_recall_pct": 100.0,
+            "needle_hits": 100,
+            "queries_count": 100,
+            "peak_rss_mb": 114.12
+          },
+          "25M_tok_100MB": {
+            "target_bytes": 104857600,
+            "actual_bytes": 104857613,
+            "est_corpus_tokens": 26214403,
+            "n_records": 503344,
+            "corpus_gen_ms": 3163.89,
+            "ingest_ms": 4918.33,
+            "p50_retrieval_ms": 0.428,
+            "p95_retrieval_ms": 0.529,
+            "p99_retrieval_ms": 0.74,
+            "mean_context_tokens": 85.0,
+            "needle_recall_pct": 100.0,
+            "needle_hits": 100,
+            "queries_count": 100,
+            "peak_rss_mb": 832.41
+          },
+          "100M_tok_400MB": {
+            "target_bytes": 419430400,
+            "actual_bytes": 419430424,
+            "est_corpus_tokens": 104857606,
+            "n_records": 2000702,
+            "corpus_gen_ms": 12879.29,
+            "ingest_ms": 22715.5,
+            "p50_retrieval_ms": 0.476,
+            "p95_retrieval_ms": 0.61,
+            "p99_retrieval_ms": 1.082,
+            "mean_context_tokens": 85.0,
+            "needle_recall_pct": 100.0,
+            "needle_hits": 100,
+            "queries_count": 100,
+            "peak_rss_mb": 3461.52
+          }
+        }
+      },
+      "class_2_production_vmn_retrieval_100k_to_10m": {
+        "scales": {
+          "100K": {
+            "target_tokens": 100000,
+            "actual_tokens": 115318,
+            "turns_count": 188,
+            "xlmp_vmn_rc_v220": {
+              "status": "OK",
+              "ingest_ms": 390.47,
+              "p50_retrieval_ms": 0.494,
+              "p95_retrieval_ms": 1.687,
+              "mean_context_tokens": 2325.9,
+              "storage_bytes": 526765
+            },
+            "bm25_okapi": {
+              "status": "OK",
+              "ingest_ms": 49.5,
+              "p50_retrieval_ms": 0.749,
+              "p95_retrieval_ms": 2.893,
+              "mean_context_tokens": 3236.6,
+              "storage_bytes": 524619
+            },
+            "dense_rag_bge_faiss": {
+              "status": "OK",
+              "ingest_ms": 49549.94,
+              "p50_retrieval_ms": 1611.048,
+              "p95_retrieval_ms": 2044.475,
+              "mean_context_tokens": 1176.8,
+              "storage_bytes": 547597
+            },
+            "full_context": {
+              "status": "CONTEXT_LIMIT_EXCEEDED",
+              "note": "Corpus size (115,318 tokens) exceeds vanguard-pro (32,768) and 1M-class context limits at >=1M."
+            }
+          },
+          "1M": {
+            "target_tokens": 1000000,
+            "actual_tokens": 972160,
+            "turns_count": 1710,
+            "xlmp_vmn_rc_v220": {
+              "status": "OK",
+              "ingest_ms": 1320.81,
+              "p50_retrieval_ms": 2.278,
+              "p95_retrieval_ms": 4.776,
+              "mean_context_tokens": 2412.6,
+              "storage_bytes": 4281750
+            },
+            "bm25_okapi": {
+              "status": "OK",
+              "ingest_ms": 248.81,
+              "p50_retrieval_ms": 7.676,
+              "p95_retrieval_ms": 30.191,
+              "mean_context_tokens": 3371.7,
+              "storage_bytes": 4260630
+            },
+            "dense_rag_bge_faiss": {
+              "status": "OK",
+              "ingest_ms": 384929.61,
+              "p50_retrieval_ms": 2063.692,
+              "p95_retrieval_ms": 2672.134,
+              "mean_context_tokens": 605.4,
+              "storage_bytes": 4661102
+            },
+            "full_context": {
+              "status": "CONTEXT_LIMIT_EXCEEDED",
+              "note": "Corpus size (972,160 tokens) exceeds vanguard-pro (32,768) and 1M-class context limits at >=1M."
+            }
+          },
+          "10M": {
+            "target_tokens": 10000000,
+            "actual_tokens": 9211276,
+            "turns_count": 15986,
+            "xlmp_vmn_rc_v220": {
+              "status": "OK",
+              "ingest_ms": 12832.06,
+              "p50_retrieval_ms": 32.263,
+              "p95_retrieval_ms": 51.874,
+              "mean_context_tokens": 2488.5,
+              "storage_bytes": 40374979
+            },
+            "bm25_okapi": {
+              "status": "OK",
+              "ingest_ms": 2383.69,
+              "p50_retrieval_ms": 89.007,
+              "p95_retrieval_ms": 225.525,
+              "mean_context_tokens": 3675.6,
+              "storage_bytes": 40162285
+            },
+            "dense_rag_bge_faiss": {
+              "status": "CPU_TIME_BOUNDARY_DOCUMENTED",
+              "note": "On CPU-only WSL2 host (no GPU), encoding 15986 turns (~9,211,276 tokens) exceeds practical single-host interactive latency budget."
+            },
+            "full_context": {
+              "status": "CONTEXT_LIMIT_EXCEEDED",
+              "note": "Corpus size (9,211,276 tokens) exceeds vanguard-pro (32,768) and 1M-class context limits at >=1M."
+            }
+          },
+          "100M": {
+            "target_tokens": 100000000,
+            "xlmp_vmn_rc_v220": {
+              "status": "HOST_RAM_AND_TIME_BOUNDARY_DOCUMENTED",
+              "note": "Live single-process WSL2 execution capped below 100M turns to avoid 15 GiB RAM OOM; historical sealed LNES-82C-SCALE-EXT-100M-CANONICAL reference: N=101,152,694 est. tokens, mean_K=806.43, median_K=800, P95_K=891, accuracy=45.26% (190/190 ok)."
+            },
+            "dense_rag_bge_faiss": {
+              "status": "UNSUPPORTED_ON_15GIB_CPU_HOST",
+              "note": "CPU encoding ~500K chunks with BGE-small at ~100ms/batch would exceed 12h wall time and RAM limits."
+            },
+            "bm25_okapi": {
+              "status": "UNSUPPORTED_ON_15GIB_HOST",
+              "note": "In-memory Python BM25Okapi tokenized corpus list exceeds 15 GiB host RAM at 100M tokens."
+            },
+            "full_context": {
+              "status": "UNSUPPORTED_CONTEXT_WINDOW",
+              "note": "100M tokens exceeds all evaluated LLM context windows (32K-1M)."
+            }
+          }
+        },
+        "host_ram_gib": 15.0,
+        "context_growth_ols": {
+          "xlmp_vmn_rc_v220": {
+            "intercept_a": 2359.59,
+            "slope_b_tokens_per_corpus_token": 1.4394365085054895e-05
+          },
+          "bm25_okapi": {
+            "intercept_a": 3277.98,
+            "slope_b_tokens_per_corpus_token": 4.369073172377708e-05
+          }
+        }
+      },
+      "class_3_full_persistent_lifecycle": {
+        "vmn_cold_restart_and_mutation_lifecycle": {
+          "ingest_ms": 377303.6,
+          "mutation_and_reindex_ms": 16296.7,
+          "cold_restart_ms": 1030.51,
+          "post_restart_delete_update_ok": true,
+          "retrieval_p50_ms": 259.48,
+          "disk_bytes": 78247521,
+          "wall_s": 398.408,
+          "cpu_s": 0.145
+        },
+        "model_substitution_without_reingest": {
+          "gemini-3.5-flash-lite": {
+            "n": 10,
+            "correct": 3,
+            "accuracy_pct": 30.0,
+            "mean_prompt_tokens": 1425.3,
+            "total_inference_cost_usd": 0.005713
+          },
+          "gemini-3.8-flash": {
+            "n": 10,
+            "correct": 1,
+            "accuracy_pct": 10.0,
+            "mean_prompt_tokens": 1425.3,
+            "total_inference_cost_usd": 0.011263
+          }
+        },
+        "metered_infrastructure_rates": {
+          "cpu_usd_per_vcpu_hr": 0.04,
+          "ram_usd_per_gib_hr": 0.005,
+          "ssd_usd_per_gb_month": 0.1,
+          "note": "Local compute & RAM are explicitly metered (never treated as $0.00)."
+        },
+        "amortization_across_write_query_ratios": {
+          "xlmp_vmn_rc_v220": {
+            "api_ingest_usd": 0.0,
+            "metered_local_compute_storage_ingest_usd": 3.3e-05,
+            "marginal_query_usd": 0.000836,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.000871,
+                "amortized_cost_per_query_usd": 0.000871,
+                "amortized_cost_per_correct_usd": 0.001162
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.008413,
+                "amortized_cost_per_query_usd": 0.000841,
+                "amortized_cost_per_correct_usd": 0.001122
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.083833,
+                "amortized_cost_per_query_usd": 0.000838,
+                "amortized_cost_per_correct_usd": 0.001118
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 0.838033,
+                "amortized_cost_per_query_usd": 0.000838,
+                "amortized_cost_per_correct_usd": 0.001117
+              }
+            }
+          },
+          "bm25_okapi_top5": {
+            "api_ingest_usd": 0.0,
+            "metered_local_compute_storage_ingest_usd": 3.3e-05,
+            "marginal_query_usd": 0.005318,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.005353,
+                "amortized_cost_per_query_usd": 0.005353,
+                "amortized_cost_per_correct_usd": 0.007137
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.053233,
+                "amortized_cost_per_query_usd": 0.005323,
+                "amortized_cost_per_correct_usd": 0.007098
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.532033,
+                "amortized_cost_per_query_usd": 0.00532,
+                "amortized_cost_per_correct_usd": 0.007094
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 5.320033,
+                "amortized_cost_per_query_usd": 0.00532,
+                "amortized_cost_per_correct_usd": 0.007093
+              }
+            }
+          },
+          "dense_rag_bge_faiss": {
+            "api_ingest_usd": 0.0,
+            "metered_local_compute_storage_ingest_usd": 0.000999,
+            "marginal_query_usd": 0.00496,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.005961,
+                "amortized_cost_per_query_usd": 0.005961,
+                "amortized_cost_per_correct_usd": 0.009645
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.050619,
+                "amortized_cost_per_query_usd": 0.005062,
+                "amortized_cost_per_correct_usd": 0.008191
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.497199,
+                "amortized_cost_per_query_usd": 0.004972,
+                "amortized_cost_per_correct_usd": 0.008045
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 4.962999,
+                "amortized_cost_per_query_usd": 0.004963,
+                "amortized_cost_per_correct_usd": 0.008031
+              }
+            }
+          },
+          "evermemos_oss_806ad055": {
+            "api_ingest_usd": 0.0786,
+            "metered_local_compute_storage_ingest_usd": 0.000688,
+            "marginal_query_usd": 0.0012,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.08049,
+                "amortized_cost_per_query_usd": 0.08049,
+                "amortized_cost_per_correct_usd": 0.13415
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.091308,
+                "amortized_cost_per_query_usd": 0.009131,
+                "amortized_cost_per_correct_usd": 0.015218
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.199488,
+                "amortized_cost_per_query_usd": 0.001995,
+                "amortized_cost_per_correct_usd": 0.003325
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 1.281288,
+                "amortized_cost_per_query_usd": 0.001281,
+                "amortized_cost_per_correct_usd": 0.002135
+              }
+            }
+          },
+          "hindsight_oss_v130": {
+            "api_ingest_usd": 0.088,
+            "metered_local_compute_storage_ingest_usd": 0.001614,
+            "marginal_query_usd": 0.0012,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.090816,
+                "amortized_cost_per_query_usd": 0.090816,
+                "amortized_cost_per_correct_usd": 0.15136
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.101634,
+                "amortized_cost_per_query_usd": 0.010163,
+                "amortized_cost_per_correct_usd": 0.016939
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.209814,
+                "amortized_cost_per_query_usd": 0.002098,
+                "amortized_cost_per_correct_usd": 0.003497
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 1.291614,
+                "amortized_cost_per_query_usd": 0.001292,
+                "amortized_cost_per_correct_usd": 0.002153
+              }
+            }
+          },
+          "memos_oss_v2033": {
+            "api_ingest_usd": 0.1212,
+            "metered_local_compute_storage_ingest_usd": 0.001467,
+            "marginal_query_usd": 0.0005,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.123169,
+                "amortized_cost_per_query_usd": 0.123169,
+                "amortized_cost_per_correct_usd": 0.189491
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.127687,
+                "amortized_cost_per_query_usd": 0.012769,
+                "amortized_cost_per_correct_usd": 0.019644
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.172867,
+                "amortized_cost_per_query_usd": 0.001729,
+                "amortized_cost_per_correct_usd": 0.002659
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 0.624667,
+                "amortized_cost_per_query_usd": 0.000625,
+                "amortized_cost_per_correct_usd": 0.000961
+              }
+            }
+          },
+          "mem0_oss_v221": {
+            "api_ingest_usd": 0.2003,
+            "metered_local_compute_storage_ingest_usd": 0.004374,
+            "marginal_query_usd": 0.00048,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.205156,
+                "amortized_cost_per_query_usd": 0.205156,
+                "amortized_cost_per_correct_usd": 0.273542
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.209494,
+                "amortized_cost_per_query_usd": 0.020949,
+                "amortized_cost_per_correct_usd": 0.027933
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.252874,
+                "amortized_cost_per_query_usd": 0.002529,
+                "amortized_cost_per_correct_usd": 0.003372
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 0.686674,
+                "amortized_cost_per_query_usd": 0.000687,
+                "amortized_cost_per_correct_usd": 0.000916
+              }
+            }
+          },
+          "graphiti_oss_v032": {
+            "api_ingest_usd": 0.564,
+            "metered_local_compute_storage_ingest_usd": 0.001413,
+            "marginal_query_usd": 0.00032,
+            "ratios": {
+              "1:1": {
+                "total_lifecycle_usd": 0.565735,
+                "amortized_cost_per_query_usd": 0.565735,
+                "amortized_cost_per_correct_usd": 2.828674
+              },
+              "1:10": {
+                "total_lifecycle_usd": 0.568633,
+                "amortized_cost_per_query_usd": 0.056863,
+                "amortized_cost_per_correct_usd": 0.284316
+              },
+              "1:100": {
+                "total_lifecycle_usd": 0.597613,
+                "amortized_cost_per_query_usd": 0.005976,
+                "amortized_cost_per_correct_usd": 0.029881
+              },
+              "1:1000": {
+                "total_lifecycle_usd": 0.887413,
+                "amortized_cost_per_query_usd": 0.000887,
+                "amortized_cost_per_correct_usd": 0.004437
+              }
+            }
+          }
+        },
+        "amortization_classification": "MODELED_ESTIMATE across 1:1..1:1000 from measured 1x ingest/query primitives (not separately re-executed 1000x per arm)"
+      },
+      "class_4_end_to_end_100m_answer_generation": {
+        "harness_sha256": "81f361d20712fb8dc2d00a043b63db4bb898de465b201b7e33e0a91073729660",
+        "corpus_bytes": 419430424,
+        "est_corpus_tokens": 104857606,
+        "n_records": 2000702,
+        "corpus_gen_ms": 28502.43,
+        "ingest_ms": 62371.89,
+        "peak_rss_mb": 3446.34,
+        "answering_model": "gemini-3.5-flash-lite",
+        "suite_100": {
+          "n": 100,
+          "correct": 99,
+          "accuracy_pct": 99.0,
+          "retrieval_p50_ms": 1.245,
+          "retrieval_p95_ms": 1.921,
+          "e2e_p50_ms": 583.769,
+          "mean_prompt_tokens": 151.0,
+          "total_cost_usd": 0.007195
+        },
+        "suite_30_all_depths": {
+          "n": 30,
+          "correct": 30,
+          "accuracy_pct": 100.0,
+          "retrieval_p50_ms": 1.348,
+          "retrieval_p95_ms": 1.986,
+          "e2e_p50_ms": 564.644,
+          "mean_prompt_tokens": 163.0,
+          "total_cost_usd": 0.00287
+        },
+        "corpus_token_counting_method": "ESTIMATED_BYTES_PER_TOKEN (bytes // 4)"
+      }
+    },
+    "6_resource_constrained_track_c": {
+      "clarification_note": "In Track C, budgets [512..16384] capped EVIDENCE/CONTEXT tokens (cl100k_base), NOT total prompt tokens. System prompt + question scaffold (~85-95 tokens) causes total provider prompt tokens to exceed the evidence budget (e.g., 595.1 mean total PT under 512 evidence budget). Results are explicitly labeled as evidence-budgeted, never hard total-prompt-budget compliant.",
+      "matched_n60_local_arms_phase1_and_piq002": {
+        "bm25_okapi_budgeted": {
+          "512": {
+            "n": 60,
+            "correct": 17,
+            "accuracy_pct": 28.33,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 639.5,
+            "max_observed_total_prompt_tokens": 680.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 60,
+            "correct": 22,
+            "accuracy_pct": 36.67,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1165.7,
+            "max_observed_total_prompt_tokens": 1241.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 60,
+            "correct": 23,
+            "accuracy_pct": 38.33,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2229.8,
+            "max_observed_total_prompt_tokens": 2401.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 60,
+            "correct": 27,
+            "accuracy_pct": 45.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 4359.4,
+            "max_observed_total_prompt_tokens": 4530.0,
+            "within_total_prompt_budget": false
+          },
+          "8192": {
+            "n": 60,
+            "correct": 30,
+            "accuracy_pct": 50.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 8615.0,
+            "max_observed_total_prompt_tokens": 8949.0,
+            "within_total_prompt_budget": false
+          },
+          "16384": {
+            "n": 60,
+            "correct": 36,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 17105.0,
+            "max_observed_total_prompt_tokens": 17484.0,
+            "within_total_prompt_budget": false
+          }
+        },
+        "dense_rag_budgeted": {
+          "512": {
+            "n": 60,
+            "correct": 15,
+            "accuracy_pct": 25.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 640.3,
+            "max_observed_total_prompt_tokens": 671.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 60,
+            "correct": 19,
+            "accuracy_pct": 31.67,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1169.1,
+            "max_observed_total_prompt_tokens": 1240.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 60,
+            "correct": 21,
+            "accuracy_pct": 35.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2232.2,
+            "max_observed_total_prompt_tokens": 2352.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 60,
+            "correct": 26,
+            "accuracy_pct": 43.33,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 4347.4,
+            "max_observed_total_prompt_tokens": 4532.0,
+            "within_total_prompt_budget": false
+          },
+          "8192": {
+            "n": 60,
+            "correct": 31,
+            "accuracy_pct": 51.67,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 8596.3,
+            "max_observed_total_prompt_tokens": 8949.0,
+            "within_total_prompt_budget": false
+          },
+          "16384": {
+            "n": 60,
+            "correct": 40,
+            "accuracy_pct": 66.67,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 17126.1,
+            "max_observed_total_prompt_tokens": 17987.0,
+            "within_total_prompt_budget": false
+          }
+        },
+        "xlmp_vmn_rc_v220": {
+          "512": {
+            "n": 60,
+            "correct": 8,
+            "accuracy_pct": 13.33,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 673.3,
+            "max_observed_total_prompt_tokens": 714.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 60,
+            "correct": 24,
+            "accuracy_pct": 40.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1228.5,
+            "max_observed_total_prompt_tokens": 1290.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 60,
+            "correct": 35,
+            "accuracy_pct": 58.33,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2081.6,
+            "max_observed_total_prompt_tokens": 2398.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 60,
+            "correct": 37,
+            "accuracy_pct": 61.67,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 2219.7,
+            "max_observed_total_prompt_tokens": 3214.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 60,
+            "correct": 36,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 2219.7,
+            "max_observed_total_prompt_tokens": 3214.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 60,
+            "correct": 36,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 2219.7,
+            "max_observed_total_prompt_tokens": 3214.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "xlmp_vmn_v212": {
+          "512": {
+            "n": 60,
+            "correct": 5,
+            "accuracy_pct": 8.33,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 692.9,
+            "max_observed_total_prompt_tokens": 739.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 60,
+            "correct": 18,
+            "accuracy_pct": 30.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1282.1,
+            "max_observed_total_prompt_tokens": 1355.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 60,
+            "correct": 32,
+            "accuracy_pct": 53.33,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 1824.0,
+            "max_observed_total_prompt_tokens": 2085.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 60,
+            "correct": 33,
+            "accuracy_pct": 55.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 1824.0,
+            "max_observed_total_prompt_tokens": 2085.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 60,
+            "correct": 32,
+            "accuracy_pct": 53.33,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 1824.0,
+            "max_observed_total_prompt_tokens": 2085.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 60,
+            "correct": 31,
+            "accuracy_pct": 51.67,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 1824.0,
+            "max_observed_total_prompt_tokens": 2085.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "xlmp_vmn_rc_v2_rank_compact": {
+          "512": {
+            "n": 60,
+            "correct": 29,
+            "accuracy_pct": 48.33,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 595.1,
+            "max_observed_total_prompt_tokens": 625.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 60,
+            "correct": 32,
+            "accuracy_pct": 53.33,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1144.3,
+            "max_observed_total_prompt_tokens": 1220.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 60,
+            "correct": 33,
+            "accuracy_pct": 55.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2098.3,
+            "max_observed_total_prompt_tokens": 2297.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 60,
+            "correct": 34,
+            "accuracy_pct": 56.67,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 2420.4,
+            "max_observed_total_prompt_tokens": 4072.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 60,
+            "correct": 36,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 2420.4,
+            "max_observed_total_prompt_tokens": 4072.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 60,
+            "correct": 32,
+            "accuracy_pct": 53.33,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 2420.4,
+            "max_observed_total_prompt_tokens": 4072.0,
+            "within_total_prompt_budget": true
+          }
+        }
+      },
+      "matched_n20_oss_vs_xlmp": {
+        "evermemos_oss_806ad055": {
+          "512": {
+            "n": 20,
+            "correct": 5,
+            "accuracy_pct": 25.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 558.5,
+            "max_observed_total_prompt_tokens": 577.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 7,
+            "accuracy_pct": 35.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1099.5,
+            "max_observed_total_prompt_tokens": 1133.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 7,
+            "accuracy_pct": 35.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2182.7,
+            "max_observed_total_prompt_tokens": 2234.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 3159.9,
+            "max_observed_total_prompt_tokens": 4035.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 3159.9,
+            "max_observed_total_prompt_tokens": 4035.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 3159.9,
+            "max_observed_total_prompt_tokens": 4035.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "mem0_oss_v221": {
+          "512": {
+            "n": 20,
+            "correct": 14,
+            "accuracy_pct": 70.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 604.5,
+            "max_observed_total_prompt_tokens": 620.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1092.0,
+            "max_observed_total_prompt_tokens": 1208.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 16,
+            "accuracy_pct": 80.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 1102.5,
+            "max_observed_total_prompt_tokens": 1340.0,
+            "within_total_prompt_budget": true
+          },
+          "4096": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 1102.5,
+            "max_observed_total_prompt_tokens": 1340.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 1102.5,
+            "max_observed_total_prompt_tokens": 1340.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 1102.5,
+            "max_observed_total_prompt_tokens": 1340.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "memos_oss_v2033": {
+          "512": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 556.0,
+            "max_observed_total_prompt_tokens": 571.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1068.2,
+            "max_observed_total_prompt_tokens": 1119.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 1148.8,
+            "max_observed_total_prompt_tokens": 1415.0,
+            "within_total_prompt_budget": true
+          },
+          "4096": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 1148.8,
+            "max_observed_total_prompt_tokens": 1415.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 1148.8,
+            "max_observed_total_prompt_tokens": 1415.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 1148.8,
+            "max_observed_total_prompt_tokens": 1415.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "xlmp_vmn_rc_v2_rank_compact": {
+          "512": {
+            "n": 20,
+            "correct": 11,
+            "accuracy_pct": 55.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 596.5,
+            "max_observed_total_prompt_tokens": 622.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1138.4,
+            "max_observed_total_prompt_tokens": 1181.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2082.2,
+            "max_observed_total_prompt_tokens": 2278.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 2323.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 2323.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 2323.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "bm25_okapi_budgeted": {
+          "512": {
+            "n": 20,
+            "correct": 8,
+            "accuracy_pct": 40.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 638.8,
+            "max_observed_total_prompt_tokens": 662.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 9,
+            "accuracy_pct": 45.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1164.9,
+            "max_observed_total_prompt_tokens": 1205.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 9,
+            "accuracy_pct": 45.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2225.1,
+            "max_observed_total_prompt_tokens": 2292.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 4363.8,
+            "max_observed_total_prompt_tokens": 4487.0,
+            "within_total_prompt_budget": false
+          },
+          "8192": {
+            "n": 20,
+            "correct": 13,
+            "accuracy_pct": 65.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 8616.9,
+            "max_observed_total_prompt_tokens": 8774.0,
+            "within_total_prompt_budget": false
+          },
+          "16384": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 17145.0,
+            "max_observed_total_prompt_tokens": 17445.0,
+            "within_total_prompt_budget": false
+          }
+        },
+        "dense_rag_budgeted": {
+          "512": {
+            "n": 20,
+            "correct": 8,
+            "accuracy_pct": 40.0,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 640.4,
+            "max_observed_total_prompt_tokens": 662.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 20,
+            "correct": 8,
+            "accuracy_pct": 40.0,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1169.5,
+            "max_observed_total_prompt_tokens": 1206.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 20,
+            "correct": 8,
+            "accuracy_pct": 40.0,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2228.1,
+            "max_observed_total_prompt_tokens": 2312.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 20,
+            "correct": 12,
+            "accuracy_pct": 60.0,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 4343.6,
+            "max_observed_total_prompt_tokens": 4482.0,
+            "within_total_prompt_budget": false
+          },
+          "8192": {
+            "n": 20,
+            "correct": 15,
+            "accuracy_pct": 75.0,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 8577.7,
+            "max_observed_total_prompt_tokens": 8778.0,
+            "within_total_prompt_budget": false
+          },
+          "16384": {
+            "n": 20,
+            "correct": 14,
+            "accuracy_pct": 70.0,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 17128.7,
+            "max_observed_total_prompt_tokens": 17604.0,
+            "within_total_prompt_budget": false
+          }
+        }
+      },
+      "matched_n14_hindsight_subset_vs_xlmp": {
+        "hindsight_oss_v130": {
+          "512": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 534.6,
+            "max_observed_total_prompt_tokens": 572.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1055.6,
+            "max_observed_total_prompt_tokens": 1108.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 14,
+            "correct": 10,
+            "accuracy_pct": 71.43,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2096.5,
+            "max_observed_total_prompt_tokens": 2184.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 4104.4,
+            "max_observed_total_prompt_tokens": 4338.0,
+            "within_total_prompt_budget": false
+          },
+          "8192": {
+            "n": 14,
+            "correct": 11,
+            "accuracy_pct": 78.57,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 4481.3,
+            "max_observed_total_prompt_tokens": 4689.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 14,
+            "correct": 11,
+            "accuracy_pct": 78.57,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 4481.3,
+            "max_observed_total_prompt_tokens": 4689.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "mem0_oss_v221": {
+          "512": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 602.6,
+            "max_observed_total_prompt_tokens": 620.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 14,
+            "correct": 10,
+            "accuracy_pct": 71.43,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1078.9,
+            "max_observed_total_prompt_tokens": 1208.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 14,
+            "correct": 10,
+            "accuracy_pct": 71.43,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 1082.6,
+            "max_observed_total_prompt_tokens": 1232.0,
+            "within_total_prompt_budget": true
+          },
+          "4096": {
+            "n": 14,
+            "correct": 10,
+            "accuracy_pct": 71.43,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 1082.6,
+            "max_observed_total_prompt_tokens": 1232.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 14,
+            "correct": 10,
+            "accuracy_pct": 71.43,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 1082.6,
+            "max_observed_total_prompt_tokens": 1232.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 14,
+            "correct": 11,
+            "accuracy_pct": 78.57,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 1082.6,
+            "max_observed_total_prompt_tokens": 1232.0,
+            "within_total_prompt_budget": true
+          }
+        },
+        "xlmp_vmn_rc_v2_rank_compact": {
+          "512": {
+            "n": 14,
+            "correct": 8,
+            "accuracy_pct": 57.14,
+            "evidence_token_budget": 512,
+            "mean_total_prompt_tokens": 592.6,
+            "max_observed_total_prompt_tokens": 622.0,
+            "within_total_prompt_budget": false
+          },
+          "1024": {
+            "n": 14,
+            "correct": 8,
+            "accuracy_pct": 57.14,
+            "evidence_token_budget": 1024,
+            "mean_total_prompt_tokens": 1136.5,
+            "max_observed_total_prompt_tokens": 1181.0,
+            "within_total_prompt_budget": false
+          },
+          "2048": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 2048,
+            "mean_total_prompt_tokens": 2050.1,
+            "max_observed_total_prompt_tokens": 2278.0,
+            "within_total_prompt_budget": false
+          },
+          "4096": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 4096,
+            "mean_total_prompt_tokens": 2252.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          },
+          "8192": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 8192,
+            "mean_total_prompt_tokens": 2252.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          },
+          "16384": {
+            "n": 14,
+            "correct": 9,
+            "accuracy_pct": 64.29,
+            "evidence_token_budget": 16384,
+            "mean_total_prompt_tokens": 2252.2,
+            "max_observed_total_prompt_tokens": 3292.0,
+            "within_total_prompt_budget": true
+          }
+        }
+      }
+    },
+    "7_pareto_optimal_accuracy_vs_lifecycle_cost_full_500": [
+      {
+        "arm_id": "xlmp_rc_v2__gemini_35_flash_lite",
+        "architecture": "ExergyNet xLMP RC v2",
+        "answering_model": "gemini-3.5-flash-lite",
+        "accuracy_pct": 67.8,
+        "prompt_tokens_mean": 2673.3,
+        "lifecycle_cost_per_correct_usd": 0.001466,
+        "marginal_cost_per_correct_usd": 0.001416
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_38_flash",
+        "architecture": "ExergyNet xLMP RC v2",
+        "answering_model": "gemini-3.8-flash",
+        "accuracy_pct": 78.8,
+        "prompt_tokens_mean": 2673.3,
+        "lifecycle_cost_per_correct_usd": 0.002879,
+        "marginal_cost_per_correct_usd": 0.002835
+      },
+      {
+        "arm_id": "bm25_top5__gemini_38_flash",
+        "architecture": "BM25 Top-5 Baseline",
+        "answering_model": "gemini-3.8-flash",
+        "accuracy_pct": 80.6,
+        "prompt_tokens_mean": 14782.5,
+        "lifecycle_cost_per_correct_usd": 0.014028,
+        "marginal_cost_per_correct_usd": 0.013987
+      },
+      {
+        "arm_id": "xlmp_rc_v2__gemini_4_argon",
+        "architecture": "ExergyNet xLMP RC v2",
+        "answering_model": "gemini-4-argon",
+        "accuracy_pct": 80.8,
+        "prompt_tokens_mean": 2697.4,
+        "lifecycle_cost_per_correct_usd": 0.015369,
+        "marginal_cost_per_correct_usd": 0.015326
+      }
+    ]
+  },
+  "paired_statistics": {
+    "schema_version": "EPIES_001_PAIRED_STATISTICS_V1",
+    "generated_utc": "2026-12-02T17:01:16.626984+00:00",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261202,
+    "confidence_level": 0.95,
+    "correction_method": "HOLM_BONFERRONI",
+    "non_inferiority_margin_pp": -3.0,
+    "matched_gemini_35_flash_lite_family": [
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_phase1_rc_v1",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 316,
+        "diff_pp": 4.6,
+        "bootstrap_95_ci_pp": [
+          0.8,
+          8.4
+        ],
+        "mcnemar": {
+          "both_correct": 281,
+          "a_only": 58,
+          "b_only": 35,
+          "both_wrong": 126,
+          "p_value": 0.022019
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.088076
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_bm25_top5",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 334,
+        "diff_pp": 1.0,
+        "bootstrap_95_ci_pp": [
+          -3.2,
+          5.2
+        ],
+        "mcnemar": {
+          "both_correct": 279,
+          "a_only": 60,
+          "b_only": 55,
+          "both_wrong": 106,
+          "p_value": 0.709323
+        },
+        "non_inferior_at_minus_3pp": false,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 1.0
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_dense_rag",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 309,
+        "diff_pp": 6.0,
+        "bootstrap_95_ci_pp": [
+          1.2,
+          10.8
+        ],
+        "mcnemar": {
+          "both_correct": 250,
+          "a_only": 89,
+          "b_only": 59,
+          "both_wrong": 102,
+          "p_value": 0.016841
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.084205
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_oracle",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 369,
+        "diff_pp": -6.0,
+        "bootstrap_95_ci_pp": [
+          -10.2,
+          -1.8
+        ],
+        "mcnemar": {
+          "both_correct": 296,
+          "a_only": 43,
+          "b_only": 73,
+          "both_wrong": 88,
+          "p_value": 0.006832
+        },
+        "non_inferior_at_minus_3pp": false,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.04781
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_evermemos_500",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 306,
+        "diff_pp": 6.6,
+        "bootstrap_95_ci_pp": [
+          2.0,
+          11.2
+        ],
+        "mcnemar": {
+          "both_correct": 252,
+          "a_only": 87,
+          "b_only": 54,
+          "both_wrong": 107,
+          "p_value": 0.00683
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.04781
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_hindsight_500",
+        "n_paired": 500,
+        "arm_a_correct": 339,
+        "arm_b_correct": 274,
+        "diff_pp": 13.0,
+        "bootstrap_95_ci_pp": [
+          7.8,
+          18.0
+        ],
+        "mcnemar": {
+          "both_correct": 220,
+          "a_only": 119,
+          "b_only": 54,
+          "both_wrong": 107,
+          "p_value": 1e-06
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 9e-06
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_memos_100",
+        "n_paired": 100,
+        "arm_a_correct": 63,
+        "arm_b_correct": 62,
+        "diff_pp": 1.0,
+        "bootstrap_95_ci_pp": [
+          -10.0,
+          11.0
+        ],
+        "mcnemar": {
+          "both_correct": 48,
+          "a_only": 15,
+          "b_only": 14,
+          "both_wrong": 23,
+          "p_value": 1.0
+        },
+        "non_inferior_at_minus_3pp": false,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 1.0
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_mem0_100",
+        "n_paired": 100,
+        "arm_a_correct": 63,
+        "arm_b_correct": 55,
+        "diff_pp": 8.0,
+        "bootstrap_95_ci_pp": [
+          -2.0,
+          18.0
+        ],
+        "mcnemar": {
+          "both_correct": 45,
+          "a_only": 18,
+          "b_only": 10,
+          "both_wrong": 27,
+          "p_value": 0.184933
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.554799
+      },
+      {
+        "comparison": "xlmp_rc_v2_35fl_vs_graphiti_50",
+        "n_paired": 50,
+        "arm_a_correct": 32,
+        "arm_b_correct": 17,
+        "diff_pp": 30.0,
+        "bootstrap_95_ci_pp": [
+          14.0,
+          46.0
+        ],
+        "mcnemar": {
+          "both_correct": 14,
+          "a_only": 18,
+          "b_only": 3,
+          "both_wrong": 15,
+          "p_value": 0.00149
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.01192
+      }
+    ],
+    "matched_gemini_38_flash_and_frontier_family": [
+      {
+        "comparison": "xlmp_rc_v2_38f_vs_bm25_38f",
+        "n_paired": 500,
+        "arm_a_correct": 394,
+        "arm_b_correct": 403,
+        "diff_pp": -1.8,
+        "bootstrap_95_ci_pp": [
+          -5.0,
+          1.4
+        ],
+        "mcnemar": {
+          "both_correct": 365,
+          "a_only": 29,
+          "b_only": 38,
+          "both_wrong": 68,
+          "p_value": 0.328432
+        },
+        "non_inferior_at_minus_3pp": false,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.328432
+      },
+      {
+        "comparison": "xlmp_rc_v2_38f_vs_oracle_38f",
+        "n_paired": 500,
+        "arm_a_correct": 394,
+        "arm_b_correct": 444,
+        "diff_pp": -10.0,
+        "bootstrap_95_ci_pp": [
+          -13.8,
+          -6.2
+        ],
+        "mcnemar": {
+          "both_correct": 370,
+          "a_only": 24,
+          "b_only": 74,
+          "both_wrong": 32,
+          "p_value": 0.0
+        },
+        "non_inferior_at_minus_3pp": false,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.0
+      },
+      {
+        "comparison": "xlmp_argon_vs_xlmp_38f",
+        "n_paired": 500,
+        "arm_a_correct": 404,
+        "arm_b_correct": 394,
+        "diff_pp": 2.0,
+        "bootstrap_95_ci_pp": [
+          0.2,
+          4.0
+        ],
+        "mcnemar": {
+          "both_correct": 387,
+          "a_only": 17,
+          "b_only": 7,
+          "both_wrong": 89,
+          "p_value": 0.063915
+        },
+        "non_inferior_at_minus_3pp": true,
+        "equivalence_proven_from_nonsignificant_p": false,
+        "holm_bonferroni_p": 0.12783
+      }
+    ]
+  },
+  "historical_campaigns_preserved_separately": [
+    {
+      "id": "EDT-BENCH-003-GBENCH",
+      "doi": "10.5281/zenodo.24685204",
+      "date": "2026-11-29",
+      "model": "vanguard-pro (Qwen/Qwen2.5-14B-Instruct-AWQ)"
+    },
+    {
+      "id": "EDT-BENCH-001",
+      "doi": "10.5281/zenodo.24544305",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "ExergyNet-V5",
+      "doi": "10.5281/zenodo.24021817",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "CDCP-2026",
+      "doi": "10.5281/zenodo.24728558",
+      "date": "2026-12-01"
+    }
+  ]
+}

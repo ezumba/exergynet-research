@@ -1,0 +1,14 @@
+{
+  "tariff_basis": "VERIFIED_PROVIDER_TARIFFS",
+  "local_compute_rates_usd": {
+    "cpu_per_vcpu_hr": 0.04,
+    "ram_per_gib_hr": 0.005,
+    "storage_per_gb_month": 0.1
+  },
+  "initial_ingestion_usd": 0.0,
+  "answer_generation_usd": 1.086779,
+  "independent_judging_usd": 0.030383,
+  "local_compute_ram_storage_usd": 0.017504,
+  "total_expenditure_usd": 1.134666,
+  "energy_telemetry_source": "ENERGY_NOT_OBSERVABLE"
+}

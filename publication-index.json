@@ -1,10 +1,55 @@
 {
-  "index_version": "1.1",
+  "index_version": "1.2",
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "publications": [
+    {
+      "id": "EDT-BENCH-005-PIQ",
+      "standard_version": "EPIES-001-v1.1-RC1",
+      "type": "benchmark_and_evaluation_standard",
+      "title": "ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard",
+      "date": "2026-12-02",
+      "status": "PUBLISHED",
+      "authorization_date": "2026-12-02",
+      "license": "CC-BY-4.0 (report/data/spec); Apache-2.0 (validator/tooling)",
+      "doi": null,
+      "doi_pending": true,
+      "doi_registrar": "Zenodo",
+      "doi_status_note": "Sealed deposition package prepared; awaiting authorized ZENODO_TOKEN for permanent DOI minting.",
+      "huggingface_url": "https://huggingface.co/datasets/ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ",
+      "evidence_explorer_url": "https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer",
+      "pypi_package": "exergynet-gbench==0.2.0",
+      "path": "benchmarks/EDT-BENCH-005-PIQ/",
+      "standard_path": "standards/EPIES-001/",
+      "report_file": "benchmarks/EDT-BENCH-005-PIQ/EDT_BENCH_005_PIQ_PUBLIC_REPORT.md",
+      "validator_checks": "20/20 PASS (QUALIFICATION-003)",
+      "website_url": "https://exergynet.org/research-edt-bench-005-piq.html",
+      "onboarding_url": "https://exergynet.org/epies-001-onboarding.html",
+      "related_dois": [
+        "10.5281/zenodo.24021817",
+        "10.5281/zenodo.24544305",
+        "10.5281/zenodo.24685204",
+        "10.5281/zenodo.24728558"
+      ],
+      "key_results": {
+        "benchmark": "LongMemEval-S",
+        "n_questions_full": 500,
+        "xlmp_rc_v2_gemini_4_argon": "80.80% (404/500)",
+        "xlmp_rc_v2_gemini_38_flash": "78.80% (394/500; -81.92% prompt tokens vs BM25; -80.18% gen cost/correct; 5.05x correct/$; -1.80 pp vs BM25, non-inferiority at -3pp not established)",
+        "xlmp_rc_v2_gemini_35_flash_lite": "67.80% (339/500)",
+        "evermemos_oss_500": "61.20% (306/500; xLMP +6.60 pp, bootstrap 95% CI [+2.00, +11.20] pp, McNemar p=0.00683, Holm p=0.04781)",
+        "hindsight_oss_500": "54.80% (274/500; 18/500 final failures retained in denominator)",
+        "bounded_oss_subsets_separate": "MemOS OSS 62/100 (62.00%), Mem0 OSS 55/100 (55.00%), Graphiti OSS 17/50 (34.00%)"
+      },
+      "citation": {
+        "authors": ["EDT INC"],
+        "year": 2026,
+        "venue": "ExergyNet Research",
+        "bibtex_key": "EDT-BENCH-005-PIQ"
+      }
+    },
     {
       "id": "CDCP-2026",
       "type": "scientific_preprint",

@@ -190,4 +190,4 @@ This publication strictly limits all claims to directly measured evidence:
 - **CDCP-2026 Preprint:** DOI `10.5281/zenodo.24728558` (preserved independently)
 - **Open Validator & Standard (`EPIES-001-v1.1-RC1`):** `https://github.com/ezumba/exergynet-research/tree/main/standards/EPIES-001`
 - **Installable Developer Distribution:** `pip install exergynet-gbench==0.2.0` (`exergynet-epies verify ...`)
-- **Hugging Face Dataset & Explorer:** `https://huggingface.co/datasets/ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ` and `https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer`
+- **Hugging Face Dataset & Explorer:** `https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ` and `https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer`

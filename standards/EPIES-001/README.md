@@ -3,7 +3,7 @@
 **Status:** `PUBLICATION_AUTHORIZED` (Hardened Candidate Standard `EPIES-001-v1.1-RC1`, released 2026-12-02 by EDT INC)  
 **Companion Benchmark Report:** [EDT-BENCH-005-PIQ](../../benchmarks/EDT-BENCH-005-PIQ/README.md) · [Web Report & Leaderboards](https://exergynet.org/research-edt-bench-005-piq.html) · [Developer Onboarding](https://exergynet.org/epies-001-onboarding.html)  
 **PyPI Distribution:** `pip install exergynet-gbench==0.2.0` (`exergynet-epies`)  
-**Hugging Face Dataset & Explorer:** [ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ](https://huggingface.co/datasets/ExergynetSI/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ) · [ExergyNet Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer)  
+**Hugging Face Dataset & Explorer:** [exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ](https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ) · [ExergyNet Evidence Explorer](https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer)  
 **Historical Research Lineage:** `EDT-BENCH-001` (`10.5281/zenodo.24544305`), `EDT-BENCH-003` (`10.5281/zenodo.24685204`), `ExergyNet V5` (`10.5281/zenodo.24021817`), `CDCP-2026` (`10.5281/zenodo.24728558`). *(Zenodo DOI for `EDT-BENCH-005-PIQ / EPIES-001-v1.1-RC1` pending minting via sealed deposition package.)*
 
 ## Executable 7-Step Developer Workflow

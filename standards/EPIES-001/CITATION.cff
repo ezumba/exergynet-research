@@ -3,6 +3,7 @@ message: "If you use the EPIES-001-v1.1-RC1 evaluation standard, validator, or E
 title: "ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard"
 version: "EPIES-001-v1.1-RC1"
 date-released: "2026-12-02"
+doi: "10.5281/zenodo.24763046"
 license: "CC-BY-4.0"
 url: "https://exergynet.org/research-edt-bench-005-piq.html"
 repository-code: "https://github.com/ezumba/exergynet-research/tree/main/standards/EPIES-001"

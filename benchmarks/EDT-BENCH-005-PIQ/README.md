@@ -2,6 +2,8 @@
 
 Sanitized scientific evidence, independently reconstructed statistics, symmetrical lifecycle economic accounting, and orthogonal EPIES-001 leaderboard views.
 
+- **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.24763046](https://doi.org/10.5281/zenodo.24763046) (Concept DOI `10.5281/zenodo.24763045`)
+- **E4 Independent Reproduction Invitation:** [standards/EPIES-001/E4_INDEPENDENT_REPRODUCTION_INVITATION.md](../../standards/EPIES-001/E4_INDEPENDENT_REPRODUCTION_INVITATION.md)
 - **Full Scientific Report:** [EDT_BENCH_005_PIQ_PUBLIC_REPORT.md](EDT_BENCH_005_PIQ_PUBLIC_REPORT.md)
 - **Machine-Readable Leaderboards (5 Orthogonal Axes, Zero Composite Score):** [LEADERBOARD_VIEWS.json](LEADERBOARD_VIEWS.json)
 - **Independently Reconstructed Metrics:** [BENCHMARK_METRIC_RECONSTRUCTION.json](BENCHMARK_METRIC_RECONSTRUCTION.json)

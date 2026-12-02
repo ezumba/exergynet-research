@@ -9,7 +9,7 @@ abstract: >-
   Official ExergyNet research publications, computational necessity formalisms,
   computational efficiency evaluations, EPIES-001-v1.1-RC1 evaluation standard and validator,
   benchmark results, and approved reproducibility materials. Published by ExergyNet Research /
-  EDT INC. Includes EDT-BENCH-005-PIQ & EPIES-001-v1.1-RC1, CDCP-2026 (doi: 10.5281/zenodo.24728558),
+  EDT INC. Includes EDT-BENCH-005-PIQ & EPIES-001-v1.1-RC1 (doi: 10.5281/zenodo.24763046), CDCP-2026 (doi: 10.5281/zenodo.24728558),
   EDT-BENCH-003 (doi: 10.5281/zenodo.24685204), EDT-BENCH-001 (doi: 10.5281/zenodo.24544305),
   and ExergyNet V5 (doi: 10.5281/zenodo.24021817).
 authors:

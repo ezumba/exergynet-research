@@ -14,13 +14,13 @@
       "status": "PUBLISHED",
       "authorization_date": "2026-12-02",
       "license": "CC-BY-4.0 (report/data/spec); Apache-2.0 (validator/tooling)",
-      "doi": null,
-      "doi_pending": true,
+      "doi": "10.5281/zenodo.24763046",
+      "doi_pending": false,
       "doi_registrar": "Zenodo",
-      "doi_status_note": "Sealed deposition package prepared; awaiting authorized ZENODO_TOKEN for permanent DOI minting.",
+      "doi_status_note": "Permanent Zenodo DOI minted and independently verified live (10.5281/zenodo.24763046, Concept DOI 10.5281/zenodo.24763045, 17/17 files MD5-verified).",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ",
       "evidence_explorer_url": "https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer",
-      "pypi_package": "exergynet-gbench==0.2.0",
+      "pypi_package": "exergynet-gbench==0.2.1",
       "path": "benchmarks/EDT-BENCH-005-PIQ/",
       "standard_path": "standards/EPIES-001/",
       "report_file": "benchmarks/EDT-BENCH-005-PIQ/EDT_BENCH_005_PIQ_PUBLIC_REPORT.md",
@@ -44,11 +44,17 @@
         "bounded_oss_subsets_separate": "MemOS OSS 62/100 (62.00%), Mem0 OSS 55/100 (55.00%), Graphiti OSS 17/50 (34.00%)"
       },
       "citation": {
-        "authors": ["EDT INC"],
+        "authors": [
+          "EDT INC"
+        ],
         "year": 2026,
         "venue": "ExergyNet Research",
         "bibtex_key": "EDT-BENCH-005-PIQ"
-      }
+      },
+      "concept_doi": "10.5281/zenodo.24763045",
+      "doi_url": "https://doi.org/10.5281/zenodo.24763046",
+      "zenodo_record_url": "https://zenodo.org/records/24763046",
+      "e4_reproduction_invitation": "standards/EPIES-001/E4_INDEPENDENT_REPRODUCTION_INVITATION.md"
     },
     {
       "id": "CDCP-2026",
@@ -76,7 +82,9 @@
         "10.5281/zenodo.24685204"
       ],
       "citation": {
-        "authors": ["Seven Ezumba"],
+        "authors": [
+          "Seven Ezumba"
+        ],
         "orcid": "0009-0008-4212-1739",
         "year": 2026,
         "venue": "ExergyNet Research / Zenodo Preprint",
@@ -119,7 +127,9 @@
         "benchmark": "LongMemEval-S"
       },
       "citation": {
-        "authors": ["EDT INC"],
+        "authors": [
+          "EDT INC"
+        ],
         "year": 2026,
         "venue": "ExergyNet Research",
         "arxiv": null,
@@ -152,7 +162,9 @@
         "benchmark": "LongMemEval-S"
       },
       "citation": {
-        "authors": ["EDT INC"],
+        "authors": [
+          "EDT INC"
+        ],
         "year": 2026,
         "venue": "ExergyNet Research",
         "arxiv": null,

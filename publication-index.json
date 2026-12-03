@@ -1,5 +1,5 @@
 {
-  "index_version": "1.3",
+  "index_version": "1.4",
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
@@ -174,6 +174,26 @@
     }
   ],
   "cross_references": [
+    {
+      "id": "EDT-BENCH-002",
+      "type": "sanitized_qualification_overview",
+      "title": "Governed Multi-Agent Coordination, Organizational Continuity & Single-Host LNES-22.R Qualification",
+      "date": "2026-12-03",
+      "status": "PUBLISHED_SANITIZED_OVERVIEW",
+      "doi": null,
+      "website_url": "https://exergynet.org/research-edt-bench-002.html",
+      "scope_note": "Sanitized WHAT-not-HOW overview (8/8 operational categories, 17/17 consequence vectors, 0 unauthorized side effects, 0 accounting imbalance, qualified dormant idle, single-host LNES-22.R 20/22 gates; multi-node federation open; internal artifacts withheld; 0 external E4 reproductions)."
+    },
+    {
+      "id": "EDT-BENCH-004",
+      "type": "sanitized_framework_overview",
+      "title": "Computational Energetics Accounting Framework & Accelerator Evaluation Readiness",
+      "date": "2026-12-03",
+      "status": "PUBLISHED_BOUNDED_OVERVIEW_PHYSICAL_EXECUTION_PENDING",
+      "doi": null,
+      "website_url": "https://exergynet.org/research-edt-bench-004.html",
+      "scope_note": "Bounded analytical accounting framework and accelerator protocol readiness overview only. Physical hardware energetics runs remain unexecuted; sensitivity grids, negative-cost thresholds, internal cost comparisons, and Type-II TS-22..25 details strictly withheld."
+    },
     {
       "id": "ExergyNet-V5",
       "type": "research_paper",

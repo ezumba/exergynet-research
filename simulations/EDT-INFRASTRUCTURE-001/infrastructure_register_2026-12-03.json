@@ -1,0 +1,259 @@
+{
+  "campaign_id": "EDT-INFRASTRUCTURE-001",
+  "register_date": "2026-12-03",
+  "classification": "PROSPECTIVE_INFRASTRUCTURE_PARTNER_REGISTER",
+  "liqid_system_presets": {
+    "4": {
+      "gpus": 4,
+      "chassis": 1,
+      "hbm3eGb": 576,
+      "fp8Pf": 9.2,
+      "estPowerKw": 4.95,
+      "rackUnits": "6U",
+      "msrpUsd": 280950,
+      "cxlTb": 10
+    },
+    "8": {
+      "gpus": 8,
+      "chassis": 1,
+      "hbm3eGb": 1152,
+      "fp8Pf": 18.4,
+      "estPowerKw": 8.5,
+      "rackUnits": "10U",
+      "msrpUsd": null,
+      "cxlTb": 20
+    },
+    "10": {
+      "gpus": 10,
+      "chassis": 1,
+      "hbm3eGb": 1440,
+      "fp8Pf": 23,
+      "estPowerKw": 10.2,
+      "rackUnits": "10U",
+      "msrpUsd": null,
+      "cxlTb": 40
+    },
+    "20": {
+      "gpus": 20,
+      "chassis": 2,
+      "hbm3eGb": 2880,
+      "fp8Pf": 46,
+      "estPowerKw": 16.5,
+      "rackUnits": "14U",
+      "msrpUsd": null,
+      "cxlTb": 80
+    },
+    "30": {
+      "gpus": 30,
+      "chassis": 3,
+      "hbm3eGb": 4320,
+      "fp8Pf": 69,
+      "estPowerKw": 22,
+      "rackUnits": "14U-15U",
+      "msrpUsd": null,
+      "cxlTb": 160
+    }
+  },
+  "companies": [
+    {
+      "slug": "liqid",
+      "name": "LIQID",
+      "category": "Composable infrastructure",
+      "priority": "Immediate",
+      "hasPersonalizedPage": true,
+      "url": "/infrastructure/liqid",
+      "deliveryModel": "LIQID Matrix software + PCIe Gen5 / CXL 2.0 expansion chassis + LIQID as a Service (single-tenant managed)",
+      "hardwareArchitecture": "UltraStack 30 (4-30x AMD Instinct MI350P w/ 4.32 TB HBM3E on Supermicro EPYC 9005), SmartStack, EX-5410C CXL 2.0 (up to 160 TB DRAM), NVIDIA H200 NVL / B200 / RTX PRO 6000",
+      "integrationPoint": "Co-optimize physical GPU/CXL KV-cache pooling with ExergyNet logical context compression (open-source vLLM on ROCm / CUDA HTTP inference boundary)",
+      "engagementStatus": "Active indirect dialogue (Charles Mbata; LIQID representative proposed EDT-BENCH-001 test)",
+      "primarySources": [
+        {
+          "label": "LIQID UltraStack AMD MI350P",
+          "date": "2026-12-03",
+          "url": "https://www.liqid.com/products/ultrastack-amd-mi350p"
+        },
+        {
+          "label": "LIQID & AMD at SC26",
+          "date": "2026-11-12",
+          "url": "https://www.liqid.com/blog/liqid-amd-sc26"
+        },
+        {
+          "label": "LIQID as a Service Release",
+          "date": "2026-11-18",
+          "url": "https://www.liqid.com/press-releases/liqid-announces-liqid-as-a-service"
+        }
+      ]
+    },
+    {
+      "slug": "amd",
+      "name": "AMD",
+      "category": "Accelerator manufacturer",
+      "priority": "High",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Data center Instinct accelerators, EPYC 9005 CPUs, ROCm open software & AMD Enterprise AI Reference Stack (OEM/CSP ecosystem)",
+      "hardwareArchitecture": "Instinct MI350P (144 GB HBM3E PCIe, 4 TB/s), MI350X / MI355X OAM (288 GB HBM3E, 8 TB/s, MXFP4/MXFP6), ROCm + vLLM",
+      "integrationPoint": "Cross-architecture ROCm validation & amdsmi telemetry integration beyond NVIDIA-only experimental environments",
+      "engagementStatus": "Prospective ecosystem pathway (not an established partner)",
+      "primarySources": [
+        {
+          "label": "AMD Instinct MI350 Series",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia",
+      "name": "NVIDIA",
+      "category": "Accelerator manufacturer",
+      "priority": "High",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "HGX / DGX / GB200 & GB300 NVL72 platforms, CUDA-X, TensorRT-LLM, NIM, Run:ai orchestration",
+      "hardwareArchitecture": "Hopper (H100/H200 NVL), Blackwell (B200/B300/GB200/GB300 NVL72), Vera Rubin NVL72",
+      "integrationPoint": "NIM / vLLM sidecar context optimization + NVML / DCGM physical energy qualification (BENCH-004 target)",
+      "engagementStatus": "Prospective target (existing H200 / L4 empirical baselines only; no vendor endorsement)",
+      "primarySources": [
+        {
+          "label": "NVIDIA Blackwell Architecture",
+          "date": "2026-12-03",
+          "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"
+        }
+      ]
+    },
+    {
+      "slug": "gigaio",
+      "name": "GigaIO",
+      "category": "Composable infrastructure",
+      "priority": "Medium",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "FabreX PCIe/CXL composable fabric + Gryf ruggedized multi-sled edge AI supercomputer",
+      "hardwareArchitecture": "AMD EPYC compute sleds + up to 5 datacenter GPUs (H100 NVL / L40S / RTX 6000) + up to 5 PB storage sleds",
+      "integrationPoint": "Disaggregated GPU fabric + low-footprint edge persistent-state inference",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "GigaIO Gryf & Composable Platform",
+          "date": "2026-12-03",
+          "url": "https://www.gigaio.com/"
+        }
+      ]
+    },
+    {
+      "slug": "supermicro",
+      "name": "Supermicro",
+      "category": "Server manufacturer",
+      "priority": "High",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Modular Building Block GPU servers & rack-scale turnkey AI clusters (also underlying host for LIQID UltraStack MI350P)",
+      "hardwareArchitecture": "Dual-socket AMD EPYC 9005 & Intel Xeon AI servers supporting NVIDIA HGX/MGX and AMD Instinct MI350P/MI355X",
+      "integrationPoint": "Reference AI system stack bundling xLMP state engine with turnkey inference servers",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "AMD MI350P Partner Quote (Supermicro)",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "dell",
+      "name": "Dell Technologies",
+      "category": "Enterprise infrastructure",
+      "priority": "High",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Dell AI Factory + PowerEdge XE/MX enterprise servers (also LIQID SmartStack MX & UltraStack L40S partner)",
+      "hardwareArchitecture": "PowerEdge servers with NVIDIA Blackwell/Hopper and AMD Instinct MI350P PCIe accelerators",
+      "integrationPoint": "On-premises private AI inference productivity & persistent enterprise agent memory",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "AMD MI350P Partner Quote (Dell PowerEdge)",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "hpe",
+      "name": "Hewlett Packard Enterprise",
+      "category": "Enterprise infrastructure",
+      "priority": "High",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "HPE Private Cloud AI & ProLiant Gen11/Gen12 compute + Cray supercomputing",
+      "hardwareArchitecture": "HPE ProLiant servers supporting NVIDIA Enterprise AI & AMD Instinct MI350P",
+      "integrationPoint": "Enterprise & sovereign air-gapped persistent intelligence deployments",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "AMD MI350P Partner Quote (HPE ProLiant)",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "cisco",
+      "name": "Cisco",
+      "category": "Data center infrastructure",
+      "priority": "Medium",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Cisco UCS AI pods + Nexus HyperFabric / Silicon One data center networking + security",
+      "hardwareArchitecture": "UCS accelerated compute nodes + high-radix Ethernet AI fabrics (also LIQID ecosystem partner)",
+      "integrationPoint": "Network-efficient inference reducing prompt payload transmission across AI pods",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "AMD MI350P Partner Quote (Cisco Compute)",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "lenovo",
+      "name": "Lenovo",
+      "category": "Enterprise computing",
+      "priority": "Medium",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Lenovo Hybrid AI Advantage & ThinkSystem Neptune liquid/air-cooled GPU servers",
+      "hardwareArchitecture": "ThinkSystem AI servers supporting NVIDIA HGX/MGX and AMD Instinct MI350P",
+      "integrationPoint": "Private enterprise AI inference throughput & thermal envelope optimization",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "AMD MI350P Partner Quote (Lenovo ISG)",
+          "date": "2026-12-03",
+          "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html"
+        }
+      ]
+    },
+    {
+      "slug": "memverge",
+      "name": "MemVerge",
+      "category": "Memory infrastructure software",
+      "priority": "Medium",
+      "hasPersonalizedPage": false,
+      "url": "/infrastructure/#register",
+      "deliveryModel": "Memory Machine X (CXL memory tiering software) + MemMachine open-source agent memory + MemoryBox",
+      "hardwareArchitecture": "Software-defined CXL DRAM / NVMe tiering over standard x86 & GPU hosts",
+      "integrationPoint": "CXL memory-tiering interoperability with deterministic xLMP state shards",
+      "engagementStatus": "Prospective target (not contacted)",
+      "primarySources": [
+        {
+          "label": "MemVerge Platform",
+          "date": "2026-12-03",
+          "url": "https://www.memverge.com/"
+        }
+      ]
+    }
+  ]
+}

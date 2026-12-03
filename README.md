@@ -101,6 +101,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 | EDT-BENCH-002 | Governed Multi-Agent Coordination & Single-Host LNES-22.R Qualification | Sanitized Overview | 2026-12-03 | Internal (no DOI) | [ExergyNet Overview](https://exergynet.org/research-edt-bench-002.html) |
 | EDT-BENCH-004 | Computational Energetics Accounting Framework & Evaluation Readiness | Analytical Overview | 2026-12-03 | Physical Pending | [ExergyNet Overview](https://exergynet.org/research-edt-bench-004.html) |
 | EDT-NEOCLOUD-001 | Neocloud Infrastructure Productivity Simulation & Source Register | Commercial Simulation (Non-Empirical) | 2026-12-03 | Anchored to [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Spec & Engine](simulations/EDT-NEOCLOUD-001/README.md) · [Interactive Simulator](https://exergynet.org/neocloud/) |
+| EDT-INFRASTRUCTURE-001 | Composable Infrastructure & Accelerator Productivity Simulation (LIQID / AMD ROCm) | Conditional Simulation (Non-Empirical) | 2026-12-03 | Anchored to [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Spec & Engine](simulations/EDT-INFRASTRUCTURE-001/README.md) · [LIQID Assessment](https://exergynet.org/infrastructure/liqid) |
 | ExergyNet V5 | Memory Grows. Context Does Not Have To. | Research Paper | 2026-11-06 | [10.5281/zenodo.24021817](https://doi.org/10.5281/zenodo.24021817) | [Zenodo Record](https://zenodo.org/records/24021817) · [ExergyNet](https://exergynet.org/whitepaper.html) |
 
 ---

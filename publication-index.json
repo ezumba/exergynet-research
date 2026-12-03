@@ -210,9 +210,9 @@
       "scope_note": "Deterministic browser-local simulation engine and dated 16-operator neocloud infrastructure register. Simulated capacity release and economic projections are strictly separated from empirical benchmark outcomes and unexecuted EDT-BENCH-004 physical energy telemetry."
     },
     {
-      "id": "EDT-INFRASTRUCTURE-001",
+      "id": "EDT-INFRASTRUCTURE-001-002",
       "type": "conditional_infrastructure_simulation",
-      "title": "Composable Infrastructure & Accelerator Productivity Simulation (LIQID / AMD ROCm)",
+      "title": "Composable Infrastructure & Accelerator Ecosystem Productivity Simulation (10 Companies)",
       "date": "2026-12-03",
       "status": "CONDITIONAL_SIMULATION_PENDING_JOINT_QUALIFICATION",
       "doi": null,
@@ -222,8 +222,8 @@
         "10.5281/zenodo.24763046"
       ],
       "path": "simulations/EDT-INFRASTRUCTURE-001/",
-      "website_url": "https://exergynet.org/infrastructure/liqid",
-      "scope_note": "Conditional server/rack productivity simulator, 10-company infrastructure register, 4-arm factorial qualification protocol, and AMD ROCm portability audit. Joint LIQID + ExergyNet performance and AMD ROCm execution remain unqualified."
+      "website_url": "https://exergynet.org/infrastructure/",
+      "scope_note": "Conditional server/rack productivity simulator across 10 infrastructure & accelerator companies (LIQID, AMD, NVIDIA, GigaIO, Supermicro, Dell, HPE, Cisco, Lenovo, MemVerge), neutral 1.00x non-LIQID hardware defaults, invalid-metric rejection, 4-arm factorial qualification protocol, and AMD ROCm portability audit. Joint vendor performance remains unqualified."
     },
     {
       "id": "ExergyNet-V5",

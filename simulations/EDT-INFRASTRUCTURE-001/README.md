@@ -1,12 +1,12 @@
-# EDT-INFRASTRUCTURE-001: Composable Infrastructure & Accelerator Productivity Simulation
+# EDT-INFRASTRUCTURE-001 / 002: Composable Infrastructure & Accelerator Ecosystem Simulation
 
-- **Campaign ID:** `EDT-INFRASTRUCTURE-001`
-- **Classification:** Conditional Conceptual Infrastructure Simulation (`CONDITIONAL_SIMULATION_ONLY` — NOT empirically measured on LIQID/AMD hardware)
+- **Campaign IDs:** `EDT-INFRASTRUCTURE-001` (LIQID) & `EDT-INFRASTRUCTURE-002` (Full 10-Company Ecosystem)
+- **Classification:** Conditional Conceptual Infrastructure Simulation (`CONDITIONAL_SIMULATION_ONLY` — NOT empirically measured on target vendor hardware)
 - **Date:** `2026-12-03`
 - **Authority:** EDT INC / ExergyNet (`ai@exergynet.org`)
 - **Live Web Pages:**
   - Hub & 10-Company Register: `https://exergynet.org/infrastructure/`
-  - LIQID Conceptual Assessment: `https://exergynet.org/infrastructure/liqid`
+  - Company Assessments: `liqid`, `amd`, `nvidia`, `gigaio`, `supermicro`, `dell`, `hpe`, `cisco`, `lenovo`, `memverge` (`https://exergynet.org/infrastructure/<slug>`)
 
 ## 1. Scientific Integrity & Compatibility Guard
 

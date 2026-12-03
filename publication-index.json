@@ -195,6 +195,21 @@
       "scope_note": "Bounded analytical accounting framework and accelerator protocol readiness overview only. Physical hardware energetics runs remain unexecuted; sensitivity grids, negative-cost thresholds, internal cost comparisons, and Type-II TS-22..25 details strictly withheld."
     },
     {
+      "id": "EDT-NEOCLOUD-001",
+      "type": "commercial_economic_simulation",
+      "title": "Neocloud Infrastructure Productivity Simulation & Source Register",
+      "date": "2026-12-03",
+      "status": "PUBLISHED_SIMULATION_NON_EMPIRICAL",
+      "doi": null,
+      "anchored_empirical_dois": [
+        "10.5281/zenodo.24685204",
+        "10.5281/zenodo.24763046"
+      ],
+      "path": "simulations/EDT-NEOCLOUD-001/",
+      "website_url": "https://exergynet.org/neocloud/",
+      "scope_note": "Deterministic browser-local simulation engine and dated 16-operator neocloud infrastructure register. Simulated capacity release and economic projections are strictly separated from empirical benchmark outcomes and unexecuted EDT-BENCH-004 physical energy telemetry."
+    },
+    {
       "id": "ExergyNet-V5",
       "type": "research_paper",
       "title": "Memory Grows. Context Does Not Have To.",

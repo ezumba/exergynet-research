@@ -100,6 +100,7 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
 | EDT-BENCH-002 | Governed Multi-Agent Coordination & Single-Host LNES-22.R Qualification | Sanitized Overview | 2026-12-03 | Internal (no DOI) | [ExergyNet Overview](https://exergynet.org/research-edt-bench-002.html) |
 | EDT-BENCH-004 | Computational Energetics Accounting Framework & Evaluation Readiness | Analytical Overview | 2026-12-03 | Physical Pending | [ExergyNet Overview](https://exergynet.org/research-edt-bench-004.html) |
+| EDT-NEOCLOUD-001 | Neocloud Infrastructure Productivity Simulation & Source Register | Commercial Simulation (Non-Empirical) | 2026-12-03 | Anchored to [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Spec & Engine](simulations/EDT-NEOCLOUD-001/README.md) · [Interactive Simulator](https://exergynet.org/neocloud/) |
 | ExergyNet V5 | Memory Grows. Context Does Not Have To. | Research Paper | 2026-11-06 | [10.5281/zenodo.24021817](https://doi.org/10.5281/zenodo.24021817) | [Zenodo Record](https://zenodo.org/records/24021817) · [ExergyNet](https://exergynet.org/whitepaper.html) |
 
 ---
@@ -116,6 +117,8 @@ exergynet-research/
 │   └── CDCP-2026/                      Computational Demand Control Plane preprint (CC BY 4.0)
 ├── standards/
 │   └── EPIES-001/                      EPIES-001-v1.1-RC1 standard, schema, validator, examples & runners
+├── simulations/
+│   └── EDT-NEOCLOUD-001/               Neocloud Compute Impact Simulator engine, register & formula spec
 └── benchmarks/
     ├── EDT-BENCH-005-PIQ/              Competitive memory evaluation, paired stats & symmetrical costs
     ├── EDT-BENCH-003/                  Controlled LongMemEval-S gBench evaluation

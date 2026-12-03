@@ -185,4 +185,44 @@ function approxEqual(a, b, tol = 1e-6) {
   assert.strictEqual(sens[0].cells.length, 5);
 }
 
-console.log('ALL_NEOCLOUD_ENGINE_TESTS_PASS (9/9 suites verified)');
+// 10. Order 5 Evaluation Feasibility Gate (EDT-NEOCLOUD-001A)
+{
+  const okReq = engine.validateEvaluationRequest({
+    organization: 'CoreWeave',
+    contact: 'infra@coreweave.com',
+    gpuArch: 'NVIDIA H100 / H200 SXM',
+    workload: 'Long-context persistent agent memory',
+    scaleGpus: 64,
+    executionEnv: 'Operator VPC / Cluster',
+    hasTelemetry: true,
+    hasMatchedArmA: true,
+    nonConfidentialOk: true
+  });
+  assert.strictEqual(okReq.eligibleFor48HourTarget, true);
+  assert.strictEqual(okReq.blockers.length, 0);
+
+  const amdReq = engine.validateEvaluationRequest({
+    organization: 'TensorWave',
+    contact: 'eval@tensorwave.com',
+    gpuArch: 'AMD MI300X / MI355X (ROCm Pre-Qual)',
+    scaleGpus: 64,
+    hasTelemetry: true,
+    hasMatchedArmA: true,
+    nonConfidentialOk: true
+  });
+  assert.strictEqual(amdReq.eligibleFor48HourTarget, false);
+  assert(amdReq.blockers.length >= 1);
+
+  const missingContact = engine.validateEvaluationRequest({
+    organization: 'CoreWeave',
+    contact: '',
+    gpuArch: 'NVIDIA H100 / H200 SXM',
+    scaleGpus: 64,
+    hasTelemetry: true,
+    hasMatchedArmA: true,
+    nonConfidentialOk: true
+  });
+  assert.strictEqual(missingContact.eligibleFor48HourTarget, false);
+}
+
+console.log('ALL_NEOCLOUD_ENGINE_TESTS_PASS (10/10 suites verified)');

@@ -1,21 +1,17 @@
 # EDT-BENCH-001 Public Artifact Integrity
-# Generated: 2026-11-26 (updated with Hugging Face publication links)
+# Reconciled: 2026-12-03 (mutable repo-root ../../ files governed at repo root;
+# METHODOLOGY.md updated to 2026-11-29 commit 51b4aa5f wording alignment;
+# all immutable BENCH-001 report, result, manifest, citation, and figure hashes unchanged)
 # Format: SHA-256  filename
 # Covers: all distributed public research artifacts in this directory tree
 # Note: SHA256SUMS.txt is itself excluded from this manifest
 # Restricted evidence hashes are in SEALED_EVIDENCE_HASHES.json
 
-# -- Root repository files --
-ba23a5ceb923f640d6ab14666e43b2f5be9c45c17d40ab926090eec60f8de860  ../../README.md
-717377d06eb27cdfdcb2603151ec718ddc886d33f79d0cde61bcce6c64a71773  ../../CITATION.cff
-de6cd358a30952f6993243795bddd7a743f17a4bf64a487e95614a026692af28  ../../LICENSE-STATUS.md
-d3dc9383a3ac461839da8aecd08c417113b27d827169d1edff831cee4c65a5cf  ../../publication-index.json
-
 # -- Benchmark: EDT-BENCH-001 --
 12cb3770a8fd93abe81c025609b73804798c2227ec7d87fbf87ce8c0d278df83  EDT_BENCH_001_FINAL_REPORT.md
 99b44850a2383323f0b7d96f2cf36500c1b5c259ad596038b1c06a0a2050d1a6  BENCHMARK_RESULTS.csv
 fa65181ef5f725aea055f718fb6214c15ab2b0265d6ff5b786ba5c1e6b695fb8  BENCHMARK_RESULTS.json
-9bb5d00f2c15507c174b3c605382831b66d254a2dadf1a481b6ddecd2dea1890  METHODOLOGY.md
+15e61a315b9ba128200dc170b882656c3c913e0d1ed4480b5c68e2f0478f6d3b  METHODOLOGY.md
 2d11487c0192d0669c0db60999a936b13912cd055065b30a30b4ce43432c898b  PUBLIC_REPRODUCIBILITY_MANIFEST.json
 e94e9b0a07e760f781808fd270d0e8110bb322b3f2f934ee8ff443d5bc468716  SEALED_EVIDENCE_HASHES.json
 dd4d0e2bedc8707e03edfa3dd6d8c15c08f785a4d739b3a758259bfed77f8269  CITATION.cff

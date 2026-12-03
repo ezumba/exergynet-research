@@ -1,9 +1,9 @@
 {
-  "index_version": "1.2",
+  "index_version": "1.3",
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "publications": [
     {
       "id": "EDT-BENCH-005-PIQ",
@@ -66,8 +66,9 @@
       "license": "CC-BY-4.0",
       "doi": "10.5281/zenodo.24728558",
       "concept_doi": "10.5281/zenodo.24728557",
-      "doi_pending": false,
+      "doi_pending": true,
       "doi_registrar": "Zenodo",
+      "doi_status_note": "Zenodo record https://zenodo.org/records/24728558 is published and live (HTTP 200, 7/7 files SHA-256 verified), but external doi.org and DataCite API resolution for 10.5281/zenodo.24728558 and Concept DOI 24728557 returns HTTP 404 pending Zenodo Support DataCite registration sync.",
       "doi_url": "https://doi.org/10.5281/zenodo.24728558",
       "zenodo_url": "https://zenodo.org/records/24728558",
       "path": "publications/CDCP-2026/",
@@ -177,10 +178,17 @@
       "id": "ExergyNet-V5",
       "type": "research_paper",
       "title": "Memory Grows. Context Does Not Have To.",
+      "date": "2026-11-06",
       "status": "PUBLISHED",
       "doi": "10.5281/zenodo.24021817",
-      "repository": "https://github.com/ezumba/exergynet-whitepaper",
-      "note": "Published separately in exergynet-whitepaper repository."
+      "doi_url": "https://doi.org/10.5281/zenodo.24021817",
+      "zenodo_url": "https://zenodo.org/records/24021817",
+      "website_url": "https://exergynet.org/whitepaper.html",
+      "note": "Published on Zenodo (10.5281/zenodo.24021817) and exergynet.org/whitepaper.html (standalone exergynet-whitepaper GitHub repo is not public).",
+      "errata_and_scope_notes": {
+        "h200_11_3x_scope": "EVD-001 11.3x correct-task throughput (~1,081 vs ~96 tasks/min) compares H200 xLMP against H200 full-context replay on the same GPU (NOT H200 vs A100).",
+        "faa_exemption_26214_scope": "Regulatory Docket No. FAA-2025-5731 / FAA Exemption No. 26214 is an FAA authorization granted to Kunfirm Innovative Services LLC (KTX) for the VSG HL 01 Bolt UAS; per V5 PDF p. 6, KTX and ExergyNet are separate entities and Exemption 26214 is NOT an FAA evaluation or physical validation of ExergyNet."
+      }
     }
   ]
 }

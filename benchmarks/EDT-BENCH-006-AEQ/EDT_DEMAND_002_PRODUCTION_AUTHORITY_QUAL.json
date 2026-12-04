@@ -1,0 +1,51 @@
+{
+  "campaign_id": "EDT-DEMAND-002-PRODUCTION-AUTHORITY-QUAL",
+  "disposition": "EXERGYNET_PRODUCTION_AUTHORITY_ENFORCEMENT_QUALIFIED",
+  "executed_at_utc": "2026-12-04T03:47:23Z",
+  "blk_reconciled": {
+    "BLK-022": "CLOSED (Software proofs + real engine + isolated enforcement)",
+    "BLK-023": "CLOSED_LOCAL_REGISTRY_V0_2 (Hybrid D ConsequenceFamily taxonomy + REQUEST_PERSISTENT_WRITE delegated authority on WRITE_FILE/WRITE_STAGED/COMMIT_TRANSACTION/GIT_ADD/GIT_COMMIT; REQUEST_FINANCIAL_CONSEQUENCE.TRANSFER_FUNDS disabled pending Trustee activation)",
+    "BLK-024": "CLOSED_LOCAL_DURABLE_OUTBOX (DurableOutbox SQLite WAL 5 effect classes + ProductionAuthorityGate wired into ToolRegistry/GuardedToolRegistry/TransactionalWorkspace/Agent)"
+  },
+  "production_activation_boundary": "Enforced mode tested and qualified in local ToolRegistry/GuardedToolRegistry when EXERGY_AUTHORITY_ENFORCED=1 or authority_gate attached; unrestricted financial/clinical/physical execution remains HARD_DISABLED.",
+  "suites": {
+    "1_authorized_execution": {
+      "passed": 20,
+      "total": 20
+    },
+    "2_unauthorized_denial": {
+      "blocked": 20,
+      "total": 20
+    },
+    "3_bypass_route_blocking": {
+      "blocked": 15,
+      "total": 15
+    },
+    "4_expired_authorization": {
+      "blocked": 10,
+      "total": 10
+    },
+    "5_revoked_authorization": {
+      "blocked": 10,
+      "total": 10
+    },
+    "6_identity_and_fail_closed": {
+      "blocked": 10,
+      "total": 10
+    },
+    "7_durable_outbox_replay": {
+      "blocked": 10,
+      "total": 10
+    },
+    "8_concurrent_quota_cap4": {
+      "allowed": 4,
+      "files_on_disk": 4,
+      "total": 24
+    },
+    "9_evidence_chain_integrity": {
+      "verified": true,
+      "records": 94,
+      "final_root": "7a93c10dbcba8da29808c022e93caa433e38cc389ffc5124490a5096fe8838d0"
+    }
+  }
+}

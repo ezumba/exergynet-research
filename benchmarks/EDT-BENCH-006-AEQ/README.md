@@ -1,7 +1,8 @@
 # EDT-BENCH-006-AEQ: Autonomous Execution Accountability & Evidence Qualification
 
 - **Campaign ID:** `EDT-BENCH-006-AEQ`
-- **Disposition:** `EDT_BENCH_006_AEQ_QUALIFIED_WITH_DISCLOSED_ENVELOPE`
+- **Disposition:** `EDT_BENCH_006_AEQ_PUBLICATION_4_OF_4_COMPLETE` (`EDT_BENCH_006_AEQ_QUALIFIED_WITH_DISCLOSED_ENVELOPE`)
+- **Permanent Zenodo DOI:** `10.5281/zenodo.24812641` ([https://doi.org/10.5281/zenodo.24812641](https://doi.org/10.5281/zenodo.24812641) · Concept DOI `10.5281/zenodo.24812640`)
 - **Related Closeout Dispositions (`EDT-DEMAND-002`):**
   - `EXERGYNET_PRODUCTION_AUTHORITY_ENFORCEMENT_QUALIFIED`
   - `VMN_REMOTE_PERSISTENCE_AND_RETRIEVAL_VERIFIED`

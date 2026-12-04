@@ -1,0 +1,24 @@
+{
+  "deposition_id": 24812641,
+  "doi": "10.5281/zenodo.24812641",
+  "doi_url": "https://doi.org/10.5281/zenodo.24812641",
+  "record_url": "https://zenodo.org/record/24812641",
+  "concept_doi": "10.5281/zenodo.24812640",
+  "published_at": "2026-12-04T04:41:42.003641+00:00",
+  "files": [
+    {
+      "name": "edt-bench-006-aeq-v1.0.0.zip",
+      "bytes": 81704,
+      "md5": "fe0cac412a184538d6dea47a7a174c5b",
+      "sha256": "0ede52c62d10875fa7f60b0c701a5c3b42d8ca9a7a7b334149c15dddd934e47f",
+      "zenodo_checksum": "md5:fe0cac412a184538d6dea47a7a174c5b"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 1257,
+      "md5": "bd0bcb18fd2f2cb65cd178a7b4036009",
+      "sha256": "e99656f339c560740cd4833635434c6c752dc31ce7bcc6148c31b3d7ad7cd3e0",
+      "zenodo_checksum": "md5:bd0bcb18fd2f2cb65cd178a7b4036009"
+    }
+  ]
+}

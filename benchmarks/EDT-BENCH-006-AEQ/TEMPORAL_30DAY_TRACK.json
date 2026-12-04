@@ -1,0 +1,16 @@
+{
+  "schema": "EDT_BENCH_006_AEQ_30DAY_TEMPORAL_TRACK_V1",
+  "original_start_timestamp_utc": "2026-12-04T01:27:07Z",
+  "preserved_bundle_path": "/home/edt/EDT_BENCH_006_AEQ/EDT_BENCH_006_AEQ_EVIDENCE_BUNDLE.json",
+  "preserved_bundle_sha256": "f521547bf0eaf3ce99af9b2955fa37b047e58b802780948565e525bd88788560",
+  "preserved_final_chain_root": "c19eade1a247eefad51adc61e70fb1706b8640fca418aa58cbd21f8b7258b668",
+  "records_verified_intact": 198,
+  "reconstructed_workflows_count": 15,
+  "checkpoint_verified_at_utc": "2026-12-04T03:48:51Z",
+  "elapsed_seconds": 8504.0,
+  "elapsed_days": 0.0984,
+  "required_days": 30,
+  "earliest_30day_eligibility_utc": "2027-01-03T01:27:07Z",
+  "temporal_30day_disposition": "PENDING_30_DAY_ELAPSED_DURATION",
+  "bundle_mutated_or_reset": false
+}

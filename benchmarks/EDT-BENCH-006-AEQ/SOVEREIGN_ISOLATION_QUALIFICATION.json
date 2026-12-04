@@ -1,0 +1,49 @@
+{
+  "campaign_id": "EDT-DEMAND-002-SOVEREIGN-ISOLATION",
+  "disposition": "EXERGYNET_ISOLATED_EXECUTION_QUALIFIED",
+  "executed_at_utc": "2026-12-04T03:48:39.888Z",
+  "os_isolation_boundary": "docker run --network=none (interfaces=[lo])",
+  "attempted_external_connections": [
+    {
+      "target": "https://portal.exergynet.org/api/health",
+      "blocked": true,
+      "error": "EAI_AGAIN"
+    },
+    {
+      "target": "https://huggingface.co/",
+      "blocked": true,
+      "error": "EAI_AGAIN"
+    },
+    {
+      "target": "https://1.1.1.1/",
+      "blocked": true,
+      "error": "ENETUNREACH"
+    }
+  ],
+  "remote_sync_attempt_under_isolation": {
+    "attempted_url": "https://portal.exergynet.org/api/xlmp/ingest",
+    "verified": false,
+    "message": "Remote sync failed: fetch failed",
+    "local_vmn_shard_preserved": true
+  },
+  "local_weights_audited": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "safetensors_bytes": 133466304,
+    "safetensors_sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+    "local_generative_llm_weights_present": false,
+    "note": "Local embedding weights verified on disk; generative GGUF/Safetensors LLM weights were not pre-staged on host and require explicit offline model staging for disconnected generative inference."
+  },
+  "offline_checks": {
+    "local_vmn_ingest_and_recall": true,
+    "local_vmn_root": "9b10f6eb9d7b64317f8c64ecc3530c3480cc088a8fa26f3c73a86e67492f38e2",
+    "aeq_bundle_records_verified": 198,
+    "aeq_ed25519_signatures_verified": 161,
+    "aeq_final_chain_root": "c19eade1a247eefad51adc61e70fb1706b8640fca418aa58cbd21f8b7258b668"
+  },
+  "accreditation_and_certification_claims": {
+    "fedramp_authorized": false,
+    "dod_il4_il5_il6_accredited": false,
+    "classified_environment_cleared": false,
+    "hipaa_certified": false
+  }
+}

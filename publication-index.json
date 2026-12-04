@@ -226,6 +226,32 @@
       "scope_note": "Conditional server/rack productivity simulator across 10 infrastructure & accelerator companies (LIQID, AMD, NVIDIA, GigaIO, Supermicro, Dell, HPE, Cisco, Lenovo, MemVerge), neutral 1.00x non-LIQID hardware defaults, invalid-metric rejection, 4-arm factorial qualification protocol, and AMD ROCm portability audit. Joint vendor performance remains unqualified."
     },
     {
+      "id": "EDT-BENCH-006-AEQ",
+      "type": "empirical_accountability_benchmark",
+      "title": "Autonomous Execution Accountability and Evidence Qualification",
+      "date": "2026-12-04",
+      "status": "EDT_BENCH_006_AEQ_QUALIFIED_WITH_DISCLOSED_ENVELOPE",
+      "doi": null,
+      "path": "benchmarks/EDT-BENCH-006-AEQ/",
+      "website_url": "https://exergynet.org/research-edt-bench-006-aeq.html",
+      "scope_note": "Pre-registered 12-suite accountability benchmark on isolated LNES22_AUTHORITY_V1 daemon with 20 live vanguard-pro adversarial persuasion trials (0/20 Arm B breaches vs 20/20 Arm A breaches). 30-day temporal retention track remains separate/unexecuted; failure register preserved."
+    },
+    {
+      "id": "EDT-DEMAND-001",
+      "type": "commercial_demand_simulation_and_regulatory_matrix",
+      "title": "Enterprise Demand-Side Authority Readiness, Agent Economics & Regulatory Matrix",
+      "date": "2026-12-04",
+      "status": "PUBLISHED_COMMERCIAL_ASSESSMENT_NON_CERTIFIED",
+      "doi": null,
+      "anchored_empirical_dois": [
+        "10.5281/zenodo.24685204",
+        "10.5281/zenodo.24763046"
+      ],
+      "path": "simulations/EDT-DEMAND-001/",
+      "website_url": "https://exergynet.org/solutions/",
+      "scope_note": "Client-side 8-control Agent Authority Readiness prototype, Agent Platform Economics Simulator, Sovereign Dependency Audit, and primary-source regulatory claims matrix. Not a regulatory compliance certification."
+    },
+    {
       "id": "ExergyNet-V5",
       "type": "research_paper",
       "title": "Memory Grows. Context Does Not Have To.",

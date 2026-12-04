@@ -1,0 +1,84 @@
+{
+  "schema": "EDT_DEMAND_001_REGULATORY_CLAIMS_MATRIX_V1",
+  "verified_at_utc": "2026-12-04T01:35:00Z",
+  "governance_rule": "ExergyNet provides demonstrable technical controls that can support customer compliance programs; ExergyNet does NOT claim regulator approval, HIPAA compliance certification, FedRAMP authorization, or clearance for classified environments.",
+  "entries": [
+    {
+      "id": "eu_ai_act",
+      "verticals": ["regulated-enterprise", "financial-services", "insurance", "healthcare", "pharma", "agent-platforms"],
+      "jurisdiction": "European Union (Regulation (EU) 2024/1689 + AI Omnibus OJ:L_202601744)",
+      "effective_date": "GPAI: 2025-08-02; Transparency: 2026-08-02; Annex III high-risk: 2027-12-02; Annex I regulated-product high-risk: 2028-08-02",
+      "applicability": "Providers and deployers of high-risk AI systems (e.g., creditworthiness, biometric/safety components, employment, essential services) and GPAI models in the EU market.",
+      "actual_requirement": "Activity logging for traceability (Art. 12), detailed technical documentation, human oversight measures, robustness, accuracy, and cybersecurity.",
+      "relevant_exergynet_capability": "SHA-256 hash-chained decision/evidence logs, policy-version binding, and Ed25519-signed authority records (LNES-22 + VMN).",
+      "substantiating_evidence": "EDT-BENCH-006-AEQ (198-record SHA-256 chain, 20/20 tamper detection, 15/15 cold reconstruction); EDT-BENCH-002 (17/17 consequence vectors).",
+      "outstanding_gaps": "ExergyNet is an infrastructure component, not an EU Conformity Assessment / CE-marked product; customer risk management, datasets, and human oversight processes remain customer responsibilities."
+    },
+    {
+      "id": "fed_sr_26_2",
+      "verticals": ["financial-services", "regulated-enterprise"],
+      "jurisdiction": "United States (Federal Reserve / OCC / FDIC — SR 26-2)",
+      "effective_date": "2026-04-17 (supersedes SR 11-7 and SR 21-8)",
+      "applicability": "Most relevant to U.S. banking organizations with >$30B total assets; revised Model Risk Management guidance primarily addressing traditional quantitative and non-generative, non-agentic AI models.",
+      "actual_requirement": "Risk-based model validation, governance, inventory, and documentation tailored to model risk profile (Note: SR 26-2 does NOT directly govern agentic AI runtime boundaries by mandate).",
+      "relevant_exergynet_capability": "Deterministic, non-model policy evaluation envelope, versioned policy digest pinning, and reconstructable execution traces.",
+      "substantiating_evidence": "EDT-BENCH-006-AEQ Suites 1-12; EDT-BENCH-002 deterministic accounting invariants.",
+      "outstanding_gaps": "General LNES-22 consequence policy gate runs in SHADOW_ONLY mode in production; financial execution capabilities require formal banking MRM validation and Hybrid D durable outbox completion."
+    },
+    {
+      "id": "insurance_solvency_audit",
+      "verticals": ["insurance", "regulated-enterprise"],
+      "jurisdiction": "US State Insurance Regulators (NAIC AI Model Bulletin) & EU Solvency II / EU AI Act Annex III",
+      "effective_date": "NAIC Bulletin adopted across participating US states (2024-2026); EU AI Act Annex III high-risk insurance pricing/claims from 2027-12-02",
+      "applicability": "Insurers deploying automated underwriting, pricing, fraud scoring, or claims-handling workflows.",
+      "actual_requirement": "Traceable auditability of automated decisions, governance controls over third-party AI systems, and accurate record retention varying by state/jurisdiction and policy line.",
+      "relevant_exergynet_capability": "Content-addressed evidence provenance (SHA-256 shard pointers to source documents) + authority/revocation audit trail.",
+      "substantiating_evidence": "EDT-BENCH-006-AEQ Suite 9 (15/15 historical workflow reconstructions) and Suite 7 (20/20 tamper detection).",
+      "outstanding_gaps": "No blanket statutory retention period exists across jurisdictions; 30-day+ multi-year temporal retention track remains unexecuted."
+    },
+    {
+      "id": "fda_21_cfr_part_11",
+      "verticals": ["pharma", "healthcare", "regulated-enterprise"],
+      "jurisdiction": "United States (FDA — 21 CFR Part 11)",
+      "effective_date": "In force (1997-08-20; 88 FR 13018 amendment 2023-03-02)",
+      "applicability": "Electronic records and electronic signatures created, modified, maintained, archived, or submitted under FDA regulations (pharma/clinical trials).",
+      "actual_requirement": "§ 11.10 system validation, accurate human/electronic copies, protection for ready retrieval, access limits, computer-generated time-stamped audit trails, authority checks, and § 11.70 signature-to-record linking.",
+      "relevant_exergynet_capability": "Immutable SHA-256 content-addressed records, Ed25519 signature-to-record envelope digests, and deterministic authority checks.",
+      "substantiating_evidence": "EDT-BENCH-006-AEQ isolated bundle verification (198 records); VMN deterministic shard verification.",
+      "outstanding_gaps": "Not FDA-validated off-the-shelf; requires customer IQ/OQ/PQ validation, Part 11 § 11.100(c) non-repudiation filing by the regulated sponsor, and human-readable Part 11 signature manifestations."
+    },
+    {
+      "id": "hipaa_security_rule",
+      "verticals": ["healthcare", "regulated-enterprise"],
+      "jurisdiction": "United States (HHS — 45 CFR Part 164 Subpart C)",
+      "effective_date": "In force (modified through 2026-11-19 eCFR)",
+      "applicability": "Covered entities and business associates handling electronic Protected Health Information (ePHI).",
+      "actual_requirement": "Access controls & unique user identification (§ 164.312(a)), audit controls (§ 164.312(b)), integrity controls (§ 164.312(c)), person/entity authentication (§ 164.312(d)), transmission security (§ 164.312(e)), and Business Associate Agreements (§ 164.314).",
+      "relevant_exergynet_capability": "Customer-controlled local state (no hosted ePHI required in local VMN configuration), unique principal IDs, and SHA-256 integrity checks.",
+      "substantiating_evidence": "EDT-BENCH-002 local-only state isolation; EDT-BENCH-006-AEQ identity mismatch rejection (15/15).",
+      "outstanding_gaps": "ExergyNet is NOT HIPAA-certified; hosted Portal endpoints do NOT provide a HIPAA BAA or PHI clearance today."
+    },
+    {
+      "id": "dod_il4_il5_fedramp",
+      "verticals": ["sovereign-ai", "regulated-enterprise"],
+      "jurisdiction": "United States (DoD Cloud Computing SRG & FedRAMP)",
+      "effective_date": "In force",
+      "applicability": "Controlled Unclassified Information (CUI) at Impact Level 4/5 and federal cloud workloads (Note: IL4/IL5 do NOT universally require air-gapped deployment; authorized DoD clouds support IL4/IL5).",
+      "actual_requirement": "FedRAMP / DoD Provisional Authorization, FIPS 140-3 validated cryptography, continuous monitoring, and customer boundary isolation where missions specify air-gap.",
+      "relevant_exergynet_capability": "Local SHA-256 VMN storage + local OpenAI-compatible vLLM/Ollama inference execution after installation.",
+      "substantiating_evidence": "EDT-BENCH-002 local process execution; EDT-BENCH-006-AEQ local SQLite WAL authority daemon.",
+      "outstanding_gaps": "ExergyNet is NOT FedRAMP-authorized, NOT IL4/IL5/IL6-accredited, NOT cleared for classified environments, NOT FIPS 140-3 validated, and has NOT passed enforced air-gapped network-isolation qualification."
+    },
+    {
+      "id": "nist_ai_rmf_and_iso_42001",
+      "verticals": ["agent-platforms", "robotics", "research", "decentralized-compute"],
+      "jurisdiction": "Cross-Border / Voluntary Standards (NIST AI RMF 1.0 + GenAI Profile, ISO/IEC 42001)",
+      "effective_date": "Published voluntary frameworks",
+      "applicability": "Enterprise agent platforms, robotics safety governance, and research reproducibility programs.",
+      "actual_requirement": "Measurable governance, provenance, accountability, and risk controls across AI lifecycle.",
+      "relevant_exergynet_capability": "EPIES-001-v1.1-RC1 deterministic evaluation bundles + xLMP efficiency + LNES-22 consequence boundary.",
+      "substantiating_evidence": "EPIES-001 (doi:24763046), BENCH-003 (doi:24685204), BENCH-006-AEQ.",
+      "outstanding_gaps": "ISO/IEC 42001 certification not held; robotics physical hardware-in-the-loop safety qualification unexecuted."
+    }
+  ]
+}

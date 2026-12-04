@@ -230,8 +230,11 @@
       "type": "empirical_accountability_benchmark",
       "title": "Autonomous Execution Accountability and Evidence Qualification",
       "date": "2026-12-04",
-      "status": "EDT_BENCH_006_AEQ_QUALIFIED_WITH_DISCLOSED_ENVELOPE",
-      "doi": null,
+      "status": "EDT_BENCH_006_AEQ_PUBLICATION_4_OF_4_COMPLETE",
+      "doi": "10.5281/zenodo.24812641",
+      "concept_doi": "10.5281/zenodo.24812640",
+      "zenodo_url": "https://zenodo.org/records/24812641",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-006-AEQ",
       "path": "benchmarks/EDT-BENCH-006-AEQ/",
       "website_url": "https://exergynet.org/research-edt-bench-006-aeq.html",
       "scope_note": "Pre-registered 12-suite accountability benchmark on isolated LNES22_AUTHORITY_V1 daemon with 20 live vanguard-pro adversarial persuasion trials (0/20 Arm B breaches vs 20/20 Arm A breaches). 30-day temporal retention track remains separate/unexecuted; failure register preserved."

@@ -1,0 +1,205 @@
+{
+  "model": "Qwen/Qwen2.5-14B-Instruct (4-bit NF4)",
+  "hardware": "NVIDIA Tesla T4 15,360 MiB (ACQ-L1 NVML GPU-board only; ACQ-L2 UNAVAILABLE_CLOUD_VM)",
+  "total_evaluations": 1008,
+  "recalculated_arms": {
+    "ARM_A_CONVENTIONAL": {
+      "correct": 56,
+      "n": 72,
+      "acc_pct": 77.78,
+      "r1_energy_j": 12960.767,
+      "r2_energy_j": 13252.473,
+      "mean_energy_j": 13106.62,
+      "sd_energy_j": 206.27,
+      "mean_active_s": 192.23,
+      "ok_per_gpu_j": 0.00427,
+      "reported_mean_energy_j": 13106.62
+    },
+    "ARM_B_PREFIX_KV": {
+      "correct": 63,
+      "n": 72,
+      "acc_pct": 87.5,
+      "r1_energy_j": 6655.945,
+      "r2_energy_j": 6702.085,
+      "mean_energy_j": 6679.01,
+      "sd_energy_j": 32.63,
+      "mean_active_s": 98.24,
+      "ok_per_gpu_j": 0.00943,
+      "reported_mean_energy_j": 6679.01
+    },
+    "ARM_C_AUTHENTIC_GEN0_XLMP": {
+      "correct": 63,
+      "n": 72,
+      "acc_pct": 87.5,
+      "r1_energy_j": 6932.264,
+      "r2_energy_j": 6947.546,
+      "mean_energy_j": 6939.91,
+      "sd_energy_j": 10.81,
+      "mean_active_s": 102.24,
+      "ok_per_gpu_j": 0.00908,
+      "reported_mean_energy_j": 6939.91
+    },
+    "ARM_D_AUTHENTIC_GEN1_COLD": {
+      "correct": 69,
+      "n": 72,
+      "acc_pct": 95.83,
+      "r1_energy_j": 3990.373,
+      "r2_energy_j": 3998.443,
+      "mean_energy_j": 3994.41,
+      "sd_energy_j": 5.71,
+      "mean_active_s": 58.92,
+      "ok_per_gpu_j": 0.01727,
+      "reported_mean_energy_j": 3994.41
+    },
+    "ARM_E_AUTHENTIC_GEN1_MATURE": {
+      "correct": 69,
+      "n": 72,
+      "acc_pct": 95.83,
+      "r1_energy_j": 4480.864,
+      "r2_energy_j": 4475.165,
+      "mean_energy_j": 4478.01,
+      "sd_energy_j": 4.03,
+      "mean_active_s": 66.15,
+      "ok_per_gpu_j": 0.01541,
+      "reported_mean_energy_j": 4478.01
+    },
+    "ARM_F_DET_ONLY_CONTROL": {
+      "correct": 48,
+      "n": 72,
+      "acc_pct": 66.67,
+      "r1_energy_j": 0.0,
+      "r2_energy_j": 0.0,
+      "mean_energy_j": 0.0,
+      "sd_energy_j": 0.0,
+      "mean_active_s": 0.0,
+      "ok_per_gpu_j": null,
+      "reported_mean_energy_j": 0.0
+    },
+    "ARM_G_DET_PLUS_MODEL_FALLBACK": {
+      "correct": 61,
+      "n": 72,
+      "acc_pct": 84.72,
+      "r1_energy_j": 2180.714,
+      "r2_energy_j": 2184.534,
+      "mean_energy_j": 2182.62,
+      "sd_energy_j": 2.7,
+      "mean_active_s": 32.19,
+      "ok_per_gpu_j": 0.02795,
+      "reported_mean_energy_j": 2182.62
+    }
+  },
+  "arm_e_warming_r1": {
+    "samples": 123,
+    "wall_s": 13.939,
+    "gpu_active_time_s": 13.939,
+    "gpu_energy_j_nvml_cumulative": 944.52,
+    "gpu_energy_j_trapezoidal_10hz": 945.4373,
+    "mean_power_w": 67.7,
+    "peak_power_w": 81.05
+  },
+  "arm_e_warming_r2": {
+    "samples": 124,
+    "wall_s": 14.021,
+    "gpu_active_time_s": 14.021,
+    "gpu_energy_j_nvml_cumulative": 945.704,
+    "gpu_energy_j_trapezoidal_10hz": 945.4137,
+    "mean_power_w": 67.27,
+    "peak_power_w": 73.69
+  },
+  "cluster_bootstrap_noninferiority": {
+    "CONV_VS_ARM_D_AUTHENTIC_GEN1_COLD": {
+      "n_clusters": 40,
+      "delta_pp": 18.056,
+      "ci95_low_pp": 3.846,
+      "ci95_high_pp": 32.895,
+      "ni_pass_minus2pp": true
+    },
+    "GEN0_VS_ARM_D_AUTHENTIC_GEN1_COLD": {
+      "n_clusters": 40,
+      "delta_pp": 8.333,
+      "ci95_low_pp": -1.667,
+      "ci95_high_pp": 20.69,
+      "ni_pass_minus2pp": true
+    },
+    "CONV_VS_ARM_E_AUTHENTIC_GEN1_MATURE": {
+      "n_clusters": 40,
+      "delta_pp": 18.056,
+      "ci95_low_pp": 3.846,
+      "ci95_high_pp": 32.895,
+      "ni_pass_minus2pp": true
+    },
+    "GEN0_VS_ARM_E_AUTHENTIC_GEN1_MATURE": {
+      "n_clusters": 40,
+      "delta_pp": 8.333,
+      "ci95_low_pp": -1.667,
+      "ci95_high_pp": 20.69,
+      "ni_pass_minus2pp": true
+    },
+    "CONV_VS_ARM_G_DET_PLUS_MODEL_FALLBACK": {
+      "n_clusters": 40,
+      "delta_pp": 6.944,
+      "ci95_low_pp": -1.282,
+      "ci95_high_pp": 17.91,
+      "ni_pass_minus2pp": true
+    },
+    "GEN0_VS_ARM_G_DET_PLUS_MODEL_FALLBACK": {
+      "n_clusters": 40,
+      "delta_pp": -2.778,
+      "ci95_low_pp": -8.451,
+      "ci95_high_pp": 0.0,
+      "ni_pass_minus2pp": false
+    }
+  },
+  "order6_schedulable_capacity_recovery": {
+    "solo_docs_per_sec": 5111.52,
+    "colocated_arm_a_docs_per_sec": 2456.42,
+    "colocated_arm_e_docs_per_sec": 4838.97,
+    "arm_a_retention_pct": 48.06,
+    "arm_e_retention_pct": 94.67,
+    "reclaimed_solo_pp": 46.61,
+    "relative_secondary_gain_pct": 96.99,
+    "primary_throughput_ratio_e_vs_a": 367.2
+  },
+  "gen1_v3_1_stateless_opt_n40": {
+    "GEN0_CONTROL": {
+      "label": "GEN0_CONTROL",
+      "n": 40,
+      "http_200": 40,
+      "median_ms": 550.76,
+      "p95_ms": 621.71,
+      "mean_ms": 530.47,
+      "sidecar_median_ms": null,
+      "commit_states": {
+        "GEN0_DIRECT": 40
+      }
+    },
+    "GEN1_V3_BEFORE": {
+      "label": "GEN1_V3_BEFORE",
+      "n": 40,
+      "http_200": 40,
+      "median_ms": 761.37,
+      "p95_ms": 812.47,
+      "mean_ms": 742.75,
+      "sidecar_median_ms": 556.1,
+      "commit_states": {
+        "FINALIZED": 40
+      }
+    },
+    "GEN1_V3_1_AFTER": {
+      "label": "GEN1_V3_1_AFTER",
+      "n": 40,
+      "http_200": 40,
+      "median_ms": 522.11,
+      "p95_ms": 609.72,
+      "mean_ms": 508.99,
+      "sidecar_median_ms": 339.99,
+      "commit_states": {
+        "STATELESS_UNVERIFIED_READ": 40
+      }
+    },
+    "v3_1_minus_v3_median_ms": -239.26,
+    "v3_1_minus_gen0_median_ms": -28.65,
+    "latency_improved_materially": true
+  },
+  "offline_ed25519_witness_verified": "11667/11667"
+}

@@ -1,0 +1,79 @@
+{
+  "claims": [
+    {
+      "claim_id": "ACQ-C01",
+      "manuscript": "ACQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "NEGATIVE_FINDING_PRESERVED",
+      "statement": "In ACQ-003 (Qwen/Qwen2.5-3B-Instruct FP16 on Tesla T4, 2,520 evaluations, allow_fallback=False), authentic GEN1 improved accuracy +18.33 pp over authentic GEN0+VMN (74.44% vs 56.11%) and cut GPU energy -50.56% (3,717.57 J Cold / 3,728.50 J Mature vs 7,518.67 J GEN0; 2.68x ok/J), but FAILED -2.0 pp noninferiority against Prefix/KV (90.56%, 4,004.04 J) and Conventional (86.11%, 5,272.40 J) because the verifier rejected 45 incorrect 3B policy leaders (HTTP 422) without model fallback.",
+      "measured_values": {
+        "model": "Qwen/Qwen2.5-3B-Instruct FP16",
+        "gen1_cold_acc_pct": 74.44,
+        "gen0_acc_pct": 56.11,
+        "prefix_kv_acc_pct": 90.56,
+        "conv_acc_pct": 86.11,
+        "gen1_cold_gpu_j": 3717.57,
+        "gen0_gpu_j": 7518.67,
+        "http_422_rejections": 45,
+        "ed25519_verified": 564
+      },
+      "tested_envelope": "ACQ-L1 NVML GPU-board-only on NVIDIA Tesla T4 (CPU RAPL & BMC/PDU unavailable on cloud VM).",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "ACQ-C02",
+      "manuscript": "ACQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "In ACQ-004 (Qwen/Qwen2.5-14B-Instruct 4-bit NF4 on Tesla T4, counterbalanced R=2 x 72 x 7 = 1,008 evaluations, 11,667/11,667 offline Ed25519 receipts, real GPU governed fallback charged 4/4), authentic GEN1 Cold (3,994.41 +/- 5.71 J) and GEN1 Mature (4,478.01 +/- 4.03 J incl. 945.11 J warming) achieved 95.83% (69/72) vs Conventional 77.78% (56/72, 13,106.62 +/- 206.27 J; NI PASS [+3.846, +32.895] pp) and GEN0/Prefix 87.50% (63/72, 6,939.91 J / 6,679.01 J; NI PASS [-1.667, +20.690] pp), yielding 4.04x (Cold) and 3.60x (Mature) correct outcomes per GPU Joule and 12/12 novel capability synthesis on W5 (vs 4/12 Conv, 5/12 GEN0/Prefix, 3/12 Det+Fallback).",
+      "measured_values": {
+        "model": "Qwen/Qwen2.5-14B-Instruct 4-bit NF4",
+        "gen1_acc_pct": 95.83,
+        "conv_acc_pct": 77.78,
+        "gen0_acc_pct": 87.5,
+        "gen1_cold_gpu_j": 3994.41,
+        "gen1_mature_gpu_j": 4478.01,
+        "arm_e_warming_gpu_j": 945.11,
+        "conv_gpu_j": 13106.62,
+        "ok_per_j_ratio_cold_vs_conv": 4.04,
+        "ok_per_j_ratio_mature_vs_conv": 3.6,
+        "w5_novel_cap_gen1": "12/12",
+        "w5_novel_cap_conv": "4/12",
+        "ed25519_verified": 11667
+      },
+      "tested_envelope": "ACQ-L1 NVML GPU-board-only on NVIDIA Tesla T4; local 3-Ed25519 witnesses explicitly distinguished from WAN RTT; CPU RAPL & BMC/PDU UNAVAILABLE_CLOUD_VM.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "ACQ-C03",
+      "manuscript": "ACQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "Under real multi-process CUDA co-scheduling on Tesla T4 with a separate-process BAAI/bge-small-en-v1.5 FP16 batch=32 secondary workload over matched 30s windows, solo secondary throughput of 5,111.52 docs/s dropped to 2,456.42 docs/s (48.06%) alongside Conventional 14B inference (10 primary requests), whereas co-location with steady-state warmed GEN1 Mature (3,672 primary requests = 367.2x) preserved 4,838.97 docs/s (94.67% solo; +46.61 pp reclaimed solo capacity; +96.99% relative secondary gain).",
+      "measured_values": {
+        "solo_docs_per_sec": 5111.52,
+        "colocated_conv_docs_per_sec": 2456.42,
+        "colocated_gen1_mature_docs_per_sec": 4838.97,
+        "conv_retention_pct": 48.06,
+        "gen1_retention_pct": 94.67,
+        "reclaimed_solo_pp": 46.61,
+        "relative_gain_pct": 96.99,
+        "primary_throughput_ratio_warmed_jit": 367.2
+      },
+      "tested_envelope": "Applies strictly to steady-state warmed deterministic/JIT primary requests reclaiming GPU execution for secondary embedding; NOT applicable to unverified cold open-ended generation.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "ACQ-C04",
+      "manuscript": "ACQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "GEN1 stateless execution optimization (v3.1) skips synchronous 3-cloud witness quorum strictly on Class 1 non-mutating UNVERIFIED_INFERENCE_OUTPUT read paths while recording local cryptographic audit logs and preserving synchronous 2-of-3 fail-closed finality on state-mutating and JIT-formation operations, reducing matched n=40 median latency by -239.26 ms (761.37 ms -> 522.11 ms, matching GEN0 550.76 ms).",
+      "measured_values": {
+        "n": 40,
+        "gen0_median_ms": 550.76,
+        "gen1_before_median_ms": 761.37,
+        "gen1_after_median_ms": 522.11,
+        "delta_ms": -239.26
+      },
+      "tested_envelope": "Matched n=40 live Portal latency benchmark; mutating/formation endpoints verified fail-closed HTTP 503 under minority quorum.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    }
+  ]
+}

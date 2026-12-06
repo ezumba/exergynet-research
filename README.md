@@ -6,6 +6,19 @@ Official ExergyNet research publications, computational efficiency evaluations, 
 
 ## Foundational Research Papers
 
+### GEN1 Scientific Research Portfolio & EPIES-001 Track F (2026-12-06)
+
+Four pre-registered GEN1 manuscripts and sanitized supporting bundles published under strict `WHAT-not-HOW` boundaries (USPTO Prov. 64/213,152), preserving all negative gates (`PCQ R1` and `ACQ-003 3B`) and physical telemetry boundaries (`ENERGY_NOT_OBSERVABLE` in PCQ; `ACQ-L1` GPU-board NVML only in ACQ; `ACQ-L2` CPU RAPL/BMC/PDU `UNAVAILABLE_CLOUD_VM`):
+
+| Package | Scope | Key Result & Preserved Boundary | Permanent DOI | Links |
+|---|---|---|---|---|
+| **EDT-BENCH-007-PCQ** | R1 (2,880) + R2 (5,760), 14B-AWQ | **99.86%** Unseen (`+12.92 pp`, CI `[+4.56, +21.43]`), `4,306/4,306` Ed25519; R1 failure `[-2.78, +9.96] pp` preserved | [10.5281/zenodo.24901526](https://doi.org/10.5281/zenodo.24901526) | [PDF](publications/GEN1-PCQ-2026/PCQ_PUBLIC_MANUSCRIPT.pdf) · [Report](benchmarks/EDT-BENCH-007-PCQ/README.md) · [HF](https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ) |
+| **PCQ COMPETITIVE & INDUSTRY** | 2,400 Comp + 3,360 Comm-Cleared Ind. | **100.0%** Comp vs **29.17%** SemCache (`tau=0.92`) & **93.33%** EDT Ref Exec Skill; `ORIG` parity `23.70%` | [10.5281/zenodo.24901528](https://doi.org/10.5281/zenodo.24901528) | [PDF](publications/GEN1-COMPETITIVE-2026/COMPETITIVE_PUBLIC_MANUSCRIPT.pdf) · [Report](benchmarks/EDT-BENCH-007-PCQ-COMPETITIVE/README.md) · [HF](https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ-COMPETITIVE) |
+| **EDT-BENCH-008-ACQ (ACQ-L1)** | 3B (2,520) + 14B (1,008) T4 NVML | **95.83%** (`3,994 J`, `4.04x ok/GPU-J`) & **94.67%** solo secondary cap.; 3B `74.44%` NI failure preserved | [10.5281/zenodo.24901532](https://doi.org/10.5281/zenodo.24901532) | [PDF](publications/GEN1-ACQ-2026/ACQ_PUBLIC_MANUSCRIPT.pdf) · [Report](benchmarks/EDT-BENCH-008-ACQ/README.md) · [HF](https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-008-ACQ-L1) |
+| **EPIES-001 Track F** | Proposed extension over `v1.1-RC1` | 3-Layer Separation + `CACR` + `FRVR=0` + `ENERGY_NOT_OBSERVABLE` (proposed extension, 0 ext. E4) | [10.5281/zenodo.24901534](https://doi.org/10.5281/zenodo.24901534) | [PDF](standards/EPIES-001/EPIES_TRACK_F_PUBLIC_SPECIFICATION.pdf) · [Spec](standards/EPIES-001/TRACK_F_SPECIFICATION.md) |
+
+---
+
 ### CDCP-2026 (2026-12-01): The Computational Demand Control Plane — Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence
 
 *Author: Seven Ezumba ([ORCID: 0009-0008-4212-1739](https://orcid.org/0009-0008-4212-1739)) · ExergyNet Research / EDT INC · License: CC BY 4.0*

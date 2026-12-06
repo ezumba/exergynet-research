@@ -1,0 +1,41 @@
+{
+  "claims": [
+    {
+      "claim_id": "COMP-C01",
+      "manuscript": "COMPETITIVE_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "Across 8 evaluated architectures plus matched deterministic control on PCQ COMPETITIVE (240 items/arm, 2,400 total rows), ExergyNet GEN1 Cold (70 calls, $0.058880 Portal debit) and Mature (58 eval + 12 warming calls, $0.058880 total Portal debit) achieved 100.0% (240/240) with 40/40 on F4_DEP_MUTATION and 20/20 explicit UNVERIFIED_INFERENCE_OUTPUT honesty on F4_UNSTRUCTURED, outperforming EDT Reference Executable Skill Composition (93.33%, 224/240; failed F4_DEP_MUTATION at 25/40), Procedural Skill Library (90.42%, 217/240), Live vLLM KV Prefix Caching (92.50%, 222/240; 3.619x warm-prefix latency speedup), Conventional RAG (91.67%, 220/240), GEN0+xLMP (89.58%, 215/240), and Neural Dense Semantic Caching (27.50% at tau*=0.6575; 29.17% at tau=0.92).",
+      "measured_values": {
+        "gen1_acc_pct": 100.0,
+        "exec_skill_comp_acc_pct": 93.33,
+        "exec_skill_comp_dep_mut": "25/40",
+        "gen1_dep_mut": "40/40",
+        "semantic_cache_tau6575_acc_pct": 27.5,
+        "semantic_cache_tau92_acc_pct": 29.17,
+        "vllm_warm_prefix_speedup_x": 3.619,
+        "ctrl_det_matched": "220/240 (0/20 unstructured)"
+      },
+      "tested_envelope": "Matched vanguard-pro; ARM_3/4/5 explicitly disclosed as EDT Reference implementations (not named commercial vendors).",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "COMP-C02",
+      "manuscript": "COMPETITIVE_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT_AND_LICENSING_BOUNDARY",
+      "statement": "On PCQ INDUSTRY Option 2 (520 items/arm, 4,160 rows), commercial-cleared ORIG tasks (n=270: ContinualSkillBench Apache-2.0, tau2-bench MIT, LongMemEval-S MIT) showed parity across GEN0 and GEN1 (64/270 = 23.70%; 95% cluster CI [0.0, 0.0] pp), whereas labeled PCQ-ADAPT (n=150) improved from 82.00% (123/150, GEN0) to 90.67% (136/150, GEN1; 95% cluster CI [+0.000, +20.482] pp). LoCoMo (CC BY-NC 4.0, n=100) is strictly segregated as non-commercial research-only (GEN0/GEN1 3/100 exact/F1=0.0219); SkillCraft is excluded as unlicensed; SkillLearnBench Docker harness was deferred in PCQ Industry and tested separately under ACQ.",
+      "measured_values": {
+        "orig_270_gen0_gen1": "64/270 (23.70%)",
+        "orig_270_conv": "73/270 (27.04%)",
+        "adapt_150_gen1": "136/150 (90.67%)",
+        "adapt_150_gen0": "123/150 (82.00%)",
+        "adapt_ci95_pp": [
+          0.0,
+          20.482
+        ],
+        "locomo_non_commercial": "3/100 (F1=0.0219)"
+      },
+      "tested_envelope": "License-segregated evaluation; ORIG and PCQ-ADAPT strictly never conflated as upstream leaderboard scores.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    }
+  ]
+}

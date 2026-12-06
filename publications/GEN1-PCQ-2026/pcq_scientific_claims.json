@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "claim_id": "PCQ-C01",
+      "manuscript": "PCQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "NEGATIVE_FINDING_PRESERVED",
+      "statement": "In PCQ CORE R1 (n=2,880 items across 4 arms x 7 workloads on matched vanguard-pro Qwen2.5-14B-Instruct-AWQ), GEN1 Cold and GEN1 Mature achieved 92.22% (664/720) vs GEN0+xLMP 88.19% (635/720, +4.028 pp) and Conventional 92.50% (666/720), failing the preregistered -2.0 pp cluster-bootstrap noninferiority gate (95% CI [-2.782, +9.955] pp; under R2 1e-3 tolerance re-grading: [-6.108, +5.495] pp) due to 56/160 errors (32 leader + 24 propagated follower errors) in unverified W2 concurrent coalescence.",
+      "measured_values": {
+        "n_per_arm": 720,
+        "gen1_cold_acc_pct": 92.22,
+        "gen0_acc_pct": 88.19,
+        "conv_acc_pct": 92.5,
+        "w2_errors": 56,
+        "w2_leader_errors": 32,
+        "w2_follower_errors": 24,
+        "r1_ni_ci95_pp": [
+          -2.782,
+          9.955
+        ],
+        "ni_pass": false
+      },
+      "tested_envelope": "Matched vanguard-pro (Qwen2.5-14B-Instruct-AWQ, greedy decoding), 720 items/arm, 136 clusters, B=2000 cluster bootstrap.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "PCQ-C02",
+      "manuscript": "PCQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "Within PCQ CORE R1, the subset routed through VERIFIED_EXECUTABLE_COGNITION achieved 100.0% accuracy (385/385; FRVR = 0), demonstrating that all 56 R1 GEN1 errors originated in unverified cached-inference coalescence (CACHED_INFERENCE_OUTPUT / DIRECT_MODEL_INFERENCE).",
+      "measured_values": {
+        "verified_executable_count": 385,
+        "verified_executable_correct": 385,
+        "frvr": 0.0
+      },
+      "tested_envelope": "PCQ CORE R1 VERIFIED_EXECUTABLE_COGNITION subset (W1, W3b, W4, W5a, W6, W7_jit).",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "PCQ-C03",
+      "manuscript": "PCQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "MEASURED_RESULT",
+      "statement": "After remediating coalescence with pre-fanout independent verification and bounded lifecycle admission (N*=3), PCQ CORE R2 Unseen Confirmatory (2,880 genuinely unseen items across disjoint domains) achieved 99.86% (719/720) all-720 accuracy and 99.84% (619/620) productive accuracy for both GEN1 Cold and GEN1 Mature vs GEN0+xLMP 86.94% (626/720; 84.84% prod) and Conventional 87.78% (632/720; 85.81% prod), passing the -2.0 pp cluster-bootstrap noninferiority gate (95% CI [+4.560, +21.429] pp vs GEN0; [+3.226, +21.102] pp vs Conventional) with 0 propagated follower errors in W2 and 4,306/4,306 offline Ed25519 witness receipts verified across all 5,760 R2 items.",
+      "measured_values": {
+        "unseen_gen1_cold_acc_pct": 99.861,
+        "unseen_gen1_mature_acc_pct": 99.861,
+        "unseen_gen0_acc_pct": 86.944,
+        "unseen_conv_acc_pct": 87.778,
+        "unseen_gen1_eval_calls_cold": 162,
+        "unseen_gen1_eval_calls_mature": 151,
+        "unseen_gen1_warming_calls_mature": 11,
+        "unseen_ni_ci95_vs_gen0_pp": [
+          4.56,
+          21.429
+        ],
+        "unseen_ni_ci95_vs_conv_pp": [
+          3.226,
+          21.102
+        ],
+        "ed25519_verified": 4306,
+        "ed25519_failed": 0,
+        "cacr_all720_cold_pct": 38.056,
+        "cacr_all720_mature_pct": 39.583,
+        "cacr_prod620_cold_pct": 44.194,
+        "cacr_prod620_mature_pct": 45.968
+      },
+      "tested_envelope": "Matched vanguard-pro (Qwen2.5-14B-Instruct-AWQ), PCQ CORE R2 Unseen Confirmatory split (720/arm, 132 clusters); open-ended unregistered tasks remain UNVERIFIED_INFERENCE_OUTPUT.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    },
+    {
+      "claim_id": "PCQ-C04",
+      "manuscript": "PCQ_PUBLIC_MANUSCRIPT.pdf",
+      "category": "LIMITATION_AND_BOUNDARY",
+      "statement": "GEN1 open-ended/unregistered tasks without an authenticated declarative oracle contract remain explicitly classified UNVERIFIED_INFERENCE_OUTPUT (no unverified coalescence), one-shot tasks (N=1) incur cold compilation and witness overhead with zero elision benefit (W7 latency overhead mitigated by admission bypass in R2), and physical energy in PCQ CORE R1/R2 is strictly reported as ENERGY_NOT_OBSERVABLE.",
+      "measured_values": {
+        "energy_accounting": "ENERGY_NOT_OBSERVABLE",
+        "r1_w7_cold_median_ms": 881.67,
+        "r2_w7_cold_median_ms": 713.04
+      },
+      "tested_envelope": "All PCQ CORE R1 and R2 workloads.",
+      "verification_status": "INDEPENDENTLY_RECALCULATED_MATCH"
+    }
+  ]
+}

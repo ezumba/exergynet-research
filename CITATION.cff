@@ -72,3 +72,17 @@ references:
     year: 2026
     doi: "10.5281/zenodo.24021817"
     url: "https://exergynet.org/whitepaper.html"
+
+references:
+  - type: article
+    title: "Persistent Cognition Qualification (EDT-BENCH-007-PCQ)"
+    doi: "10.5281/zenodo.24901526"
+  - type: article
+    title: "Competitive Cognitive Architecture Evaluation"
+    doi: "10.5281/zenodo.24901528"
+  - type: article
+    title: "Accelerator Capacity and Physical Productivity Qualification (EDT-BENCH-008-ACQ)"
+    doi: "10.5281/zenodo.24901532"
+  - type: report
+    title: "EPIES-001 Track F Proposed Extension Specification"
+    doi: "10.5281/zenodo.24901534"

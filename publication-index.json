@@ -1,10 +1,61 @@
 {
-  "index_version": "1.4",
+  "index_version": "1.5",
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
   "last_updated": "2026-12-03",
   "publications": [
+    {
+      "id": "EPIES-001-TRACK-F",
+      "title": "EPIES-001 Track F Proposed Extension Specification: Architecture-Independent Persistent Cognition Qualification",
+      "type": "candidate_standard_extension",
+      "date": "2026-12-06",
+      "doi": "10.5281/zenodo.24901534",
+      "concept_doi": "10.5281/zenodo.24901533",
+      "zenodo_url": "https://zenodo.org/records/24901534",
+      "exergynet_url": "https://exergynet.org/epies-track-f.html",
+      "github_path": "standards/EPIES-001/TRACK_F_SPECIFICATION.md",
+      "status": "PROPOSED_EXTENSION_OVER_CANDIDATE_STANDARD"
+    },
+    {
+      "id": "EDT-BENCH-008-ACQ-L1",
+      "title": "Accelerator Capacity and Physical Productivity Qualification: GPU-Board NVML Metrology and Multi-Tenant Co-Scheduling Reclamation",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-06",
+      "doi": "10.5281/zenodo.24901532",
+      "concept_doi": "10.5281/zenodo.24901531",
+      "zenodo_url": "https://zenodo.org/records/24901532",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-008-acq.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-008-ACQ-L1",
+      "github_path": "publications/GEN1-ACQ-2026/ACQ_PUBLIC_MANUSCRIPT.pdf",
+      "status": "PUBLIC_RELEASE_BOUNDED_ACQ_L1"
+    },
+    {
+      "id": "EDT-BENCH-007-PCQ-COMPETITIVE",
+      "title": "Competitive Cognitive Architecture Evaluation: Why Semantic Caching Fails Under Parametric and Dependency Shift",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-06",
+      "doi": "10.5281/zenodo.24901528",
+      "concept_doi": "10.5281/zenodo.24901527",
+      "zenodo_url": "https://zenodo.org/records/24901528",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-007-competitive.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ-COMPETITIVE",
+      "github_path": "publications/GEN1-COMPETITIVE-2026/COMPETITIVE_PUBLIC_MANUSCRIPT.pdf",
+      "status": "PUBLIC_RELEASE_VERIFIED"
+    },
+    {
+      "id": "EDT-BENCH-007-PCQ",
+      "title": "Persistent Cognition Qualification: Controlled Noninferiority, Error-Propagation Remediation, and Lifecycle Economics of Executable Agent Cognition",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-06",
+      "doi": "10.5281/zenodo.24901526",
+      "concept_doi": "10.5281/zenodo.24901525",
+      "zenodo_url": "https://zenodo.org/records/24901526",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-007-pcq.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ",
+      "github_path": "publications/GEN1-PCQ-2026/PCQ_PUBLIC_MANUSCRIPT.pdf",
+      "status": "PUBLIC_RELEASE_VERIFIED"
+    },
     {
       "id": "EDT-BENCH-005-PIQ",
       "standard_version": "EPIES-001-v1.1-RC1",
@@ -270,5 +321,6 @@
         "faa_exemption_26214_scope": "Regulatory Docket No. FAA-2025-5731 / FAA Exemption No. 26214 is an FAA authorization granted to Kunfirm Innovative Services LLC (KTX) for the VSG HL 01 Bolt UAS; per V5 PDF p. 6, KTX and ExergyNet are separate entities and Exemption 26214 is NOT an FAA evaluation or physical validation of ExergyNet."
       }
     }
-  ]
+  ],
+  "updated": "2026-12-06"
 }

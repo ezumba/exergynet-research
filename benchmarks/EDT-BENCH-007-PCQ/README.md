@@ -4,6 +4,7 @@
 - **Manuscript:** [PCQ_PUBLIC_MANUSCRIPT.pdf](../../publications/GEN1-PCQ-2026/PCQ_PUBLIC_MANUSCRIPT.pdf)
 - **Hugging Face Dataset:** https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ
 - **Web Page:** https://exergynet.org/research-edt-bench-007-pcq.html
+- **Production Availability (2026-12-07):** `GEN1` executable cognition is globally enabled via opt-in header `X-ExergyNet-Architecture: gen1` across verified ExergyNet Portal accounts (`gen0` remains the backward-compatible default when omitted; speculative cognitive fees remain shadow-only at `$0` customer charge).
 
 ## Summary
 - **PCQ CORE R1 (2,880 items):** Preserved NI failure (`92.22%` GEN1 vs `88.19%` GEN0, 95% CI `[-2.782, +9.955] pp` FAIL; `56/160` W2 errors from unverified coalescence; `385/385` `VERIFIED_EXECUTABLE_COGNITION` `FRVR=0`).

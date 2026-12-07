@@ -1,4 +1,5 @@
-**Zenodo DOI:** `10.5281/zenodo.24954708` (https://doi.org/10.5281/zenodo.24954708)  
+**Zenodo Concept DOI:** `10.5281/zenodo.24954707` (https://doi.org/10.5281/zenodo.24954707)  
+**Zenodo v1.0.0 DOI:** `10.5281/zenodo.24954708`  
 # EDT-BENCH-010: Independent Qualification of `nvdriver` v0.2.0 on Cloud Hyper-V DDA Tesla T4 and Native Baseline Telemetry
 
 **Date:** 2026-12-07  
@@ -80,3 +81,14 @@ insmod: ERROR: could not insert module kernel-open/nvidia_rs.ko: Key was rejecte
 ```
 
 **Scope Boundary:** Stages 3-9 (`PCIe bind`, `GSP initialization`, `CUDA enumeration`, `memory allocation`, `kernel execution`, `matched inference`) did not run because platform Secure Boot controls were respected and not bypassed. Live `nvdriver` T4 CUDA execution and ExergyNet comparative execution remain pending a non-Secure-Boot or MOK-enrolled isolated T4 host.
+
+---
+
+## 5. Independent Arithmetic & Precision-Mode Erratum (v1.1 Audit)
+
+An independent audit of `t4_native_bench.cu` identified that line `312` called `cublasSetMathMode(handle, CUBLAS_TENSOR_OP_MATH)` globally before `cublasSgemm`:
+
+- **Why `17.7127 TFLOPS` exceeded T4 IEEE FP32 SIMT peak (`8.1408 TFLOPS`):** With `CUBLAS_TENSOR_OP_MATH` active on Turing (`sm_75`), cuBLAS 12.0 routes `cublasSgemm` through Tensor Core downcasting rather than pure IEEE-754 FP32 SIMT cores.
+- **Reclassification:** `17.7127 TFLOPS` (`0.9699 ms`) is strictly reclassified as **`fp32_cublas_tensor_op_math_mode`** and is **not** valid for IEEE-754 FP32 SIMT comparative claims until re-measured using `t4_native_bench_v2.cu` (`CUBLAS_PEDANTIC_MATH`).
+- **Verified Metrics:** `44.72 TFLOPS` FP16 Tensor Core (`0.3842 ms`, `68.67%` of `65.1264 TFLOPS` peak), `det_gemm_f32_256x256` (`max_abs_err = 0.0`), decimal `64 MiB` bandwidth (`13.0286` / `13.1141` / `146.0977 GB/s`), and 3-layer FFN (`BATCH=32, D=1024`, `201,326,592` FLOPs/iter, `0.0426 ms/iter`, `4.7260` effective TFLOPS) are mathematically verified.
+- **Added Operational Procedures:** `MOK_SIGNING_AND_ENROLLMENT_PROCEDURE.md` (supported Secure Boot MOK signing without weakening platform security controls) and `STOCK_DRIVER_RESTORATION_SOP.md` (verified against `nvdriver/uninstall.sh` and `14/14` passing `test_uninstall_unbind_order.py` tests).

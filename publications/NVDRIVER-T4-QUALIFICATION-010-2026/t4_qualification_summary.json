@@ -186,5 +186,56 @@
     "nvdriver_kmod_build_7_0": "make clean && make modules KERNEL_UNAME=7.0.0-1020-azure",
     "nvdriver_rust_tests": "cargo test --workspace --lib",
     "nvdriver_stage2_check": "SKIP_VOLTA_FOREVER=1 ./install.sh"
+  },
+  "version": "1.1.0",
+  "concept_doi": "10.5281/zenodo.24954707",
+  "arithmetic_and_precision_audit": {
+    "status": "VERIFIED_WITH_FP32_PRECISION_MODE_RECLASSIFICATION",
+    "finding": "t4_native_bench.cu:312 called cublasSetMathMode(handle, CUBLAS_TENSOR_OP_MATH) globally before cublasSgemm, routing FP32 SGEMM through Turing Tensor Core downcasting (17.7127 TFLOPS > 8.1408 TFLOPS Tesla T4 theoretical IEEE FP32 SIMT peak). 17.7127 TFLOPS is strictly reclassified as fp32_cublas_tensor_op_math_mode and must NOT be cited as pure IEEE-754 FP32 SIMT.",
+    "verified_metrics": {
+      "fp32_gemm_2048": {
+        "reported_metric": "fp32_tflops",
+        "reported_value": 17.7127,
+        "reported_ms_per_iter": 0.9699,
+        "flops_per_iter": 17179869184,
+        "recomputed_tflops": 17.71303,
+        "classification": "fp32_cublas_tensor_op_math_mode",
+        "root_cause": "t4_native_bench.cu:312 sets cublasSetMathMode(handle, CUBLAS_TENSOR_OP_MATH) globally before cublasSgemm (lines 316, 321), allowing cuBLAS 12.0 on Turing sm_75 to route FP32 SGEMM via Tensor Core downcasting rather than pure IEEE-754 FP32 SIMT.",
+        "ieee_fp32_simt_comparative_claims_allowed": false,
+        "remediation": "Re-measure with CUBLAS_PEDANTIC_MATH in t4_native_bench_v2.cu."
+      },
+      "fp16_gemm_ex_2048": {
+        "reported_value_tflops": 44.72,
+        "reported_ms_per_iter": 0.3842,
+        "compute_type": "CUBLAS_COMPUTE_32F",
+        "algo": "CUBLAS_GEMM_DEFAULT_TENSOR_OP",
+        "peak_utilization_pct": 68.67,
+        "verified": true
+      },
+      "deterministic_fp32_gemm_256": {
+        "max_abs_err": 0.0,
+        "verified": true
+      },
+      "memory_transfer_64mib_decimal_gbps": {
+        "bytes_per_iter": 67108864,
+        "h2d_gbps": 13.0286,
+        "d2h_gbps": 13.1141,
+        "d2d_gbps": 146.0977,
+        "verified": true
+      },
+      "ffn_3layer_fp16": {
+        "batch": 32,
+        "d_model": 1024,
+        "flops_per_iter": 201326592,
+        "reported_ms_per_iter": 0.0426,
+        "effective_tflops": 4.726,
+        "verified": true
+      }
+    },
+    "repaired_benchmark_source": "t4_native_bench_v2.cu (separates CUBLAS_PEDANTIC_MATH IEEE FP32 SIMT from CUBLAS_TENSOR_OP_MATH and FP16 Tensor Core; nvcc -c verified)"
+  },
+  "supported_mok_and_restoration_procedures": {
+    "mok_signing_procedure": "MOK_SIGNING_AND_ENROLLMENT_PROCEDURE.md (Ubuntu 24.04 + Azure TrustedLaunch Serial Console / MokManager without weakening Secure Boot)",
+    "stock_restoration_sop": "STOCK_DRIVER_RESTORATION_SOP.md (verified against nvdriver/uninstall.sh and 14/14 passing tests/offline/test_uninstall_unbind_order.py tests)"
   }
 }

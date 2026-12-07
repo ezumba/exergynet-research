@@ -1,0 +1,325 @@
+{
+  "schema_version": "EDT_BENCH_009_R2_CONSOLIDATED_RESULTS_V1",
+  "generated_utc": "2026-12-07T22:15:16Z",
+  "directive": "EDT-BENCH-009-R2-FULL-SCIENTIFIC-QUALIFICATION-001",
+  "foundation_model": "us.amazon.ergo-1.0",
+  "physical_energy_telemetry": "ENERGY_NOT_OBSERVABLE",
+  "longmemeval_500q_results": {
+    "A_NATIVE": {
+      "n": 100,
+      "correct": 64,
+      "accuracy_pct": 64.0,
+      "wilson_95ci": [
+        0.5424,
+        0.7273
+      ],
+      "mean_f1": 0.296,
+      "uncached_input_tokens": 400,
+      "cache_write_tokens": 10940787,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 10941187,
+      "output_tokens": 37585,
+      "all_tokens": 10978772,
+      "aws_us_standard_usd": 15.168053,
+      "cost_per_correct_usd": 0.237001,
+      "median_latency_ms": 5493.47
+    },
+    "B_GEN0": {
+      "n": 500,
+      "correct": 148,
+      "accuracy_pct": 29.6,
+      "wilson_95ci": [
+        0.2577,
+        0.3374
+      ],
+      "mean_f1": 0.161,
+      "uncached_input_tokens": 3847,
+      "cache_write_tokens": 1532122,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1535969,
+      "output_tokens": 287811,
+      "all_tokens": 1823780,
+      "aws_us_standard_usd": 3.06068,
+      "cost_per_correct_usd": 0.02068,
+      "median_latency_ms": 2200.79
+    },
+    "C1_GEN1_COLD": {
+      "n": 500,
+      "correct": 145,
+      "accuracy_pct": 29.0,
+      "wilson_95ci": [
+        0.2519,
+        0.3313
+      ],
+      "mean_f1": 0.1601,
+      "uncached_input_tokens": 3855,
+      "cache_write_tokens": 1534114,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1537969,
+      "output_tokens": 283637,
+      "all_tokens": 1821606,
+      "aws_us_standard_usd": 3.04966,
+      "cost_per_correct_usd": 0.021032,
+      "median_latency_ms": 2218.03
+    },
+    "C2_GEN1_MATURE": {
+      "n": 500,
+      "correct": 143,
+      "accuracy_pct": 28.6,
+      "wilson_95ci": [
+        0.2481,
+        0.3271
+      ],
+      "mean_f1": 0.1687,
+      "uncached_input_tokens": 3855,
+      "cache_write_tokens": 1534114,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1537969,
+      "output_tokens": 264002,
+      "all_tokens": 1801971,
+      "aws_us_standard_usd": 2.984871,
+      "cost_per_correct_usd": 0.020873,
+      "median_latency_ms": 2180.68
+    }
+  },
+  "statistical_reconciliation": {
+    "r1_30q_pilot_exact_mcnemar_two_sided_p": 0.070312,
+    "r1_30q_pilot_asymptotic_mcnemar_chi2": 4.5,
+    "r1_30q_pilot_asymptotic_p": 0.033895,
+    "r1_30q_pilot_newcombe_asymptotic_95ci": [
+      -0.3575,
+      -0.027
+    ],
+    "reconciliation_explanation": "In the n=30 pilot (discordant pairs b=7, c=1), Newcombe Method 10 uses the normal z=1.96 approximation (consistent with asymptotic McNemar chi2=4.50, p=0.033895 < 0.05), whereas the exact discrete binomial McNemar test (2 * sum_{i=0..1} C(8,i)*0.5^8 = 18/256 = 0.070312) is more conservative and does not reject at alpha=0.05. At R2 scale (n=100 stratified paired questions, discordant pairs (29, 3)), BOTH tests agree decisively: exact McNemar p = 2.56e-6 << 0.001.",
+    "r2_n100_stratified_paired_mcnemar": {
+      "B_GEN0_vs_A_NATIVE": {
+        "n_paired": 100,
+        "both_correct": 35,
+        "native_only": 29,
+        "comparator_only": 3,
+        "both_wrong": 33,
+        "discordant_pairs": [
+          29,
+          3
+        ],
+        "exact_mcnemar_two_sided_p": 2.56e-06,
+        "accuracy_diff_pp": -26.0
+      },
+      "C1_GEN1_COLD_vs_A_NATIVE": {
+        "n_paired": 100,
+        "both_correct": 34,
+        "native_only": 30,
+        "comparator_only": 5,
+        "both_wrong": 31,
+        "discordant_pairs": [
+          30,
+          5
+        ],
+        "exact_mcnemar_two_sided_p": 2.236e-05,
+        "accuracy_diff_pp": -25.0
+      },
+      "C2_GEN1_MATURE_vs_A_NATIVE": {
+        "n_paired": 100,
+        "both_correct": 34,
+        "native_only": 30,
+        "comparator_only": 3,
+        "both_wrong": 33,
+        "discordant_pairs": [
+          30,
+          3
+        ],
+        "exact_mcnemar_two_sided_p": 1.4e-06,
+        "accuracy_diff_pp": -27.0
+      }
+    }
+  },
+  "provider_cache_attribution": {
+    "schema_version": "EDT_BENCH_009_R2_PROVIDER_CACHE_ATTRIBUTION_V1",
+    "control_30q_split": "longmemeval_s_cleaned[20:25] per 6 categories (n=30)",
+    "pass1_no_provider_cache_hit": {
+      "n": 30,
+      "correct": 6,
+      "accuracy_pct": 20.0,
+      "wilson_95ci": [
+        0.0951,
+        0.3731
+      ],
+      "mean_f1": 0.1286,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 89454,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 89574,
+      "output_tokens": 19337,
+      "all_tokens": 108911,
+      "aws_us_standard_usd": 0.186943,
+      "cost_per_correct_usd": 0.031157,
+      "median_latency_ms": 2215.88
+    },
+    "pass2_bedrock_prefix_cache_hit": {
+      "n": 30,
+      "correct": 7,
+      "accuracy_pct": 23.33,
+      "wilson_95ci": [
+        0.1179,
+        0.4093
+      ],
+      "mean_f1": 0.1313,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 89454,
+      "input_and_cache_tokens": 89574,
+      "output_tokens": 19822,
+      "all_tokens": 109396,
+      "aws_us_standard_usd": 0.068498,
+      "cost_per_correct_usd": 0.009785,
+      "median_latency_ms": 2212.56
+    },
+    "attribution_decomposition": {
+      "exergynet_gen0_architectural_token_reduction_vs_native_pct": 97.27,
+      "exergynet_gen0_cost_reduction_at_zero_provider_cache_hit_pct": 95.89,
+      "bedrock_provider_prefix_cache_additional_cost_reduction_pct": 63.36,
+      "finding": "ExergyNet GEN0 context reduction eliminates ~97.27% of input tokens even when Bedrock provider cache hit rate is 0% ($0.1869 vs ~$4.54 uncached Native on 30Q). Bedrock Mantle 30m prefix caching reduces repeated identical-prompt cost by a further 63.36% ($0.1869 -> $0.0685) and accounted for 100% of the apparent cost difference between B_GEN0 and C1/C2 in the R1 pilot. In R2 500Q with strict arm header isolation (0% cross-arm cache hits), B_GEN0 ($3.0607), C1 ($3.0497), and C2 ($2.9849) match cleanly."
+    }
+  },
+  "skilllearnbench_reconciliation_and_results": {
+    "official_dataset": "SkillLearnBench commit 726e1f7 (COLM 2026): 20 tasks, 15 subdomains, 6 categories, 100 verified instances",
+    "resolution_of_20_vs_25_discrepancy": "R1 manifest referenced 25 prebuilt local Docker images (5 task families x 5 instances = 25 images), whereas the full official SkillLearnBench catalog contains 20 distinct task families (100 instances).",
+    "r2_executed_task_families": 15,
+    "r2_paired_task_families_with_c1_a_b_c2": 14,
+    "r2_single_instance_families": [
+      "temperature-simulation-2"
+    ],
+    "unexecuted_families_heavy_docker_apt_timeout": [
+      "fix-security-bug",
+      "schedule-planning",
+      "stock-data-visualization",
+      "video-object-counting",
+      "weighted-gdp-calculation"
+    ],
+    "transfer_dispositions_summary": {
+      "depth_14_and_10_sweep": {
+        "A_NATIVE_INST2": {
+          "passed": 1,
+          "total": 15
+        },
+        "B_GEN0_INST2": {
+          "passed": 2,
+          "total": 14
+        },
+        "C1_COLD_INST1": {
+          "passed": 1,
+          "total": 14
+        },
+        "C2_GEN1_MATURE_EXECUTED": {
+          "passed": 1,
+          "total": 1
+        },
+        "C2_TRANSFER_DISPOSITIONS": {
+          "SUCCESSFUL_TRANSFER": 1,
+          "FAILED_TRANSFER": 0,
+          "BLOCKED_TRANSFER": 13
+        }
+      },
+      "depth_16_subbatch_3_families": {
+        "offer-letter-generator": {
+          "C1_inst1": 1,
+          "A_inst2": 1,
+          "B_inst2": 0,
+          "C2_inst2": 0,
+          "disposition": "FAILED_TRANSFER"
+        },
+        "github-repo-analytics": {
+          "C1_inst1": 0,
+          "A_inst2": 0,
+          "B_inst2": 0,
+          "C2_inst2": "BLOCKED_BY_VERIFICATION_GATE",
+          "disposition": "BLOCKED_TRANSFER"
+        },
+        "earthquake-plate-calculation": {
+          "C1_inst1": 0,
+          "A_inst2": 1,
+          "B_inst2": 0,
+          "C2_inst2": "BLOCKED_BY_VERIFICATION_GATE",
+          "disposition": "BLOCKED_TRANSFER"
+        }
+      }
+    }
+  },
+  "gen1_behavioral_qualification": {
+    "schema_version": "EDT_BENCH_009_R1_GEN1_BEHAVIORAL_QUALIFICATION_V1",
+    "executed_utc": "2026-12-07T19:37:36Z",
+    "disclosure_policy": "WHAT-NOT-HOW (behavioral reproducibility only; zero vaulted algorithms disclosed)",
+    "foundation_model": "us.amazon.ergo-1.0",
+    "tests": {
+      "1_cold_computation_and_verification": {
+        "passed": true,
+        "model_calls": 1,
+        "latency_ms": 1673.74,
+        "aws_us_standard_usd": 0.000407
+      },
+      "2_mature_verified_state_reuse": {
+        "passed": true,
+        "queries": 5,
+        "model_calls": 0,
+        "aws_us_standard_marginal_usd": 0.0,
+        "median_fulfillment_latency_ms": 0.72
+      },
+      "3_invalid_state_rejection": {
+        "passed": true,
+        "unverified_state_reason": "REJECTED_UNVERIFIED_STATE",
+        "tampered_checksum_reason": "REJECTED_CHECKSUM_MISMATCH"
+      },
+      "4_epoch_invalidation": {
+        "passed": true,
+        "stale_epoch_rejection_reason": "REJECTED_EPOCH_INVALIDATED",
+        "reverification_model_calls": 1,
+        "reverification_latency_ms": 1584.07,
+        "aws_us_standard_reverify_usd": 0.000488
+      },
+      "5_four_worker_concurrency": {
+        "passed": true,
+        "workers": 4,
+        "operations": 20,
+        "all_exact": true
+      },
+      "6_restart_recovery_subprocess": {
+        "passed": true,
+        "recovered_epoch": 2,
+        "threshold": 1200.0,
+        "model_calls": 0
+      },
+      "7_model_call_elimination": {
+        "passed": true,
+        "valid_epoch_reuse_model_calls": 0,
+        "track4_mature_with_epoch_shift_calls": "1/12 (-91.7% vs Native)"
+      },
+      "8_verification_gated_skill_transfer": {
+        "passed": true,
+        "reward_0_admitted": false,
+        "reward_1_admitted": true
+      }
+    },
+    "all_8_behavioral_tests_passed": true
+  },
+  "shared_campaign_expenditure_ledger": {
+    "schema_version": "EDT_BENCH_009_R2_SHARED_CAMPAIGN_LEDGER_V1",
+    "reconciled_utc": "2026-12-07T22:15:16Z",
+    "shared_cash_ceiling_usd": 65.0,
+    "prior_edt_bench_008_acq_spent_usd": 28.156788,
+    "edt_bench_009_pilot_us_std_usd": 1.50728,
+    "edt_bench_009_r1_us_std_usd": 0.199636,
+    "edt_bench_009_r2_lme_and_cache_ctrl_usd": 24.601387,
+    "edt_bench_009_r2_slb_15_tasks_and_t16_usd": 1.960314,
+    "grand_cumulative_campaign_us_std_usd": 56.425405,
+    "remaining_authorized_cash_usd": 8.574595,
+    "within_65_usd_ceiling": true,
+    "incremental_requirement_for_remaining_400q_native_and_5_heavy_slb_usd": {
+      "remaining_400q_native_uncached_est_usd": 60.4,
+      "remaining_5_heavy_slb_est_usd": 1.5,
+      "total_gross_est_usd": 61.9,
+      "net_incremental_authorization_required_above_remaining_usd": 53.33
+    },
+    "aws_cost_explorer_actual_billed_usd": 0.0,
+    "billing_accounting_note": "Modeled at Official AWS Pricing API us-east-1 standard rates; AWS CE $0.00 pending invoice/credit sync is never treated as zero resource cost."
+  }
+}

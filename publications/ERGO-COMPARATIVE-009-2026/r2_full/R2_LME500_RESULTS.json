@@ -1,0 +1,127 @@
+{
+  "schema_version": "EDT_BENCH_009_R2_LME500_RESULTS_V1",
+  "generated_utc": "2026-12-07T20:27:46Z",
+  "foundation_model": "us.amazon.ergo-1.0",
+  "pricing_basis": "Official AWS Pricing API US East standard ($1.10 in / $1.375 cw / $0.033 cr / $3.30 out per 1M)",
+  "full_500q_matched_conditions": {
+    "A_NATIVE": {
+      "n": 100,
+      "correct": 64,
+      "accuracy_pct": 64.0,
+      "wilson_95ci": [
+        0.5424,
+        0.7273
+      ],
+      "mean_f1": 0.296,
+      "uncached_input_tokens": 400,
+      "cache_write_tokens": 10940787,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 10941187,
+      "output_tokens": 37585,
+      "all_tokens": 10978772,
+      "aws_us_standard_usd": 15.168053,
+      "cost_per_correct_usd": 0.237001,
+      "median_latency_ms": 5493.47
+    },
+    "B_GEN0": {
+      "n": 500,
+      "correct": 148,
+      "accuracy_pct": 29.6,
+      "wilson_95ci": [
+        0.2577,
+        0.3374
+      ],
+      "mean_f1": 0.161,
+      "uncached_input_tokens": 3847,
+      "cache_write_tokens": 1532122,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1535969,
+      "output_tokens": 287811,
+      "all_tokens": 1823780,
+      "aws_us_standard_usd": 3.06068,
+      "cost_per_correct_usd": 0.02068,
+      "median_latency_ms": 2200.79
+    },
+    "C1_GEN1_COLD": {
+      "n": 500,
+      "correct": 145,
+      "accuracy_pct": 29.0,
+      "wilson_95ci": [
+        0.2519,
+        0.3313
+      ],
+      "mean_f1": 0.1601,
+      "uncached_input_tokens": 3855,
+      "cache_write_tokens": 1534114,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1537969,
+      "output_tokens": 283637,
+      "all_tokens": 1821606,
+      "aws_us_standard_usd": 3.04966,
+      "cost_per_correct_usd": 0.021032,
+      "median_latency_ms": 2218.03
+    },
+    "C2_GEN1_MATURE": {
+      "n": 500,
+      "correct": 143,
+      "accuracy_pct": 28.6,
+      "wilson_95ci": [
+        0.2481,
+        0.3271
+      ],
+      "mean_f1": 0.1687,
+      "uncached_input_tokens": 3855,
+      "cache_write_tokens": 1534114,
+      "cache_read_tokens": 0,
+      "input_and_cache_tokens": 1537969,
+      "output_tokens": 264002,
+      "all_tokens": 1801971,
+      "aws_us_standard_usd": 2.984871,
+      "cost_per_correct_usd": 0.020873,
+      "median_latency_ms": 2180.68
+    }
+  },
+  "paired_mcnemar_500q": {
+    "B_GEN0_vs_A_NATIVE": {
+      "n_paired": 100,
+      "both_correct": 35,
+      "native_only": 29,
+      "comparator_only": 3,
+      "both_wrong": 33,
+      "discordant_pairs": [
+        29,
+        3
+      ],
+      "exact_mcnemar_two_sided_p": 2.56e-06,
+      "accuracy_diff_pp": -26.0
+    },
+    "C1_GEN1_COLD_vs_A_NATIVE": {
+      "n_paired": 100,
+      "both_correct": 34,
+      "native_only": 30,
+      "comparator_only": 5,
+      "both_wrong": 31,
+      "discordant_pairs": [
+        30,
+        5
+      ],
+      "exact_mcnemar_two_sided_p": 2.236e-05,
+      "accuracy_diff_pp": -25.0
+    },
+    "C2_GEN1_MATURE_vs_A_NATIVE": {
+      "n_paired": 100,
+      "both_correct": 34,
+      "native_only": 30,
+      "comparator_only": 3,
+      "both_wrong": 33,
+      "discordant_pairs": [
+        30,
+        3
+      ],
+      "exact_mcnemar_two_sided_p": 1.4e-06,
+      "accuracy_diff_pp": -27.0
+    }
+  },
+  "provider_cache_isolation_control_30q": {},
+  "total_r2_lme_spend_usd": 24.518705
+}

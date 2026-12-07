@@ -1,0 +1,40 @@
+{
+  "pass1_provider_cache_write": {
+    "n": 30,
+    "correct": 6,
+    "accuracy_pct": 20.0,
+    "wilson_95ci": [
+      0.0951,
+      0.3731
+    ],
+    "mean_f1": 0.1286,
+    "uncached_input_tokens": 120,
+    "cache_write_tokens": 89454,
+    "cache_read_tokens": 0,
+    "input_and_cache_tokens": 89574,
+    "output_tokens": 19337,
+    "all_tokens": 108911,
+    "aws_us_standard_usd": 0.186943,
+    "cost_per_correct_usd": 0.031157,
+    "median_latency_ms": 2215.88
+  },
+  "pass2_provider_cache_read": {
+    "n": 30,
+    "correct": 7,
+    "accuracy_pct": 23.33,
+    "wilson_95ci": [
+      0.1179,
+      0.4093
+    ],
+    "mean_f1": 0.1313,
+    "uncached_input_tokens": 120,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 89454,
+    "input_and_cache_tokens": 89574,
+    "output_tokens": 19822,
+    "all_tokens": 109396,
+    "aws_us_standard_usd": 0.068498,
+    "cost_per_correct_usd": 0.009785,
+    "median_latency_ms": 2212.56
+  }
+}

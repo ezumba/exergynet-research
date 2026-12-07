@@ -1,3 +1,5 @@
+> **[PRELIMINARY_PILOT_3_16X_SUPERSEDED]:** The preliminary `3.16x` pilot cost-per-correct ratio below used pre-API-lookup `$1.00/$4.00` rates and is superseded by R1 (`1.33x` on 30Q) and R2 (`15.48x` on identically matched `N=100` uncached pairs) under Official AWS US East `standard` pricing (`$1.10/$1.375/$0.033/$3.30`).
+
 # Independent Comparative Evaluation of Amazon Ergo 1.0 with ExergyNet GEN0 and GEN1 Persistent Cognition
 
 **Study ID:** `EDT-BENCH-009`  

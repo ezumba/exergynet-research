@@ -6,6 +6,21 @@
   "last_updated": "2026-12-07",
   "publications": [
     {
+      "id": "CICA-H200-2026",
+      "title": "Computational Integrity in GPU-Accelerated Cryptography: Lessons from ExergyNet's July 2026 H200 Investigation",
+      "type": "retrospective_technical_report",
+      "date": "2026-12-07",
+      "doi": "10.5281/zenodo.24945304",
+      "concept_doi": "10.5281/zenodo.24945303",
+      "doi_url": "https://doi.org/10.5281/zenodo.24945304",
+      "zenodo_url": "https://zenodo.org/records/24945304",
+      "exergynet_url": "https://exergynet.org/research-h200-computational-integrity-2026.html",
+      "assurance_url": "https://exergynet.org/assurance",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-CICA-H200-2026",
+      "github_path": "publications/CICA-H200-2026/CICA_PUBLIC_RESEARCH_REPORT.md",
+      "status": "PUBLIC_RELEASE_VERIFIED"
+    },
+    {
       "id": "EDT-BENCH-009-ERGO",
       "title": "EDT-BENCH-009: Independent Comparative Evaluation of Amazon Ergo 1.0 with ExergyNet GEN0 and GEN1 Persistent Cognition",
       "type": "scientific_benchmark_report",

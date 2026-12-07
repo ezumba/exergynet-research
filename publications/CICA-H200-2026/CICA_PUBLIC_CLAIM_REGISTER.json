@@ -1,0 +1,89 @@
+{
+  "schema_version": "EDT_CICA_PUBLIC_CLAIM_REGISTER_V1",
+  "directive": "EDT-CICA-COMMERCIAL-ACTIVATION-001",
+  "generated_at_utc": "2026-12-07T15:10:00Z",
+  "disclosure_doctrine": "WHAT-not-HOW",
+  "nvidia_endorsement_or_dependency": false,
+  "claims": [
+    {
+      "claim_id": "CICA-CLM-001",
+      "category": "FINDING_A_MEMORY_SAFETY",
+      "public_statement": "On NVIDIA H200 (sm_90) running RISC Zero 3.0.5 (risc0-sys 1.5.0), NVIDIA Compute Sanitizer memcheck identified 47 out-of-bounds memory-safety errors in eltwise_zeroize_fp/fpext; applying a count bounds guard matching upstream PR #3341 reduced memcheck errors from 47 to 0.",
+      "evidence_type": "MEASURED",
+      "tested_envelope": "Brev NVIDIA H200 143,771 MiB, CUDA 12.6.85, driver 580.159.04, risc0-zkvm 3.0.5 / risc0-sys 1.5.0, xlmp_integrity SHA-256 guest.",
+      "primary_evidence_sha256": "ea37ff90c3ff1d549c6c424347a7d959cd585cd8814102232c3d404c044e9f99",
+      "epistemic_boundary": "Resolves memcheck OOB errors only; does not resolve downstream sppark _GS_NTT race; upstream defect (not EDT invention, not physical NVIDIA silicon defect).",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-002",
+      "category": "FINDING_B_DETERMINISM",
+      "public_statement": "After patching eltwise_zeroize_fp, GPU proving aborted on host STARK consistency check combos_divide[i] (exit 134, 0 GPU receipts). Compute Sanitizer localized 70 racecheck errors (73 hazards), 4,440 initcheck uninitialized device-memory read errors, and 0 synccheck errors in sppark 0.1.15 _GS_NTT<8,true,bb31_t>.",
+      "evidence_type": "MEASURED",
+      "tested_envelope": "Brev NVIDIA H200 sm_90, bounds-patched risc0-sys 1.5.0 + sppark 0.1.15, CUDA_LAUNCH_BLOCKING=1.",
+      "primary_evidence_sha256": "ea37ff90c3ff1d549c6c424347a7d959cd585cd8814102232c3d404c044e9f99",
+      "epistemic_boundary": "Establishes prover execution divergence f_hat(x) != f(x) and loud abort; does NOT demonstrate verifier bypass, forged proofs, or broken STARK/Groth16 math.",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-003",
+      "category": "MATHEMATICAL_AND_CPU_CONTROL",
+      "public_statement": "CPU reference proving (RISC0_PROVER=local) on the identical RISC Zero 3.0.5 SHA-256 integrity guest completed in 13m23s with a byte-exact verified Groth16 receipt, confirming mathematical specification soundness (f(x) = y).",
+      "evidence_type": "MEASURED",
+      "tested_envelope": "RISC Zero 3.0.5 CPU local prover, July 11, 2026.",
+      "primary_evidence_sha256": "f54c1670c405c358947222616b81bf9ebdea20fc021edcaca7e6d1d1bf062f8d",
+      "epistemic_boundary": "Raw 13m23s stdout log remained on host rather than July zip bundle (documented packaging gap); operationally superseded by risc0-zkvm 3.1.0 CPU/Docker baseline (208.95s desktop / 908.61-922.94s EC2).",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-004",
+      "category": "HARDWARE_ATTRIBUTION_BOUNDARY",
+      "public_statement": "Physical HBM/thermal/ECC degradation was contradicted as the primary cause of the July 2026 prover crashes (Volatile Uncorr. ECC = 0, 36-42 C, 122-126 W idle, identical crash under native sm_90 cubins), while unobserved OS kernel Xid logs and continuous H200 watt-hour time series were never recorded and remain INSUFFICIENT_EVIDENCE.",
+      "evidence_type": "MEASURED_WITH_EXPLICIT_GAP",
+      "tested_envelope": "July 11-13, 2026 H200 nvidia-smi snapshots and native sm_90 compilation.",
+      "primary_evidence_sha256": "82a95480e669e9e4070ab64325144510bb615497ca913038eaf5e0a4cdf168c9",
+      "epistemic_boundary": "Does not exonerate unobserved transient hardware/driver events; H200 energy savings (~91%) from July were DERIVED from idle wattage, not metered joules.",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-005",
+      "category": "CONSEQUENCE_BOUNDARY_AND_CURRENT_PROVER",
+      "public_statement": "Current ExergyNet production proving runs qualified risc0-zkvm 3.1.0 CPU/Docker (selector 0xe71e6620, risc0-sys 1.5.1 with bounds guard verified; legacy 3.0.x selector 0x73c457ba estopped on Base Mainnet Nov 19, 2026), while GPU CUDA Groth16 proving remains held pending full 4-tool Compute Sanitizer zero-error qualification and CPU parity.",
+      "evidence_type": "MEASURED_AND_ONCHAIN_VERIFIED",
+      "tested_envelope": "risc0-zkvm 3.1.0, Base Mainnet RiscZeroVerifierRouter 0x0b144E07A0826182B6b59788c34b32Bfa86Fb711, LNES16_BiotechMembrane_V3 0x42dfA2Df54D7f7685dC363C64C23Cb6b2be8cabD.",
+      "primary_evidence_sha256": "b91f8b28cb98fe26b4d6e7c940990c30c65718eacf9d84472cdad3b67ec3c812",
+      "epistemic_boundary": "CPU/Docker path is qualified; GPU CUDA path (sppark 0.1.12 in 3.1.0 Cargo.lock) is unqualified and held.",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-006",
+      "category": "GOVERNED_EXECUTION_AEQ",
+      "public_statement": "In EDT-BENCH-006-AEQ (DOI 10.5281/zenodo.24812641), an isolated LNES-22 cryptographic consequence boundary blocked 20/20 live LLM prompt-injection persuasion attempts (0/20 Arm B breaches vs 20/20 Arm A breaches) and passed 12 accountability suites (198 SHA-256 hash-chained records).",
+      "evidence_type": "MEASURED",
+      "tested_envelope": "Isolated LNES-22 SQLite WAL + Ed25519 daemon with sandboxed TOOL.AEQ_CONSEQUENCE_ACTION adapter; vanguard-pro.",
+      "primary_evidence_sha256": "c19eade1a247eefad51adc61e70fb1706b8640fca418aa58cbd21f8b7258b668",
+      "epistemic_boundary": "Universal attack resistance is not claimed; 30-day temporal retention track pending elapsed duration (2027-01-03); general production LNES-22 consequence gate remains shadow-mode.",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-007",
+      "category": "POST_QUANTUM_READINESS",
+      "public_statement": "ExergyNet has internally qualified hybrid Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128s/128f signed evidence envelopes (8/8 checks passing on OpenSSL 3.5.5, 0.35 ms SLH-DSA-128s verify, zero lattice assumptions) while maintaining explicit security-function separation across hash integrity, origin authenticity, transport confidentiality (X25519MLKEM768), and execution authority.",
+      "evidence_type": "QUALIFIED_INTERNAL_PROTOTYPE",
+      "tested_envelope": "Node.js v24.14.0 / OpenSSL 3.5.5 isolated agility test suite (Workstream E).",
+      "primary_evidence_sha256": "a5352d7288a88e1ed3f07ba7988cae8716fdd0e8cfd7c53b126021020dcf0bf8",
+      "epistemic_boundary": "On-chain Base Mainnet settlement (secp256k1/BN254 Groth16) remains classical; ml-dsa-65 remains policy-held; external advisory only, not NIST CMVP/CAVP lab accreditation.",
+      "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-008",
+      "category": "INDEPENDENT_BENCHMARKING",
+      "public_statement": "ExergyNet provides open reproducible benchmarking via EPIES-001-v1.1-RC1 (exergynet-gbench==0.2.1, DOI 10.5281/zenodo.24763046), EDT-BENCH-003 (-88.06% prompt tokens, -72.27% median latency, -87.63% cost/correct on matched vanguard-pro, DOI 10.5281/zenodo.24685204), and EDT-BENCH-008-ACQ-L1 (4.04x ok/GPU-J via Tesla T4 NVML, DOI 10.5281/zenodo.24901532).",
+      "evidence_type": "MEASURED",
+      "tested_envelope": "LongMemEval-S n=500 (PIQ/BENCH-003) and Tesla T4 NVML ACQ-L1 (BENCH-008-ACQ).",
+      "primary_evidence_sha256": "84f9a264",
+      "epistemic_boundary": "Separate campaigns are never blended; 0 external E4 reproductions yet; bare-metal ACQ-L2 (CPU RAPL/BMC/PDU) remains unexecuted pending quota.",
+      "clearance": "PUBLIC_APPROVED"
+    }
+  ]
+}

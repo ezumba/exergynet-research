@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite this retrospective technical report, please use the metadata below."
+type: report
+title: "Computational Integrity in GPU-Accelerated Cryptography: Lessons from ExergyNet's July 2026 H200 Investigation"
+authors:
+  - family-names: "Ezumba"
+    given-names: "Seven"
+    orcid: "https://orcid.org/0009-0008-4212-1739"
+    affiliation: "ExergyNet Research / EDT INC"
+  - name: "EDT INC"
+version: "1.0.0"
+date-released: 2026-12-07
+doi: "10.5281/zenodo.24945304"
+license: CC-BY-4.0
+url: "https://exergynet.org/research-h200-computational-integrity-2026.html"
+repository-code: "https://github.com/ezumba/exergynet-research"
+keywords:
+  - computational integrity
+  - cryptographic assurance
+  - GPU proving
+  - RISC Zero
+  - Compute Sanitizer
+  - ExergyNet

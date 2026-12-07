@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Independent Qualification of nvdriver v0.2.0 on Cloud Hyper-V DDA Tesla T4 and Native Baseline Telemetry (EDT-BENCH-010)"
+message: "If you use this benchmark dataset or qualification report, please cite it as below."
+type: dataset
+authors:
+  - family-names: Ezumba
+    given-names: Seven
+    affiliation: EDT INC
+    email: ai@exergynet.org
+date-released: 2026-12-07
+license: CC-BY-4.0

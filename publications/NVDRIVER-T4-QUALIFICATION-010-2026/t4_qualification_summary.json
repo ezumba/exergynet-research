@@ -1,0 +1,190 @@
+{
+  "schema_version": "EDT_BENCH_010_PUBLIC_SUMMARY_V1",
+  "benchmark_id": "EDT-BENCH-010",
+  "title": "Independent Qualification of nvdriver v0.2.0 on Cloud Hyper-V DDA Tesla T4 and Native Baseline Telemetry",
+  "date": "2026-12-07",
+  "author": "Seven Ezumba / EDT INC",
+  "contact": "ai@exergynet.org",
+  "disclosure_policy": "WHAT-not-HOW (negative and partial findings preserved; cloud host identifiers and operating costs omitted)",
+  "hardware_and_environment": {
+    "gpu": "Tesla T4",
+    "pci_device": "TU104GL [Tesla T4] [10de:1eb8] (rev a1)",
+    "architecture": "Turing (sm_75)",
+    "sm_count": 40,
+    "vram_bytes": 16704405504,
+    "vram_mib": 15930.56,
+    "l2_cache_bytes": 4194304,
+    "ecc_enabled": false,
+    "pcie_link_cap": "LnkCap:\tPort #8, Speed 8GT/s, Width x16, ASPM not supported",
+    "pcie_link_status": "LnkSta:\tSpeed 8GT/s, Width x16",
+    "hypervisor": "microsoft (Hyper-V Discrete Device Assignment / DDA)",
+    "os": "Ubuntu 24.04.4 LTS",
+    "kernel_running_for_native_and_stage1a": "6.17.0-1022-azure",
+    "kernel_headers_tested_in_stage1b": "7.0.0-1020-azure",
+    "secure_boot": "SecureBoot enabled (Cloud TrustedLaunch; UEFI:MokListRT holds Canonical Master CA only; custom MOK private key absent)",
+    "native_nvidia_driver_version": "595.84",
+    "cuda_driver_version": "13.2",
+    "cuda_runtime_version": "12.0",
+    "nvcc_version": "V12.0.140",
+    "cublas_linked": true,
+    "rust_toolchain": "1.100.0 (x86_64-unknown-linux-gnu / x86_64-unknown-none)",
+    "gcc_version": "13.3.0"
+  },
+  "pinned_upstream_commits": {
+    "nvdriver": {
+      "repo": "https://github.com/nvdriver/nvdriver",
+      "version": "0.2.0",
+      "commit": "900e2cf1ffb471b3703b696f14b33b730d6fc445",
+      "license": "Dual MIT/GPL"
+    },
+    "nvdriver_windows": {
+      "repo": "https://github.com/nvdriver/nvdriver-windows",
+      "commit": "66bd7cb42b8b9791afc45e975f2e1ebd2d9a9993",
+      "status_documented": "Early Architecture & Planning (not yet installable)"
+    }
+  },
+  "native_baseline_telemetry": {
+    "deterministic_cuda_correctness": {
+      "kernel": "det_gemm_f32_256x256",
+      "max_abs_err": 0,
+      "passed": true,
+      "output_sha256": "7b0c66c2c491a704cbc6c36dd5b4916c2e81e61597abb24ccdacac6320c6a439"
+    },
+    "memory_transfer_gbps": {
+      "buffer_bytes": 67108864,
+      "iterations": 20,
+      "h2d_gbps": 13.0286,
+      "h2d_avg_ms": 5.1509,
+      "d2h_gbps": 13.1141,
+      "d2h_avg_ms": 5.1173,
+      "d2d_gbps": 146.0977,
+      "d2d_avg_ms": 0.4593
+    },
+    "fp16_and_fp32_compute": {
+      "backend": "cublas",
+      "m": 2048,
+      "n": 2048,
+      "k": 2048,
+      "iterations": 20,
+      "fp32_ms": 0.9699,
+      "fp32_tflops": 17.7127,
+      "fp16_ms": 0.3842,
+      "fp16_tflops": 44.72
+    },
+    "bounded_native_inference": {
+      "model": "3_layer_fp16_mlp_ffn",
+      "batch": 32,
+      "d_model": 1024,
+      "iterations": 100,
+      "latency_ms_per_iter": 0.0426,
+      "output_sha256": "458e897acc9fadaa3ddd4e50d6c6e74352fa2d230430f5834b88bc436cd200b7"
+    },
+    "power_telemetry": {
+      "idle": {
+        "power_draw_w": 26.45,
+        "power_limit_w": 70.0,
+        "temperature_gpu_c": 44.0,
+        "clocks_sm_mhz": 585.0,
+        "clocks_mem_mhz": 5000.0,
+        "clocks_gr_mhz": 585.0,
+        "pstate": "P0",
+        "utilization_gpu_pct": 0.0,
+        "utilization_memory_pct": 0.0
+      },
+      "under_load_samples": [
+        {
+          "power_draw_w": 69.53,
+          "power_limit_w": 70.0,
+          "temperature_gpu_c": 46.0,
+          "clocks_sm_mhz": 1350.0,
+          "clocks_mem_mhz": 5000.0,
+          "clocks_gr_mhz": 1350.0,
+          "pstate": "P0",
+          "utilization_gpu_pct": 100.0,
+          "utilization_memory_pct": 54.0
+        },
+        {
+          "power_draw_w": 70.5,
+          "power_limit_w": 70.0,
+          "temperature_gpu_c": 47.0,
+          "clocks_sm_mhz": 1365.0,
+          "clocks_mem_mhz": 5000.0,
+          "clocks_gr_mhz": 1365.0,
+          "pstate": "P0",
+          "utilization_gpu_pct": 100.0,
+          "utilization_memory_pct": 55.0
+        }
+      ]
+    }
+  },
+  "nvdriver_qualification": {
+    "stage1a_kernel_module_build_6_17_0_1022_azure": {
+      "status": "PASSED",
+      "command": "make modules uvm-bridge modeset-bridge",
+      "artifacts": [
+        "nvidia_rs.ko (15M)",
+        "nvidia_rs_modeset.ko (1.9M)",
+        "nvidia_rs_drm.ko (1.1M)",
+        "nvidia_rs_uvm_bridge.ko (814K)",
+        "nvidia_rs_peermem.ko (349K)",
+        "nvidia_rs_modeset_bridge.ko (330K)"
+      ],
+      "modinfo_version": "0.2.0",
+      "vermagic": "6.17.0-1022-azure SMP mod_unload modversions",
+      "check_kernel_module_py": "passed=true (19/19 checks; largest_stack=1016; unresolved_code_targets=0; ibt_gate_enforced=false)",
+      "check_modeset_symbol_conformance_py": {
+        "passed": true,
+        "stock_nvidia_version": "595.84",
+        "reference_driver_version": "580.178.04",
+        "skipped_exact_gate": true,
+        "nvidia_get_rm_ops_crc": {
+          "stock_595_84": "0x076341e1",
+          "bridge": "0x3f7d91db"
+        },
+        "note": "Internal bridge <-> nvidia_rs.ko wiring and modversions CRCs matched; exact stock-to-bridge gate skipped because stock Ubuntu package is 595.84 vs reference 580.178.04."
+      }
+    },
+    "stage1b_kernel_module_build_7_0_0_1020_azure": {
+      "status": "PASSED",
+      "command": "make clean && make modules KERNEL_UNAME=7.0.0-1020-azure",
+      "kernel_target": "linux-headers-7.0.0-1020-azure",
+      "artifacts": [
+        "nvidia_rs.ko",
+        "nvidia_rs_modeset.ko",
+        "nvidia_rs_peermem.ko",
+        "nvidia_rs_drm.ko"
+      ],
+      "check_kernel_module_py": "passed=true (exit_status=0)"
+    },
+    "rust_workspace_unit_tests": {
+      "status": "PASSED",
+      "command": "cargo test --workspace --lib",
+      "passed": 1942,
+      "failed": 0,
+      "ignored": 154,
+      "duration_s": 56.51
+    },
+    "stage2_live_kernel_load": {
+      "status": "BLOCKED_BY_PLATFORM_SECURE_BOOT",
+      "mokutil_sb_state": "SecureBoot enabled",
+      "install_sh_result": "exit_code=1; aborted before unloading stock nvidia because Secure Boot is enabled and no MOK private key exists",
+      "insmod_exit_code": 1,
+      "insmod_stderr": "insmod: ERROR: could not insert module kernel-open/nvidia_rs.ko: Key was rejected by service",
+      "dmesg_security_event": "Loading of unsigned module is rejected",
+      "distinction": "Reproducible cloud TrustedLaunch EFI Secure Boot / kernel lockdown policy gate (-EKEYREJECTED), not an nvdriver Rust/C build failure. Platform security controls were not bypassed."
+    },
+    "stages_3_to_9_live_gpu_cuda_and_matched_matrix": {
+      "status": "NOT_EXECUTED_BLOCKED_AT_STAGE_2",
+      "note": "PCIe bind, GSP initialization, CUDA enumeration, memory allocation, kernel execution, and ExergyNet matched matrix remain unexecuted until tested on a non-Secure-Boot or MOK-enrolled isolated T4 host."
+    }
+  },
+  "reproduction_commands": {
+    "native_benchmark_compile": "nvcc -O3 -arch=sm_75 t4_native_bench.cu -o t4_native_bench -lcudart -DUSE_CUBLAS -lcublas",
+    "native_benchmark_run": "./t4_native_bench",
+    "nvdriver_checkout": "git clone https://github.com/nvdriver/nvdriver.git && cd nvdriver && git checkout 900e2cf1ffb471b3703b696f14b33b730d6fc445",
+    "nvdriver_kmod_build_6_17": "make modules uvm-bridge modeset-bridge",
+    "nvdriver_kmod_build_7_0": "make clean && make modules KERNEL_UNAME=7.0.0-1020-azure",
+    "nvdriver_rust_tests": "cargo test --workspace --lib",
+    "nvdriver_stage2_check": "SKIP_VOLTA_FOREVER=1 ./install.sh"
+  }
+}

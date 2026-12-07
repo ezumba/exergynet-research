@@ -1,0 +1,174 @@
+{
+  "schema_version": "EDT_BENCH_009_R1_ECONOMIC_ACCOUNTING_V1",
+  "reconciled_utc": "2026-12-07T19:37:08Z",
+  "aws_pricing_api_source": "boto3.client('pricing', 'us-east-1') AmazonBedrock Amazon Ergo 1.0 us-east-1 standard",
+  "pricing_profiles": {
+    "PILOT_PRELIMINARY_ESTIMATE": {
+      "in": 1.0,
+      "cw": 1.25,
+      "cr": 0.25,
+      "out": 4.0
+    },
+    "OFFICIAL_AWS_US_STANDARD_INFERENCE_PROFILE": {
+      "in": 1.1,
+      "cw": 1.375,
+      "cr": 0.033,
+      "out": 3.3
+    }
+  },
+  "discrepancy_resolution": {
+    "reviewer_and_sei_observed_anomaly": "Effective GEN0 input/cache rate reconstructed at $1.3895/M > $1.375/M ceiling when assuming $3.30/M output on $0.1901 reported total.",
+    "exact_mathematical_root_cause": {
+      "pilot_script_rates_used_at_runtime_per_1m": {
+        "in": 1.0,
+        "cw": 1.25,
+        "cr": 0.25,
+        "out": 4.0
+      },
+      "official_aws_us_east_1_standard_rates_per_1m": {
+        "in": 1.1,
+        "cw": 1.375,
+        "cr": 0.033,
+        "out": 3.3
+      },
+      "b_gen0_exact_pilot_breakdown": {
+        "uncached_120_at_1.00": 0.00012,
+        "cache_write_92704_at_1.25": 0.11588,
+        "cache_read_0_at_0.25": 0.0,
+        "output_18521_at_4.00": 0.074084,
+        "sum_usd": 0.190084
+      },
+      "why_1_3895_appeared": "Because the pilot script priced 18,521 output tokens at $4.00/M ($0.074084) whereas the SEI/reviewer reconstruction subtracted $3.30/M ($0.061119), the $0.012965 output-rate delta was pushed into the input numerator: ($0.190084 - $0.061119) / 0.092824M = $1.3893/M (~$1.3895/M with 4-decimal rounding).",
+      "reconciled_b_gen0_under_official_aws_us_standard": {
+        "uncached_120_at_1.10": 0.000132,
+        "cache_write_92704_at_1.375": 0.127468,
+        "cache_read_0_at_0.033": 0.0,
+        "output_18521_at_3.30": 0.061119,
+        "sum_usd": 0.188719,
+        "effective_input_cache_rate_per_1m": 1.3746
+      },
+      "reconciled_a_native_under_official_aws_us_standard": {
+        "uncached_120_at_1.10": 0.000132,
+        "cache_write_220420_at_1.375": 0.303077,
+        "cache_read_3064472_at_0.033": 0.101128,
+        "output_18788_at_3.30": 0.062,
+        "sum_usd": 0.466337,
+        "effective_input_cache_rate_per_1m": 0.1231
+      }
+    },
+    "note_on_exergy_code_track3_tokens": "In original TRACK3_EXERGYCODE_SWE_AND_ACCEPTANCE.json, total_tokens summed inputTokens+outputTokens only while sessionCostNanoUsd included cacheReadInputTokens. Both uncached input and cacheRead tokens are now separated explicitly."
+  },
+  "track1_longmemeval_30q": {
+    "A_ERGO_NATIVE": {
+      "n": 30,
+      "correct": 13,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 220420,
+      "cache_read_tokens": 3064472,
+      "output_tokens": 18788,
+      "input_and_cache_tokens": 3285012,
+      "all_tokens": 3303800,
+      "additional_applicable_charges_usd": 0.0,
+      "pilot_estimated_usd": 1.116915,
+      "pilot_cost_per_correct_usd": 0.085917,
+      "aws_us_standard_estimated_usd": 0.466337,
+      "aws_us_standard_cost_per_correct_usd": 0.035872,
+      "actual_billed_usd": 0.0
+    },
+    "B_ERGO_GEN0": {
+      "n": 30,
+      "correct": 7,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 92704,
+      "cache_read_tokens": 0,
+      "output_tokens": 18521,
+      "input_and_cache_tokens": 92824,
+      "all_tokens": 111345,
+      "additional_applicable_charges_usd": 0.0,
+      "pilot_estimated_usd": 0.190084,
+      "pilot_cost_per_correct_usd": 0.027155,
+      "aws_us_standard_estimated_usd": 0.188719,
+      "aws_us_standard_cost_per_correct_usd": 0.02696,
+      "actual_billed_usd": 0.0
+    },
+    "C1_ERGO_GEN1_COLD": {
+      "n": 30,
+      "correct": 8,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 92704,
+      "output_tokens": 19009,
+      "input_and_cache_tokens": 92824,
+      "all_tokens": 111833,
+      "additional_applicable_charges_usd": 0.0,
+      "pilot_estimated_usd": 0.099332,
+      "pilot_cost_per_correct_usd": 0.012417,
+      "aws_us_standard_estimated_usd": 0.065921,
+      "aws_us_standard_cost_per_correct_usd": 0.00824,
+      "actual_billed_usd": 0.0
+    },
+    "C2_ERGO_GEN1_MATURE": {
+      "n": 30,
+      "correct": 7,
+      "uncached_input_tokens": 120,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 92704,
+      "output_tokens": 18970,
+      "input_and_cache_tokens": 92824,
+      "all_tokens": 111794,
+      "additional_applicable_charges_usd": 0.0,
+      "pilot_estimated_usd": 0.099176,
+      "pilot_cost_per_correct_usd": 0.014168,
+      "aws_us_standard_estimated_usd": 0.065792,
+      "aws_us_standard_cost_per_correct_usd": 0.009399,
+      "actual_billed_usd": 0.0
+    }
+  },
+  "track2_skilllearnbench_sum_8_trials": {
+    "pilot_estimated_usd": 0.615273,
+    "aws_us_standard_estimated_usd": 0.443274
+  },
+  "track3_swe_4_trials": {
+    "pilot_estimated_usd": 0.18641,
+    "aws_us_standard_estimated_usd": 0.144202
+  },
+  "aws_cost_explorer_actual_billed_bedrock": {
+    "period": "2026-12-06 to 2026-12-08",
+    "actual_billed_usd": 0.0,
+    "ergo_usage_lines": [
+      {
+        "date": "2026-12-06",
+        "usage_type": "USE1-amazon.ergo-1.0-mantle-cache-read-tokens-standard",
+        "billed": {
+          "Amount": "0",
+          "Unit": "USD"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "usage_type": "USE1-amazon.ergo-1.0-mantle-cache-write-tokens-30m-standard",
+        "billed": {
+          "Amount": "0",
+          "Unit": "USD"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "usage_type": "USE1-amazon.ergo-1.0-mantle-input-tokens-standard",
+        "billed": {
+          "Amount": "-0",
+          "Unit": "USD"
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "usage_type": "USE1-amazon.ergo-1.0-mantle-output-tokens-standard",
+        "billed": {
+          "Amount": "-0",
+          "Unit": "USD"
+        }
+      }
+    ],
+    "accounting_policy": "NEVER merged with estimated inference expenditure; promotional credits / billing lag are NOT zero resource cost."
+  }
+}

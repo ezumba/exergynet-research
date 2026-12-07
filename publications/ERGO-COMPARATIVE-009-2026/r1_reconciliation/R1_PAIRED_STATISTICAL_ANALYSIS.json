@@ -1,0 +1,152 @@
+{
+  "schema_version": "EDT_BENCH_009_R1_PAIRED_STATISTICS_V1",
+  "computed_utc": "2026-12-07T19:37:08Z",
+  "sample_selection_methodology": "Deterministic unseen slice [15:20] per each of 6 LongMemEval-S question_types (n=30), strictly disjoint from prior splits [0:7], [10:15], [20:25], [25:30].",
+  "experimental_limitations": [
+    "Pilot sample n=30 has limited statistical power per category (n=5/category); full n=500 expansion is separately versioned.",
+    "Deterministic F1>=0.45 / substring grader used identically across all 4 conditions; open-ended QA remains UNVERIFIED_INFERENCE_OUTPUT.",
+    "Exact McNemar test evaluates matched binary correctness on the same 30 questions."
+  ],
+  "paired_mcnemar_comparisons": {
+    "B_GEN0_vs_A_NATIVE": {
+      "n": 30,
+      "native_correct": 13,
+      "native_accuracy": 0.4333,
+      "native_wilson_95ci": [
+        0.2738,
+        0.608
+      ],
+      "comparator_correct": 7,
+      "comparator_accuracy": 0.2333,
+      "comparator_wilson_95ci": [
+        0.1179,
+        0.4093
+      ],
+      "contingency_2x2": {
+        "both_correct_n11": 6,
+        "native_only_n10": 7,
+        "comparator_only_n01": 1,
+        "both_wrong_n00": 16
+      },
+      "discordant_pairs_b_c": [
+        7,
+        1
+      ],
+      "exact_mcnemar_two_sided_p": 0.070312,
+      "accuracy_diff_pp": -20.0,
+      "newcombe_paired_diff_95ci_proportion": [
+        -0.3575,
+        -0.027
+      ],
+      "significant_at_alpha_0_05": false
+    },
+    "C1_GEN1_COLD_vs_A_NATIVE": {
+      "n": 30,
+      "native_correct": 13,
+      "native_accuracy": 0.4333,
+      "native_wilson_95ci": [
+        0.2738,
+        0.608
+      ],
+      "comparator_correct": 8,
+      "comparator_accuracy": 0.2667,
+      "comparator_wilson_95ci": [
+        0.1418,
+        0.4445
+      ],
+      "contingency_2x2": {
+        "both_correct_n11": 7,
+        "native_only_n10": 6,
+        "comparator_only_n01": 1,
+        "both_wrong_n00": 16
+      },
+      "discordant_pairs_b_c": [
+        6,
+        1
+      ],
+      "exact_mcnemar_two_sided_p": 0.125,
+      "accuracy_diff_pp": -16.67,
+      "newcombe_paired_diff_95ci_proportion": [
+        -0.3172,
+        -0.0036
+      ],
+      "significant_at_alpha_0_05": false
+    },
+    "C2_GEN1_MATURE_vs_A_NATIVE": {
+      "n": 30,
+      "native_correct": 13,
+      "native_accuracy": 0.4333,
+      "native_wilson_95ci": [
+        0.2738,
+        0.608
+      ],
+      "comparator_correct": 7,
+      "comparator_accuracy": 0.2333,
+      "comparator_wilson_95ci": [
+        0.1179,
+        0.4093
+      ],
+      "contingency_2x2": {
+        "both_correct_n11": 7,
+        "native_only_n10": 6,
+        "comparator_only_n01": 0,
+        "both_wrong_n00": 17
+      },
+      "discordant_pairs_b_c": [
+        6,
+        0
+      ],
+      "exact_mcnemar_two_sided_p": 0.03125,
+      "accuracy_diff_pp": -20.0,
+      "newcombe_paired_diff_95ci_proportion": [
+        -0.3356,
+        -0.0551
+      ],
+      "significant_at_alpha_0_05": true
+    }
+  },
+  "per_category_accuracy_breakdown": {
+    "knowledge-update": {
+      "n": 5,
+      "A_NATIVE_correct": 3,
+      "B_GEN0_correct": 2,
+      "C1_GEN1_COLD_correct": 2,
+      "C2_GEN1_MATURE_correct": 1
+    },
+    "multi-session": {
+      "n": 5,
+      "A_NATIVE_correct": 1,
+      "B_GEN0_correct": 0,
+      "C1_GEN1_COLD_correct": 0,
+      "C2_GEN1_MATURE_correct": 0
+    },
+    "single-session-assistant": {
+      "n": 5,
+      "A_NATIVE_correct": 3,
+      "B_GEN0_correct": 2,
+      "C1_GEN1_COLD_correct": 2,
+      "C2_GEN1_MATURE_correct": 2
+    },
+    "single-session-preference": {
+      "n": 5,
+      "A_NATIVE_correct": 0,
+      "B_GEN0_correct": 0,
+      "C1_GEN1_COLD_correct": 0,
+      "C2_GEN1_MATURE_correct": 0
+    },
+    "single-session-user": {
+      "n": 5,
+      "A_NATIVE_correct": 3,
+      "B_GEN0_correct": 3,
+      "C1_GEN1_COLD_correct": 3,
+      "C2_GEN1_MATURE_correct": 3
+    },
+    "temporal-reasoning": {
+      "n": 5,
+      "A_NATIVE_correct": 3,
+      "B_GEN0_correct": 0,
+      "C1_GEN1_COLD_correct": 1,
+      "C2_GEN1_MATURE_correct": 1
+    }
+  }
+}

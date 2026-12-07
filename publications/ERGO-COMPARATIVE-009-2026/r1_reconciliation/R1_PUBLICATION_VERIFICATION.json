@@ -1,0 +1,90 @@
+{
+  "schema_version": "EDT_BENCH_009_R1_PUBLICATION_VERIFICATION_V1",
+  "verified_utc": "2026-12-07T19:37:06Z",
+  "verification_method": "DIRECT_HTTP_ENDPOINT_INSPECTION (no search-engine indexing substitution)",
+  "all_endpoints_http_200": true,
+  "endpoints": {
+    "zenodo": {
+      "endpoint_doi_handle": "https://doi.org/api/handles/10.5281/zenodo.24944380",
+      "endpoint_record_api": "https://zenodo.org/api/records/24944380",
+      "http_status": 200,
+      "handle_response_code": 1,
+      "doi": "10.5281/zenodo.24944380",
+      "concept_doi": "10.5281/zenodo.24944379",
+      "created_utc": "2026-12-07T16:30:58.626329+00:00",
+      "modified_utc": "2026-12-07T16:30:58.929781+00:00",
+      "license": "cc-by-4.0",
+      "files": [
+        {
+          "filename": "EDT_BENCH_009_ERGO_ZENODO_BUNDLE.zip",
+          "size_bytes": 5531,
+          "checksum": "md5:ac610c58d77081a775f246e70ac63352"
+        },
+        {
+          "filename": "CITATION.cff",
+          "size_bytes": 370,
+          "checksum": "md5:58dd087119d03f0b90197e925e1f6ded"
+        },
+        {
+          "filename": "REPORT.md",
+          "size_bytes": 4808,
+          "checksum": "md5:4ae6aa271448dd4e6786e9125905b288"
+        },
+        {
+          "filename": "comparative_summary.json",
+          "size_bytes": 9403,
+          "checksum": "md5:deb79866b139487e51669e10a9ecbdfa"
+        }
+      ]
+    },
+    "github_exergynet_research": {
+      "url": "https://github.com/ezumba/exergynet-research/tree/main/publications/ERGO-COMPARATIVE-009-2026",
+      "http_status": 200,
+      "latest_commit_sha": "7adae901c7423a40885e33526f977e49ff6db3ed",
+      "latest_commit_date": "2026-12-07T16:32:16Z",
+      "files": [
+        {
+          "name": "CITATION.cff",
+          "size": 448,
+          "git_sha": "f6a01cd19bdc218949a33ddaddcdb65da3257e09"
+        },
+        {
+          "name": "README.md",
+          "size": 4998,
+          "git_sha": "48e7bb2fe6e2d0fc93f5f03d965a6404b2d870e2"
+        },
+        {
+          "name": "comparative_summary.json",
+          "size": 9403,
+          "git_sha": "2619ceb5eada7c5e1a40767cdaf0b0ae6a74ea7c"
+        }
+      ]
+    },
+    "huggingface_dataset": {
+      "url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO",
+      "http_status": 200,
+      "sha": "9ece8392fa218bba63aae8d46892f1d5eb826c5c",
+      "last_modified": "2026-12-07T16:32:19.000Z",
+      "private": false,
+      "files": [
+        ".gitattributes",
+        "README.md",
+        "REPORT.md",
+        "comparative_summary.json"
+      ]
+    },
+    "huggingface_evidence_explorer": {
+      "url": "https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer",
+      "http_status": 200,
+      "sha": "244d237dad25326751a7fb2034691f9d6c3d28e7",
+      "last_modified": "2026-12-07T17:06:06.000Z",
+      "private": false
+    },
+    "exergynet_benchmark_page": {
+      "url": "https://exergynet.org/research-edt-bench-009-ergo.html",
+      "http_status": 200,
+      "content_length": 11603,
+      "sha256": "ddfb0be7e43afd26ea304e51d597eb38b9fee7099d5b06f0539803a91fbdaf7b"
+    }
+  }
+}

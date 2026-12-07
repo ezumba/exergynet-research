@@ -1,0 +1,22 @@
+{
+  "schema_version": "EDT_BENCH_009_EXTENSION_MANIFEST_V2",
+  "extension_id": "EDT-BENCH-009-LME500-V2",
+  "status": "PREPARED_VERSIONED_EXTENSION (pilot 30Q preserved immutable)",
+  "dataset": "longmemeval_s_cleaned.json",
+  "total_questions": 500,
+  "foundation_model": "us.amazon.ergo-1.0",
+  "conditions": [
+    "A_ERGO_NATIVE",
+    "B_ERGO_GEN0_XLMP",
+    "C1_ERGO_GEN1_COLD",
+    "C2_ERGO_GEN1_MATURE"
+  ],
+  "estimated_aws_us_standard_cost_usd": {
+    "A_ERGO_NATIVE_500Q": 7.77,
+    "B_ERGO_GEN0_500Q": 3.15,
+    "C1_ERGO_GEN1_COLD_500Q": 1.1,
+    "C2_ERGO_GEN1_MATURE_500Q": 1.1,
+    "total_4_arms_500Q_est_usd": 13.11
+  },
+  "note": "Requires explicit Trustee batch execution authorization; preserves original 30Q pilot immutable."
+}

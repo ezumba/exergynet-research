@@ -1,0 +1,14 @@
+{
+  "schema_version": "EDT_BENCH_009_EXTENSION_MANIFEST_V2",
+  "extension_id": "EDT-BENCH-009-SLB25-V2",
+  "status": "PREPARED_VERSIONED_EXTENSION",
+  "domains": [
+    "dbscan-parameter-tuning (5 tasks; 1-2 completed in pilot)",
+    "travel-planning (5 tasks; 1-2 executed in R1 bounded batch)",
+    "court-form-filling (5 tasks; Docker ready)",
+    "enterprise-information-search (5 tasks; Docker ready)",
+    "chinese-poem-generator (5 tasks; Docker ready)"
+  ],
+  "total_tasks": 25,
+  "estimated_aws_us_standard_cost_usd_all_4_arms": 6.5
+}

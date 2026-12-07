@@ -32,7 +32,10 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-009-ergo.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO",
       "github_path": "publications/ERGO-COMPARATIVE-009-2026/README.md",
-      "status": "PUBLIC_RELEASE_VERIFIED"
+      "status": "PUBLISHED_VERIFIED_WITH_R1_RECONCILIATION",
+      "zenodo_doi": "10.5281/zenodo.24944380",
+      "zenodo_concept_doi": "10.5281/zenodo.24944379",
+      "r1_reconciliation_path": "publications/ERGO-COMPARATIVE-009-2026/R1_RECONCILIATION.md"
     },
     {
       "id": "EPIES-001-TRACK-F",

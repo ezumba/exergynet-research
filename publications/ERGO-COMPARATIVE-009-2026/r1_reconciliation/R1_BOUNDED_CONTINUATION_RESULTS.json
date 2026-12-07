@@ -1,0 +1,89 @@
+{
+  "schema_version": "EDT_BENCH_009_R1_BOUNDED_CONTINUATION_V1",
+  "executed_utc": "2026-12-07T19:44:01Z",
+  "travel_planning_bounded_batch2": {
+    "TP_A_TASK2": {
+      "arm": "TP_A_NATIVE",
+      "task": "travel-planning-2",
+      "reward": 0,
+      "model_invocations": 14,
+      "tool_executions": 14,
+      "uncached_input_tokens": 928,
+      "cache_write_tokens": 17016,
+      "cache_read_tokens": 98182,
+      "output_tokens": 4875,
+      "total_tokens": 121001,
+      "aws_us_standard_usd": 0.043747,
+      "pilot_rates_usd": 0.066243,
+      "elapsed_ms": 78827.89
+    },
+    "TP_C1_TASK1": {
+      "arm": "TP_C1_COLD",
+      "task": "travel-planning-1",
+      "reward": 0,
+      "model_invocations": 14,
+      "tool_executions": 14,
+      "uncached_input_tokens": 928,
+      "cache_write_tokens": 15933,
+      "cache_read_tokens": 95500,
+      "output_tokens": 4926,
+      "total_tokens": 117287,
+      "aws_us_standard_usd": 0.042336,
+      "pilot_rates_usd": 0.064423,
+      "elapsed_ms": 75074.42
+    },
+    "TP_B_TASK2": {
+      "arm": "TP_B_GEN0",
+      "task": "travel-planning-2",
+      "reward": 0,
+      "model_invocations": 14,
+      "tool_executions": 14,
+      "uncached_input_tokens": 986,
+      "cache_write_tokens": 24240,
+      "cache_read_tokens": 127169,
+      "output_tokens": 14095,
+      "total_tokens": 166490,
+      "aws_us_standard_usd": 0.085126,
+      "pilot_rates_usd": 0.119457,
+      "elapsed_ms": 93643.89
+    },
+    "TP_C2_TASK2": {
+      "arm": "TP_C2_GEN1_MATURE",
+      "task": "travel-planning-2",
+      "status": "BLOCKED_BY_VERIFICATION_GATE (Task 1 reward=0; unverified promotion prevented)",
+      "reward": 0,
+      "model_invocations": 0,
+      "aws_us_standard_usd": 0.0
+    }
+  },
+  "swe_batch2_exergycode_009e3": {
+    "session_id": "sess_199ac29a-1961-4e11-8b83-8a3b7ed3303e",
+    "termination_state": "completed",
+    "pytest_passed": true,
+    "pytest_summary": "...                                                                      [100%]\n3 passed in 0.00s",
+    "model_invocations": 17,
+    "estimated_cost_usd": 0.027532,
+    "elapsed_ms": 89149.83
+  },
+  "coverage_reconciliation": {
+    "slb_completed_pilot": [
+      "dbscan-parameter-tuning-1",
+      "dbscan-parameter-tuning-2"
+    ],
+    "slb_completed_r1_batch2": [
+      "travel-planning-1",
+      "travel-planning-2"
+    ],
+    "slb_pending_unexecuted_images": 21,
+    "swe_completed_pilot": [
+      "stats_eval A/B/C1/C2 (4/4 pytest PASS)"
+    ],
+    "swe_completed_r1_batch2": [
+      "multi-file metrics/pipeline debugging (pytest PASS)"
+    ],
+    "extensions_prepared": [
+      "extensions/EDT_BENCH_009_LME500_V2_MANIFEST.json",
+      "extensions/EDT_BENCH_009_SLB25_V2_MANIFEST.json"
+    ]
+  }
+}

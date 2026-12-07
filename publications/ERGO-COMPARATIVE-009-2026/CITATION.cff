@@ -5,5 +5,7 @@ authors:
     given-names: "Seven"
     orcid: "https://orcid.org/0009-0008-4212-1739"
 date-released: 2026-12-07
+doi: "10.5281/zenodo.24944380"
+url: "https://doi.org/10.5281/zenodo.24944380"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/ezumba/exergynet-research"

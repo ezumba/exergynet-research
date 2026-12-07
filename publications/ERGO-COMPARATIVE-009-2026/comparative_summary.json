@@ -1,0 +1,298 @@
+{
+  "schema_version": "EDT_BENCH_009_PUBLIC_SUMMARY_V1",
+  "study_id": "EDT-BENCH-009-ERGO-GEN0-GEN1-COMPARATIVE-001",
+  "disclosure_doctrine": "WHAT-not-HOW",
+  "independent_research_notice": "Independent benchmark study conducted by EDT INC (ai@exergynet.org) evaluating Amazon Ergo 1.0 via AWS Bedrock public APIs. Not an official Amazon benchmark publication.",
+  "published_utc": "2026-12-07T15:01:15Z",
+  "foundation_model": "us.amazon.ergo-1.0",
+  "physical_telemetry_boundary": {
+    "bedrock_managed_api": "ENERGY_NOT_OBSERVABLE",
+    "gpu_power_estimation_from_tokens": "PROHIBITED_NOT_ESTIMATED"
+  },
+  "track1_longmemeval_s_unseen_30q": {
+    "A_ERGO_NATIVE": {
+      "n": 30,
+      "correct": 13,
+      "accuracy_pct": 43.33,
+      "mean_f1": 0.2772,
+      "input_and_cache_tokens": 3285012,
+      "output_tokens": 18788,
+      "estimated_cost_usd": 1.116915,
+      "cost_per_correct_usd": 0.085917,
+      "median_latency_ms": 3492.57
+    },
+    "B_ERGO_GEN0": {
+      "n": 30,
+      "correct": 7,
+      "accuracy_pct": 23.33,
+      "mean_f1": 0.176,
+      "input_and_cache_tokens": 92824,
+      "output_tokens": 18521,
+      "estimated_cost_usd": 0.190084,
+      "cost_per_correct_usd": 0.027155,
+      "median_latency_ms": 2601.38
+    },
+    "C1_ERGO_GEN1_COLD": {
+      "n": 30,
+      "correct": 8,
+      "accuracy_pct": 26.67,
+      "mean_f1": 0.1966,
+      "input_and_cache_tokens": 92824,
+      "output_tokens": 19009,
+      "estimated_cost_usd": 0.099332,
+      "cost_per_correct_usd": 0.012417,
+      "median_latency_ms": 2742.3
+    },
+    "C2_ERGO_GEN1_MATURE": {
+      "n": 30,
+      "correct": 7,
+      "accuracy_pct": 23.33,
+      "mean_f1": 0.1893,
+      "input_and_cache_tokens": 92824,
+      "output_tokens": 18970,
+      "estimated_cost_usd": 0.099176,
+      "cost_per_correct_usd": 0.014168,
+      "median_latency_ms": 2582.73
+    }
+  },
+  "track1_relational_oracle_subtrack_10q": {
+    "NATIVE_10Q": {
+      "n": 10,
+      "correct": 10,
+      "accuracy_pct": 100.0,
+      "mean_f1": 1.0,
+      "model_invocations": 10,
+      "input_and_cache_tokens": 960,
+      "output_tokens": 546,
+      "total_tokens": 1506,
+      "estimated_cost_usd": 0.003144,
+      "cost_per_correct_usd": 0.000314,
+      "tokens_per_correct": 150.6,
+      "median_latency_ms": 1303.35,
+      "p95_latency_ms": 1369.34,
+      "retrieval_or_gen1_overhead_ms": 0.0
+    },
+    "GEN1_COLD_FORMATION_1Q": {
+      "n": 1,
+      "correct": 1,
+      "accuracy_pct": 100.0,
+      "mean_f1": 1.0,
+      "model_invocations": 1,
+      "input_and_cache_tokens": 96,
+      "output_tokens": 51,
+      "total_tokens": 147,
+      "estimated_cost_usd": 0.0003,
+      "cost_per_correct_usd": 0.0003,
+      "tokens_per_correct": 147.0,
+      "median_latency_ms": 1370.67,
+      "p95_latency_ms": 1370.67,
+      "retrieval_or_gen1_overhead_ms": 0.0
+    },
+    "GEN1_MATURE_VERIFIED_REUSE_9Q": {
+      "n": 9,
+      "correct": 9,
+      "accuracy_pct": 100.0,
+      "mean_f1": 1.0,
+      "model_invocations": 0,
+      "input_and_cache_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "cost_per_correct_usd": 0.0,
+      "tokens_per_correct": 0.0,
+      "median_latency_ms": 12.53,
+      "p95_latency_ms": 23.8,
+      "retrieval_or_gen1_overhead_ms": 0.0
+    }
+  },
+  "track2_skilllearnbench_docker": {
+    "A_TASK1": {
+      "task": "dbscan-parameter-tuning-1",
+      "reward": 1,
+      "model_invocations": 9,
+      "tool_executions": 8,
+      "total_tokens": 79708,
+      "estimated_cost_usd": 0.074521,
+      "elapsed_ms": 142349.36
+    },
+    "A_TASK2": {
+      "task": "dbscan-parameter-tuning-2",
+      "reward": 1,
+      "model_invocations": 14,
+      "tool_executions": 14,
+      "total_tokens": 213338,
+      "estimated_cost_usd": 0.138477,
+      "elapsed_ms": 143187.97
+    },
+    "B_TASK1": {
+      "task": "dbscan-parameter-tuning-1",
+      "reward": 1,
+      "model_invocations": 14,
+      "tool_executions": 14,
+      "total_tokens": 161559,
+      "estimated_cost_usd": 0.095905,
+      "elapsed_ms": 123197.92
+    },
+    "B_TASK2": {
+      "task": "dbscan-parameter-tuning-2",
+      "reward": 1,
+      "model_invocations": 7,
+      "tool_executions": 6,
+      "total_tokens": 60015,
+      "estimated_cost_usd": 0.056889,
+      "elapsed_ms": 98978.38
+    },
+    "C1_TASK1": {
+      "task": "dbscan-parameter-tuning-1",
+      "reward": 0,
+      "model_invocations": 4,
+      "tool_executions": 3,
+      "total_tokens": 23975,
+      "estimated_cost_usd": 0.038325,
+      "elapsed_ms": 28249.35
+    },
+    "C2_TASK2": {
+      "task": "dbscan-parameter-tuning-2",
+      "reward": 0,
+      "model_invocations": 4,
+      "tool_executions": 3,
+      "total_tokens": 19681,
+      "estimated_cost_usd": 0.02896,
+      "elapsed_ms": 26081.84
+    },
+    "C1_TASK1_VERIFIED": {
+      "task": "dbscan-parameter-tuning-1",
+      "reward": 1,
+      "model_invocations": 10,
+      "tool_executions": 9,
+      "total_tokens": 93319,
+      "estimated_cost_usd": 0.07652,
+      "elapsed_ms": 137530.54
+    },
+    "C2_TASK2_VERIFIED": {
+      "task": "dbscan-parameter-tuning-2",
+      "reward": 1,
+      "model_invocations": 13,
+      "tool_executions": 12,
+      "total_tokens": 172393,
+      "estimated_cost_usd": 0.105676,
+      "elapsed_ms": 121185.8
+    }
+  },
+  "track3_swe_agentic_matched": {
+    "A_ERGO_NATIVE": {
+      "pytest_passed": true,
+      "model_invocations": 10,
+      "total_tokens": 7372,
+      "estimated_cost_usd": 0.038732,
+      "elapsed_ms": 52973.89
+    },
+    "B_ERGO_GEN0": {
+      "pytest_passed": true,
+      "model_invocations": 18,
+      "total_tokens": 14605,
+      "estimated_cost_usd": 0.076232,
+      "elapsed_ms": 94067.85
+    },
+    "C1_ERGO_GEN1_COLD": {
+      "pytest_passed": true,
+      "model_invocations": 13,
+      "total_tokens": 9033,
+      "estimated_cost_usd": 0.048255,
+      "elapsed_ms": 63867.58
+    },
+    "C2_ERGO_GEN1_MATURE_CLEAN_RECOVERY": {
+      "pytest_passed": true,
+      "model_invocations": 15,
+      "total_tokens": 20475,
+      "estimated_cost_usd": 0.09768,
+      "elapsed_ms": 93970.21
+    }
+  },
+  "track4_persistent_cognition_lifecycle": {
+    "A_ERGO_NATIVE_12Q": {
+      "n": 12,
+      "correct": 12,
+      "model_invocations": 12,
+      "total_tokens": 2242,
+      "estimated_cost_usd": 0.005329,
+      "median_latency_ms": 1334.37
+    },
+    "B_ERGO_GEN0_12Q": {
+      "n": 12,
+      "correct": 12,
+      "model_invocations": 12,
+      "total_tokens": 2360,
+      "estimated_cost_usd": 0.005801,
+      "median_latency_ms": 1391.69
+    },
+    "C1_ERGO_GEN1_COLD_FORMATION_2Q": {
+      "n": 2,
+      "correct": 2,
+      "model_invocations": 2,
+      "total_tokens": 426,
+      "estimated_cost_usd": 0.001062,
+      "median_latency_ms": 1427.87
+    },
+    "C2_ERGO_GEN1_MATURE_12Q_WITH_INVALIDATION": {
+      "n": 12,
+      "correct": 12,
+      "model_invocations": 1,
+      "total_tokens": 209,
+      "estimated_cost_usd": 0.000515,
+      "median_latency_ms": 5.79,
+      "dependency_invalidations_triggered": 1,
+      "concurrent_4worker_20_ops_passed": 20,
+      "restart_recovery_verified": true
+    }
+  },
+  "comparative_deltas": {
+    "GEN0_vs_Native": {
+      "LongMemEval_30Q": {
+        "input_token_reduction_pct": 97.17,
+        "estimated_cost_reduction_pct": 82.98,
+        "accuracy_delta_pp": -20.0,
+        "negative_finding": "Strict K<=8k BM25 xLMP truncation reduced LongMemEval accuracy (-20.0 pp) vs full context while cutting input+cache tokens by 97.17% and cost/correct by 3.16x."
+      },
+      "SkillLearnBench_Task2_Transfer": {
+        "turns_delta_pct": -50.0,
+        "tokens_delta_pct": -71.87,
+        "cost_delta_pct": -58.92,
+        "latency_delta_pct": -30.88
+      }
+    },
+    "GEN1_Mature_vs_Native": {
+      "Relational_Oracle_9Q_after_1Q_Formation": {
+        "model_invocation_reduction_pct": 100.0,
+        "latency_speedup_x": 104.0,
+        "accuracy_pct": 100.0
+      },
+      "Cognition_Lifecycle_12Q_with_Epoch_Invalidation": {
+        "model_invocation_reduction_pct": 91.67,
+        "token_reduction_pct": 90.68,
+        "cost_reduction_pct": 90.34,
+        "latency_speedup_x": 230.5
+      },
+      "SkillLearnBench_Task2_Verified_Transfer": {
+        "tokens_delta_pct": -19.19,
+        "cost_delta_pct": -23.69
+      }
+    },
+    "GEN1_vs_GEN0": {
+      "Open_QA_Boundary": "Open-ended LongMemEval-S QA stays UNVERIFIED_INFERENCE_OUTPUT in both GEN0 and GEN1 (zero false coalescence); GEN1 eliminates repeated 51s cold ingest overhead.",
+      "Declarative_Lifecycle": "GEN0 still requires 12/12 Bedrock calls ($0.005801, 1391.7 ms); GEN1 Mature requires 1/12 Bedrock calls (solely on epoch invalidation, $0.000515, 5.79 ms median).",
+      "Unverified_Skill_Poisoning_Mitigation": "GEN1 verification gate blocked propagation of reward=0 Task 1 failure (which caused 0/1 in Task 2 when unverified)."
+    }
+  },
+  "expenditure_reconciliation": {
+    "campaign_cash_cap_usd": 65.0,
+    "starting_remaining_usd_2026_12_07": 36.843212,
+    "track1_usd": 1.508951,
+    "track2_usd": 0.615273,
+    "track3_usd": 0.293292,
+    "track4_usd": 0.012707,
+    "protocol_and_probes_est_usd": 0.12,
+    "edt_bench_009_total_est_usd": 2.550223,
+    "pricing_basis": "ESTIMATED_BEDROCK_PUBLISHED_RATES ($1.00 in / $1.25 cache_write / $0.25 cache_read / $4.00 out per 1M); AWS CE shows $0.00 pending invoice/credit sync (not treated as zero resource cost)."
+  }
+}

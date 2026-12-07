@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "EDT-BENCH-009: Independent Comparative Evaluation of Amazon Ergo 1.0 with ExergyNet GEN0 and GEN1 Persistent Cognition"
+authors:
+  - family-names: "Ezumba"
+    given-names: "Seven"
+    orcid: "https://orcid.org/0009-0008-4212-1739"
+date-released: 2026-12-07
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ezumba/exergynet-research"

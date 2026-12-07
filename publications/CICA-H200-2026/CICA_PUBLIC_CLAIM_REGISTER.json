@@ -84,6 +84,16 @@
       "primary_evidence_sha256": "84f9a264",
       "epistemic_boundary": "Separate campaigns are never blended; 0 external E4 reproductions yet; bare-metal ACQ-L2 (CPU RAPL/BMC/PDU) remains unexecuted pending quota.",
       "clearance": "PUBLIC_APPROVED"
+    },
+    {
+      "claim_id": "CICA-CLM-009",
+      "category": "RISK_CONTAINMENT_TERMINATION_BOUNDARY",
+      "public_statement": "ExergyNet intentionally terminated the July 2026 H200 GPU proving investigation as a documented risk-containment measure—withholding ad-hoc _GS_NTT barrier patches to prevent silent arithmetic corruption, isolating co-resident VRAM pressure, preserving deterministic CPU parity (13m23s), and holding GPU proving until 4-tool Compute Sanitizer qualification—without claiming permanent hardware damage, universal accelerator susceptibility, or global zero-day status.",
+      "evidence_type": "DOCUMENTED_ENGINEERING_CONTROL",
+      "tested_envelope": "July 11-14, 2026 H200 forensic sequence (test_sequence.md §20) and December 2026 reconciliation.",
+      "primary_evidence_sha256": "82a95480e669e9e4070ab64325144510bb615497ca913038eaf5e0a4cdf168c9",
+      "epistemic_boundary": "Does not assert permanent physical silicon damage, universal accelerator vulnerability, or global zero-day status; unpublished physical assessments remain strictly in the restricted Vault.",
+      "clearance": "PUBLIC_APPROVED"
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "schema_version": "EDT_BENCH_013_PROTOCOL_DEVIATIONS_V1",
+  "verified_utc": "2026-12-08T13:50:54.789295+00:00",
+  "deviations": [
+    {
+      "id": "DEV-013-001",
+      "scope": "Track B Paper Calibration Model",
+      "planned": "gemini-2.5-flash-lite",
+      "actual": "gemini-3.1-flash-lite",
+      "reason": "Google Gemini API returned HTTP 404 ('models/gemini-2.5-flash-lite is no longer available to new users'); switched to gemini-3.1-flash-lite, which is one of the 3 smaller models evaluated in NatureSwarm configs/rescue-scaling.json.",
+      "impact": "Zero impact on Track A matched comparisons (all on vanguard-pro). Track B faithfully reproduces coordinator collapse at N=128 (64.6% vs 88.9%)."
+    },
+    {
+      "id": "DEV-013-002",
+      "scope": "Stage 2 (128 drones) ARM_A_COORDINATOR & ARM_C_GEN0_COORD",
+      "planned": "Full 60-tick coordinator completion at N=128 on vanguard-pro",
+      "actual": "FAILED_INFRA_OR_TIMEOUT (HTTP 503 Vanguard unreachable at 58.38s on tick 0)",
+      "reason": "Monolithic centralized coordinator prompt (28,018 chars, max_tokens=7120) exceeded Portal gateway request timeout at N=128.",
+      "impact": "Preserved as genuine centralized scalability failure (score=0.0, infra_failures=1); NOT excluded."
+    },
+    {
+      "id": "DEV-013-003",
+      "scope": "Stage 3 (512 & 1,024 drones) Live LLM Execution",
+      "planned": "Conditional live execution at 512 & 1,024 drones",
+      "actual": "HALTED_BEFORE_LIVE_CALLS; Stage 3 offline classic qualification completed",
+      "reason": "Verified Stage 1-2 projections show 1,024-drone NatureSwarm episode costs ~$74+ on vanguard-pro, exceeding Portal's $50/24h rolling cap without explicit raised expenditure authorization.",
+      "impact": "Zero fabricated or mocked live results; Stage 3 offline simulator/scaling qualification completed honestly."
+    },
+    {
+      "id": "DEV-013-004",
+      "scope": "Stage 2 (128 drones) ARM_E_GEN1_MATURE & ARM_F_NS_EXERGYNET",
+      "planned": "max_tokens=700 at N=128 under X-ExergyNet-Architecture: gen1",
+      "actual": "max_tokens=700 failed at tick 16 (HTTP 503 GEN1_SIDECAR_UNAVAILABLE after 48.37s generation); sensitivity run ARM_E_GEN1_MATURE_BOUNDED256 & ARM_F_NS_EXERGYNET_BOUNDED256 used max_tokens=256 (concurrency=12) and completed full 60-tick episodes (score=0.927).",
+      "reason": "Portal EC2 GEN1 cognitive sidecar enforces an internal ~45s request timeout; verbose 700-token completions on Qwen2.5-14B hit that timeout, whereas bounded 256-token replies finish in ~4-6s while preserving full RescueEnv FORMAT_RULES compliance.",
+      "impact": "Both the failed max_tokens=700 run (488 decisions, 259 WAL-elided) and the completed max_tokens=256 bounded runs are preserved and explicitly labeled."
+    },
+    {
+      "id": "DEV-013-005",
+      "scope": "R2 Stage 2 (128 drones) ARM_B_NATURESWARM_BOUNDED256",
+      "planned": "Execute matched BOUNDED256 Native NatureSwarm control at N=128 (s0, s1) alongside GEN1 sensitivity runs.",
+      "actual": "ARM_B_NATURESWARM_BOUNDED256_simple_n128_s0 executed 290 decisions ($1.8597 billed) before hitting Portal $50.00/24h DAILY_SPEND_CAP_EXCEEDED (spent_24h_micro=49978140); s1 cap-blocked before start.",
+      "reason": "Portal server-side daily per-account spend cap ($50/24h) enforced cleanly; cap not raised per ORDER 6.",
+      "impact": "128-agent BOUNDED256 result (92.7%) is strictly reclassified as an unmatched sensitivity run (NOT a matched causal comparison) until cap resets or Trustee authorizes completion."
+    },
+    {
+      "id": "DEV-013-006",
+      "scope": "ARM_F LNES-22 Tool Name Registration",
+      "planned": "Gate ARM_F WAL/tick checks with 127.0.0.1:8931 ALLOW receipts.",
+      "actual": "R1/early-R2 ARM_F runs passed unregistered tool_name='drone_wal_policy_exec' to 127.0.0.1:8931 (receiving DENY receipts without client halt). Fixed in R2 Order 3 to pass registered tool_name='read_file' and enforce decision=='ALLOW', re-verifying 1,304/1,304 Ed25519-signed ALLOW receipts.",
+      "reason": "Independent receipt audit (ORDER 3) uncovered client-side enforcement gap on unregistered tool name.",
+      "impact": "Full 1,304-receipt Ed25519 ALLOW audit trail verified on disk in artifacts/lnes22_receipts_verified/."
+    }
+  ]
+}

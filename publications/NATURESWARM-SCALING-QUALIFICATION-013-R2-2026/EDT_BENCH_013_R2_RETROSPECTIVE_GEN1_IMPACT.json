@@ -1,0 +1,60 @@
+{
+  "schema_version": "EDT_BENCH_013_R2_RETROSPECTIVE_GEN1_IMPACT_V1",
+  "audited_utc": "2026-12-08T12:19:48.886152+00:00",
+  "defect_id": "DEF-EC-013-002",
+  "root_causes_identified": [
+    "Portal /opt/gen1-sidecar/gen1_prod_sidecar.py (_PortalUpstreamBridge.call_raw call sites + _build_equivalence_key + verified_cache/follower response builder) stripped OpenAI tools, tool_choice, parallel_tool_calls, response_format, and seed, and failed to preserve message.tool_calls and finish_reason='tool_calls'.",
+    "Portal /home/ubuntu/biological_proxy/index.js (lines 2835-2858) GEN1 SSE converter only forwarded message.content and stripped message.tool_calls when stream=true.",
+    "ExergyCode client-side JSON->SSE adapter already patched in 1.0.0-exergycode.4-009e.7-ops.3 (EC-DEFECT-005-CLIENT-SSE)."
+  ],
+  "remediation_applied": {
+    "biological_proxy_otet": "otet-eb042fcc1bd4368c2459bca414512bc9cff5c6de747efe62",
+    "gen1_prod_sidecar_backup": "/opt/gen1-sidecar/gen1_prod_sidecar.py.v3_2_r2.bak",
+    "exergycode_qualified_session": "sess_0ebb2084-e532-45a0-8f92-35158ebe0493 (--model vanguard-pro --architecture gen1 --benchmark-profile completed cleanly, $0.0496)",
+    "qualification_artifact": "EDT_BENCH_013_R2_GEN1_TOOLS_QUALIFICATION.json (7/7 checks PASS)"
+  },
+  "benchmark_impact_assessment": [
+    {
+      "campaign": "EDT-BENCH-001 through EDT-BENCH-005",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "Did not invoke Portal GEN1 sidecar with OpenAI tools schema."
+    },
+    {
+      "campaign": "EDT-BENCH-006-AEQ",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "Used vanguard-pro on gen0 + local lnes22_authority_service.py sandbox."
+    },
+    {
+      "campaign": "EDT-BENCH-007 (PCQ Core, Core R2, Competitive, Industry)",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "Core/R2 sent plain chat completions (relational_comparison & JIT transforms without tools); Industry ran native SkillLearnBench container tools directly."
+    },
+    {
+      "campaign": "EDT-BENCH-008 (ACQ, L1 Confirmatory, Closure-003)",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "L1/SLB tool trials used AWS Bedrock converse toolConfig (us.amazon.ergo-1.0); Closure-003 ExergyCode runs used arch='gen0'."
+    },
+    {
+      "campaign": "EDT-BENCH-009 (LME-500, SLB R1/R2/R3)",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "SLB runs used AWS Bedrock converse toolConfig (us.amazon.ergo-1.0); Track 4 Portal GEN1 probe used plain non-tool prompt; ExergyCode GEN1 probe on old account properly failed closed (DEF-EC-NAT-05)."
+    },
+    {
+      "campaign": "EDT-BENCH-010 (NVDRIVER)",
+      "portal_gen1_with_openai_tools": false,
+      "impact": "UNAFFECTED",
+      "reason": "Used ExergyCode on aws-bedrock/us.amazon.ergo-1.0 and vanguard-pro gen0."
+    },
+    {
+      "campaign": "EDT-BENCH-013-NATURESWARM (R1)",
+      "portal_gen1_with_openai_tools": true,
+      "impact": "PARTIAL_RUNTIME_DEFECT_CAUGHT_BY_GATE",
+      "reason": "NatureSwarm simulation runs (ARM_D, ARM_E, ARM_F) sent plain messages without OpenAI tools and were UNAFFECTED. Only the 2 initial ExergyCode CLI sessions with --architecture gen1 (sess_90286aef, sess_77f81726) hit tool-stripping and were properly rejected by ExergyCode completion gate (COMPLETED_PARTIAL)."
+    }
+  ]
+}

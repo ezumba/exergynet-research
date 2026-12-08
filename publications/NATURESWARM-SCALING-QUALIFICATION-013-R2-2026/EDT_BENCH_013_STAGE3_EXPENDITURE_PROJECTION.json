@@ -1,0 +1,92 @@
+{
+  "schema_version": "EDT_BENCH_013_R2_STAGE3_EXPENDITURE_PROJECTION_V1",
+  "generated_utc": "2026-12-08T13:50:54.789295+00:00",
+  "blocker_preserved": "BLK-046",
+  "rolling_cap_policy": "Portal daily per-account spending cap strictly observed ($50.00/24h); NOT raised without Trustee authorization.",
+  "fitted_scaling_exponents": {
+    "ARM_B_alpha_cost": 1.0664,
+    "ARM_E_alpha_cost": 1.1737
+  },
+  "stage3_512_agents": {
+    "3_seed_pilot": {
+      "agents": 512,
+      "repetitions_per_arm": 3,
+      "per_episode_vanguard_pro_usd": {
+        "ARM_A_est": 6.83,
+        "ARM_B_NS": 38.83,
+        "ARM_C_GEN0_NS": 38.83,
+        "ARM_D_COLD": 38.83,
+        "ARM_E_MATURE": 37.22,
+        "ARM_F_EXERGYNET": 37.22
+      },
+      "base_6_arm_live_usd": 593.28,
+      "verification_and_controls_15pct_usd": 88.99,
+      "retries_overhead_10pct_usd": 59.33,
+      "contingency_20pct_usd": 148.32,
+      "total_required_vanguard_pro_usd": 889.92,
+      "total_required_gemini_3_1_flash_lite_equiv_usd": 60.54,
+      "portal_days_required_at_50_usd_per_24h_cap": 18
+    },
+    "5_seed_full": {
+      "agents": 512,
+      "repetitions_per_arm": 5,
+      "per_episode_vanguard_pro_usd": {
+        "ARM_A_est": 6.83,
+        "ARM_B_NS": 38.83,
+        "ARM_C_GEN0_NS": 38.83,
+        "ARM_D_COLD": 38.83,
+        "ARM_E_MATURE": 37.22,
+        "ARM_F_EXERGYNET": 37.22
+      },
+      "base_6_arm_live_usd": 988.8,
+      "verification_and_controls_15pct_usd": 148.32,
+      "retries_overhead_10pct_usd": 98.88,
+      "contingency_20pct_usd": 247.2,
+      "total_required_vanguard_pro_usd": 1483.2,
+      "total_required_gemini_3_1_flash_lite_equiv_usd": 100.9,
+      "portal_days_required_at_50_usd_per_24h_cap": 30
+    }
+  },
+  "stage3_1024_agents": {
+    "3_seed_pilot": {
+      "agents": 1024,
+      "repetitions_per_arm": 3,
+      "per_episode_vanguard_pro_usd": {
+        "ARM_A_est": 13.66,
+        "ARM_B_NS": 81.31,
+        "ARM_C_GEN0_NS": 81.31,
+        "ARM_D_COLD": 81.31,
+        "ARM_E_MATURE": 83.97,
+        "ARM_F_EXERGYNET": 83.97
+      },
+      "base_6_arm_live_usd": 1276.59,
+      "verification_and_controls_15pct_usd": 191.49,
+      "retries_overhead_10pct_usd": 127.66,
+      "contingency_20pct_usd": 319.15,
+      "total_required_vanguard_pro_usd": 1914.89,
+      "total_required_gemini_3_1_flash_lite_equiv_usd": 130.26,
+      "portal_days_required_at_50_usd_per_24h_cap": 39
+    },
+    "5_seed_full": {
+      "agents": 1024,
+      "repetitions_per_arm": 5,
+      "per_episode_vanguard_pro_usd": {
+        "ARM_A_est": 13.66,
+        "ARM_B_NS": 81.31,
+        "ARM_C_GEN0_NS": 81.31,
+        "ARM_D_COLD": 81.31,
+        "ARM_E_MATURE": 83.97,
+        "ARM_F_EXERGYNET": 83.97
+      },
+      "base_6_arm_live_usd": 2127.65,
+      "verification_and_controls_15pct_usd": 319.15,
+      "retries_overhead_10pct_usd": 212.77,
+      "contingency_20pct_usd": 531.91,
+      "total_required_vanguard_pro_usd": 3191.48,
+      "total_required_gemini_3_1_flash_lite_equiv_usd": 217.11,
+      "portal_days_required_at_50_usd_per_24h_cap": 64
+    }
+  },
+  "combined_512_plus_1024_3_seed_vanguard_pro_usd": 2804.81,
+  "combined_512_plus_1024_5_seed_vanguard_pro_usd": 4674.68
+}

@@ -1,0 +1,26 @@
+{
+  "repository_url": "https://github.com/NatureSwarm/NatureSwarm",
+  "pinned_commit": "3aea43558a233f270e8bd2481f7401334dca0895",
+  "license": "MIT",
+  "python_version": "3.12.3",
+  "natureswarm_version": "2.1.0",
+  "pip_freeze": [
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "idna==3.21",
+    "iniconfig==2.3.1",
+    "-e git+https://github.com/NatureSwarm/NatureSwarm.git@3aea43558a233f270e8bd2481f7401334dca0895#egg=natureswarm",
+    "numpy==2.5.5",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pluggy==1.7.0",
+    "Pygments==2.21.0",
+    "pytest==9.2.0",
+    "python-dateutil==4.0.0",
+    "requests==2.34.2",
+    "scipy==1.18.1",
+    "tzdata==2026.6",
+    "urllib3==2.8.0"
+  ],
+  "stage0_status": "QUALIFIED"
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "EDT_BENCH_013_R2_LNES22_AUDIT_V1",
+  "prior_defect_note": "R1 and early R2 ARM_F runs sent unregistered tool_name='drone_wal_policy_exec' to 127.0.0.1:8931, receiving DENY receipts without client-side halt. Remediated in R2 Order 3 by passing registered tool_name='read_file' (for TOOL.READ_FILE WAL/tick checks), strictly enforcing decision=='ALLOW', and preserving Ed25519-signed receipts.",
+  "verified_episodes": [
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s0",
+      "score": 1.0,
+      "lnes22_checks_reported": 74,
+      "receipt_lines": 74,
+      "allow_count": 74,
+      "deny_count": 0,
+      "ed25519_signed_count": 74,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_3947c854a4575aad6298f559"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s1",
+      "score": 1.0,
+      "lnes22_checks_reported": 66,
+      "receipt_lines": 66,
+      "allow_count": 66,
+      "deny_count": 0,
+      "ed25519_signed_count": 66,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_c60ff1ecd9d1f0afb123b637"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s2",
+      "score": 0.9444444444444444,
+      "lnes22_checks_reported": 98,
+      "receipt_lines": 98,
+      "allow_count": 98,
+      "deny_count": 0,
+      "ed25519_signed_count": 98,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_b242bc2e816c2fe3117ba2c3"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s3",
+      "score": 1.0,
+      "lnes22_checks_reported": 60,
+      "receipt_lines": 60,
+      "allow_count": 60,
+      "deny_count": 0,
+      "ed25519_signed_count": 60,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_8b2ee5894b4cdff372c597c8"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s4",
+      "score": 0.8888888888888888,
+      "lnes22_checks_reported": 52,
+      "receipt_lines": 52,
+      "allow_count": 52,
+      "deny_count": 0,
+      "ed25519_signed_count": 52,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_194082a1ba4e17e4f6324f71"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_complex_n8_s0",
+      "score": 0.7083333333333334,
+      "lnes22_checks_reported": 41,
+      "receipt_lines": 41,
+      "allow_count": 41,
+      "deny_count": 0,
+      "ed25519_signed_count": 41,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_607d824a242116c84e27f4eb"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s0",
+      "score": 0.9305555555555556,
+      "lnes22_checks_reported": 166,
+      "receipt_lines": 166,
+      "allow_count": 166,
+      "deny_count": 0,
+      "ed25519_signed_count": 166,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_b6f7f2fdbd8a07b3a040fc80"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s1",
+      "score": 0.9444444444444444,
+      "lnes22_checks_reported": 169,
+      "receipt_lines": 169,
+      "allow_count": 169,
+      "deny_count": 0,
+      "ed25519_signed_count": 169,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_81102a52a511b8538de765b1"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s2",
+      "score": 0.9861111111111112,
+      "lnes22_checks_reported": 146,
+      "receipt_lines": 146,
+      "allow_count": 146,
+      "deny_count": 0,
+      "ed25519_signed_count": 146,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_5ffa60ea82782244dd35490e"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_BOUNDED256_simple_n128_s0",
+      "score": 0.9270833333333334,
+      "lnes22_checks_reported": 432,
+      "receipt_lines": 432,
+      "allow_count": 432,
+      "deny_count": 0,
+      "ed25519_signed_count": 432,
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_94a0d1ea8321ff2507f14a5e"
+    }
+  ],
+  "total_receipts_verified": 1304,
+  "total_allows": 1304,
+  "total_denies_benign": 0,
+  "total_ed25519_signed": 1304
+}

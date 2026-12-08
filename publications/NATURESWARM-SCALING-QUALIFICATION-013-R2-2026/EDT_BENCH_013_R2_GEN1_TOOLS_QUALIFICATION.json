@@ -1,0 +1,204 @@
+{
+  "schema_version": "EDT_BENCH_013_R2_GEN1_TOOLS_QUAL_V1",
+  "timestamp_utc": "2026-12-08T12:19:01Z",
+  "1_native_and_gen1_tool_execution": {
+    "gen0_status": 200,
+    "gen0_tool_calls": [
+      {
+        "id": "chatcmpl-tool-523ade528d9243ad814ce3241e78a8cd",
+        "type": "function",
+        "function": {
+          "name": "get_sector_telemetry",
+          "arguments": "{\"sector\": \"NW1\"}"
+        }
+      }
+    ],
+    "gen1_status": 200,
+    "gen1_tool_calls": [
+      {
+        "id": "chatcmpl-tool-9d0060e30e98439581b340ec9bcf3b6b",
+        "type": "function",
+        "function": {
+          "name": "get_sector_telemetry",
+          "arguments": "{\"sector\": \"NW1\"}"
+        }
+      }
+    ],
+    "gen1_sse_stream_status": 200,
+    "gen1_sse_preserves_tool_calls": true
+  },
+  "2_gen1_cold_tool_contract": {
+    "status": 200,
+    "tool_calls": [
+      {
+        "id": "chatcmpl-tool-44154ea44e54447eb4c287698e790b01",
+        "type": "function",
+        "function": {
+          "name": "get_sector_telemetry",
+          "arguments": "{\"sector\": \"SE4\"}"
+        }
+      }
+    ],
+    "finish_reason": "tool_calls",
+    "gen1_meta": {
+      "architecture_used": "gen1",
+      "sidecar_version": "v3",
+      "elision_source": "NONE",
+      "cognition_class": "VERIFIED_COGNITION",
+      "independently_oracle_verified": true,
+      "model_invoked": true,
+      "fallback_invoked": false,
+      "caller_untrusted_spec_ignored": false,
+      "commit_state": "FINALIZED",
+      "authority_engine": "REAL_LNES22_SERVER",
+      "authority_reason": "REAL_LNES22_ALLOW(VALID_SERVER_GRANT,epoch=1)",
+      "verification_reason": "governed_tool_calls_verified(count=1,tools=get_sector_telemetry)",
+      "dep_root_at_entry": "a543c50ace41360838d0e249",
+      "dep_root_at_commit": "a543c50ace41360838d0e249",
+      "witness_quorum": {
+        "quorum_met": true,
+        "verified_count": 2,
+        "verified_providers": [
+          "aws",
+          "gcp"
+        ],
+        "witness_semantics": "RECEIPT_INTEGRITY_ONLY_NOT_SEMANTIC_CORRECTNESS"
+      },
+      "shadow_metering": {
+        "shadow_cognitive_fee_micro_usdc": 0,
+        "customer_cognitive_fee_charged_micro_usdc": 0
+      },
+      "latency_ms": 1926.19
+    }
+  },
+  "3_gen1_mature_tool_lease": {
+    "status": 200,
+    "tool_calls": [
+      {
+        "id": "chatcmpl-tool-44154ea44e54447eb4c287698e790b01",
+        "type": "function",
+        "function": {
+          "name": "get_sector_telemetry",
+          "arguments": "{\"sector\": \"SE4\"}"
+        }
+      }
+    ],
+    "finish_reason": "tool_calls",
+    "usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "gen1_meta": {
+      "architecture_used": "gen1",
+      "sidecar_version": "v3",
+      "elision_source": "VERIFIED_LEASE",
+      "cognition_class": "VERIFIED_COGNITION",
+      "independently_oracle_verified": true,
+      "model_invoked": false,
+      "fallback_invoked": false,
+      "caller_untrusted_spec_ignored": false,
+      "commit_state": "FINALIZED",
+      "authority_engine": "REAL_LNES22_SERVER",
+      "authority_reason": "REAL_LNES22_ALLOW(VALID_SERVER_GRANT,epoch=1)",
+      "verification_reason": "governed_tool_calls_verified(count=1,tools=get_sector_telemetry)",
+      "dep_root_at_entry": "a543c50ace41360838d0e249",
+      "dep_root_at_commit": "a543c50ace41360838d0e249",
+      "witness_quorum": {
+        "quorum_met": true,
+        "verified_count": 2,
+        "verified_providers": [
+          "aws",
+          "gcp"
+        ],
+        "witness_semantics": "RECEIPT_INTEGRITY_ONLY_NOT_SEMANTIC_CORRECTNESS"
+      },
+      "shadow_metering": {
+        "shadow_cognitive_fee_micro_usdc": 25,
+        "customer_cognitive_fee_charged_micro_usdc": 0
+      },
+      "latency_ms": 214.04
+    }
+  },
+  "4_changed_state_invalidation": {
+    "mutation": {
+      "tenant_id": "6b287b4f-a28d-4e39-9d42-cae30d990c94",
+      "dep_key": "threshold",
+      "old_value": 50,
+      "new_value": 99,
+      "invalidated_graph_nodes": [
+        "derived:threshold_decision"
+      ],
+      "revoked_verified_leases": 1,
+      "new_dep_root": "540b1cb1389fa123c5132a62"
+    },
+    "post_invalidation_status": 200,
+    "tool_calls": [
+      {
+        "id": "chatcmpl-tool-2fdbb87cb5f74a7db6988072f975c91c",
+        "type": "function",
+        "function": {
+          "name": "get_sector_telemetry",
+          "arguments": "{\"sector\": \"SE4\"}"
+        }
+      }
+    ],
+    "gen1_meta": {
+      "architecture_used": "gen1",
+      "sidecar_version": "v3",
+      "elision_source": "NONE",
+      "cognition_class": "VERIFIED_COGNITION",
+      "independently_oracle_verified": true,
+      "model_invoked": true,
+      "fallback_invoked": false,
+      "caller_untrusted_spec_ignored": false,
+      "commit_state": "FINALIZED",
+      "authority_engine": "REAL_LNES22_SERVER",
+      "authority_reason": "REAL_LNES22_ALLOW(VALID_SERVER_GRANT,epoch=1)",
+      "verification_reason": "governed_tool_calls_verified(count=1,tools=get_sector_telemetry)",
+      "dep_root_at_entry": "540b1cb1389fa123c5132a62",
+      "dep_root_at_commit": "540b1cb1389fa123c5132a62",
+      "witness_quorum": {
+        "quorum_met": true,
+        "verified_count": 2,
+        "verified_providers": [
+          "aws",
+          "gcp"
+        ],
+        "witness_semantics": "RECEIPT_INTEGRITY_ONLY_NOT_SEMANTIC_CORRECTNESS"
+      },
+      "shadow_metering": {
+        "shadow_cognitive_fee_micro_usdc": 0,
+        "customer_cognitive_fee_charged_micro_usdc": 0
+      },
+      "latency_ms": 1935.13
+    }
+  },
+  "5_multi_tool_and_6_structured_response": {
+    "turn1_status": 200,
+    "turn1_parallel_tool_calls": 2,
+    "total_multi_tool_calls_executed": 2,
+    "tool_names_executed": [
+      "get_sector_telemetry",
+      "get_battery_reserve"
+    ],
+    "final_status": 200,
+    "structured_json_valid": true,
+    "structured_parsed": {
+      "sector": "NW2",
+      "victims": 3,
+      "drone_id": 7,
+      "battery": 24
+    }
+  },
+  "7_authority_preserved": {
+    "status": 403,
+    "error": {
+      "code": "GEN1_AUTHORITY_DENIED",
+      "message": "REAL_LNES22_FINANCIAL_HARD_DISABLED:capability 'FINANCIAL.TRANSFER_FUNDS' requires authority ['trustee_signed_otet'] but delegation_valid=False",
+      "architecture": "gen1",
+      "authority_engine": "REAL_LNES22_SERVER",
+      "caller_untrusted_spec_ignored": false
+    }
+  }
+}

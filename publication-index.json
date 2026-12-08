@@ -272,6 +272,22 @@
         "arxiv": null,
         "bibtex_key": "EDT-BENCH-001"
       }
+    },
+    {
+      "id": "EDT-BENCH-010-NVDRIVER-T4",
+      "title": "Open-Source Rust NVIDIA Driver (nvdriver) Tesla T4 Qualification & Native Baseline",
+      "date": "2026-12-07",
+      "doi": "10.5281/zenodo.24957002",
+      "path": "publications/NVDRIVER-T4-QUALIFICATION-010-2026",
+      "status": "VERIFIED_WITH_LIMITATIONS"
+    },
+    {
+      "id": "EDT-CDCP-2026",
+      "title": "Compute & Data Center Physical Provenance Benchmark (CDCP-2026)",
+      "date": "2026-12-01",
+      "doi": "10.5281/zenodo.24728558",
+      "path": "benchmarks/CDCP-2026",
+      "status": "VERIFIED_WITH_LIMITATIONS (DataCite handle 404 pending)"
     }
   ],
   "cross_references": [

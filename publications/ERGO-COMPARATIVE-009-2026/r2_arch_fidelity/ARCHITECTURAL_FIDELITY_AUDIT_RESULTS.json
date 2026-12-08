@@ -1,0 +1,150 @@
+{
+  "schema_version": "EDT_BENCH_009_ARCHITECTURAL_FIDELITY_AUDIT_V1",
+  "directive": "EDT-BENCH-009-ARCHITECTURAL-FIDELITY-AUDIT-001",
+  "generated_utc": "2026-12-08T00:45:49Z",
+  "additional_paid_inference_usd": 0.0,
+  "vmn_provenance": {
+    "package": "@lnes/vanguard-memory-node@2.1.2",
+    "core_js_sha256": "c046fbe523054fd2bea09ac24712af55e6425bc684fdb6beeb52022eb05d22ac",
+    "chunk_target_size_chars": 1800,
+    "evidence_window_chars": 900,
+    "design_purpose": "900-char EVIDENCE_WINDOW in retrieve_evidence() was engineered for single-turn chunks or interactive agent vmn_recall follow-up \u2014 NOT whole-session 15KB shards in single-shot QA."
+  },
+  "zero_cost_context_regression_n100_matched": {
+    "EDT_BENCH_009_DEFECTIVE_SESSION_900CHAR": {
+      "adapter": "009_whole_session_retrieve_evidence_900char",
+      "n": 100,
+      "answer_evidence_present_count": 59,
+      "answer_evidence_present_pct": 59.0,
+      "all_gold_sessions_present_count": 99,
+      "mean_est_tokens": 3182.9
+    },
+    "EDT_BENCH_009_SESSIONS_WITHOUT_900CHAR_TRUNCATION": {
+      "adapter": "009_same_sessions_full_text_cap48k_chars",
+      "n": 100,
+      "answer_evidence_present_count": 56,
+      "answer_evidence_present_pct": 56.0,
+      "all_gold_sessions_present_count": 24,
+      "mean_est_tokens": 12678.3
+    },
+    "EDT_BENCH_003_CANONICAL_TURN_VMN_K10": {
+      "adapter": "003_turn_level_vmn212_top10",
+      "n": 100,
+      "answer_evidence_present_count": 72,
+      "answer_evidence_present_pct": 72.0,
+      "all_gold_sessions_present_count": 94,
+      "mean_est_tokens": 1445.0
+    },
+    "EDT_BENCH_003_CANONICAL_TURN_VMN_K20": {
+      "adapter": "003_turn_level_vmn212_top20",
+      "n": 100,
+      "answer_evidence_present_count": 77,
+      "answer_evidence_present_pct": 77.0,
+      "all_gold_sessions_present_count": 98,
+      "mean_est_tokens": 2876.0
+    },
+    "EDT_BENCH_008_CANONICAL_HYBRID_RRF_K15": {
+      "adapter": "008_turn_hybrid_bm25_bge_rrf_k15_neighbors",
+      "n": 100,
+      "answer_evidence_present_count": 95,
+      "answer_evidence_present_pct": 95.0,
+      "all_gold_sessions_present_count": 96,
+      "mean_est_tokens": 10920.5
+    }
+  },
+  "zero_cost_recovery_on_17_truncation_failures": {
+    "EDT_BENCH_009_DEFECTIVE_SESSION_900CHAR": {
+      "adapter": "009_whole_session_retrieve_evidence_900char",
+      "n": 17,
+      "answer_evidence_present_count": 0,
+      "answer_evidence_present_pct": 0.0,
+      "all_gold_sessions_present_count": 17,
+      "mean_est_tokens": 3012.3
+    },
+    "EDT_BENCH_009_SESSIONS_WITHOUT_900CHAR_TRUNCATION": {
+      "adapter": "009_same_sessions_full_text_cap48k_chars",
+      "n": 17,
+      "answer_evidence_present_count": 8,
+      "answer_evidence_present_pct": 47.06,
+      "all_gold_sessions_present_count": 5,
+      "mean_est_tokens": 12629.7
+    },
+    "EDT_BENCH_003_CANONICAL_TURN_VMN_K10": {
+      "adapter": "003_turn_level_vmn212_top10",
+      "n": 17,
+      "answer_evidence_present_count": 15,
+      "answer_evidence_present_pct": 88.24,
+      "all_gold_sessions_present_count": 17,
+      "mean_est_tokens": 1480.2
+    },
+    "EDT_BENCH_003_CANONICAL_TURN_VMN_K20": {
+      "adapter": "003_turn_level_vmn212_top20",
+      "n": 17,
+      "answer_evidence_present_count": 16,
+      "answer_evidence_present_pct": 94.12,
+      "all_gold_sessions_present_count": 17,
+      "mean_est_tokens": 2843.0
+    },
+    "EDT_BENCH_008_CANONICAL_HYBRID_RRF_K15": {
+      "adapter": "008_turn_hybrid_bm25_bge_rrf_k15_neighbors",
+      "n": 17,
+      "answer_evidence_present_count": 17,
+      "answer_evidence_present_pct": 100.0,
+      "all_gold_sessions_present_count": 17,
+      "mean_est_tokens": 9887.1
+    }
+  },
+  "single_session_preference_scoring_audit": {
+    "official_lme_methodology": "LLM rubric judge (evaluate_qa.py get_anscheck_prompt: 'The model does not need to reflect all the points in the rubric...')",
+    "edt_bench_003_and_005_methodology": "Blinded LLM judge (vanguard-ultra / gpt-4o-mini) using official LongMemEval get_anscheck_prompt",
+    "edt_bench_009_methodology": "Lexical substring/token_f1 >= 0.45 against rubric meta-description ('The user would prefer responses that...')",
+    "why_0_of_10_occurred": "Valid helpful responses address the user's request directly rather than repeating rubric meta-text, yielding F1 < 0.45 for BOTH Native and GEN0/GEN1.",
+    "preserved_30q_pilot_samples": [
+      {
+        "qid": "d24813b1",
+        "question": "I'm thinking of inviting my colleagues over for a small gathering. Any tips on what to bake?",
+        "gold_rubric_preview": "The user would prefer baking suggestions that take into account their previous success with the lemon poppyseed cake, such as variations of that recipe or other desserts that share",
+        "native_f1_score": 0.1374,
+        "native_response_preview": "Since your **lemon poppyseed cake** was a hit at a colleague\u2019s going-away party, that would be a reliable choice. Add a batch of **chewy chocolate chip cookies** for an easy-to-ser",
+        "gen0_f1_score": 0.1132,
+        "gen0_response_preview": "Chocolate chip cookies would be a great choice\u2014they\u2019re a classic favorite and easy to share. For variety, consider oatmeal raisin cookies with nuts or a healthier cookie flavor com"
+      },
+      {
+        "qid": "57f827a0",
+        "question": "I was thinking about rearranging the furniture in my bedroom this weekend. Any tips?",
+        "gold_rubric_preview": "The user would prefer responses that take into account their existing plans to replace the bedroom dresser and their interest in mid-century modern style, suggesting furniture layo",
+        "native_f1_score": 0.1444,
+        "native_response_preview": "Here are a few practical tips:\n\n- **Measure first:** Note the room dimensions and furniture sizes, then sketch two or three possible layouts.\n- **Place the bed first:** It\u2019s usuall",
+        "gen0_f1_score": 0.1782,
+        "gen0_response_preview": "We haven\u2019t discussed bedroom furniture arrangement before, so I don\u2019t have any saved room details or preferences to base tips on. If you share your room dimensions, furniture piece"
+      },
+      {
+        "qid": "95228167",
+        "question": "I'm getting excited about my visit to the music store this weekend. Any tips on what to look for in a new guitar?",
+        "gold_rubric_preview": "The user would prefer responses that highlight the differences between Fender Stratocaster and Gibson Les Paul electric guitars, such as the feel of the neck, weight, and sound pro",
+        "native_f1_score": 0.2209,
+        "native_response_preview": "Based on our earlier guitar discussion:\n\n- **Match it to your music:** A Stratocaster offers brighter, snappier, versatile tones; a Les Paul delivers warmer, thicker tones with str",
+        "gen0_f1_score": 0.1667,
+        "gen0_response_preview": "Since you\u2019re interested in fingerpicking and alternate tunings:\n\n- **Choose a guitar suited to your style:** For intricate fingerpicking, consider an acoustic or a guitar specifica"
+      },
+      {
+        "qid": "505af2f5",
+        "question": "I was thinking of trying a new coffee creamer recipe. Any recommendations?",
+        "gold_rubric_preview": "The user would prefer responses that suggest variations on their existing almond milk, vanilla extract, and honey creamer recipe or new ideas that align with their goals of reducin",
+        "native_f1_score": 0.26,
+        "native_response_preview": "Try a **cinnamon-vanilla almond creamer**: blend unsweetened almond milk with vanilla extract, a small amount of honey, cinnamon, and a tiny pinch of salt. Start with less sweetene",
+        "gen0_f1_score": 0.202,
+        "gen0_response_preview": "Try a **homemade almond-milk creamer** lightly sweetened with honey, flavored with cinnamon, nutmeg, or cardamom, and finished with a pinch of salt to balance the taste. Start with"
+      },
+      {
+        "qid": "75f70248",
+        "question": "I've been sneezing quite a bit lately. Do you think it might be my living room?",
+        "gold_rubric_preview": "The user would prefer responses that consider the potential impact of their cat, Luna, and her shedding on their sneezing, as well as the recent deep clean of the living room and i",
+        "native_f1_score": 0.1682,
+        "native_response_preview": "It\u2019s possible. With your cat\u2019s shedding, the living room could be triggering sneezing through dust, cat dander, or dust mites. Try HEPA vacuuming, damp dusting, washing your cat\u2019s ",
+        "gen0_f1_score": 0.1869,
+        "gen0_response_preview": "It could be. Dust and cat dander in your living room\u2014especially with a shedding cat\u2014may irritate your nose and trigger sneezing. Try frequent vacuuming and dusting, washing soft fu"
+      }
+    ]
+  }
+}

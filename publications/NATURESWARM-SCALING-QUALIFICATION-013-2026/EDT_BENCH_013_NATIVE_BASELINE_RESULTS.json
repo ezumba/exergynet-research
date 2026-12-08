@@ -1,0 +1,248 @@
+{
+  "schema_version": "EDT_BENCH_013_NATIVE_BASELINE_V1",
+  "generated_utc": "2026-12-07T22:50:57.470031+00:00",
+  "upstream_repo": "https://github.com/NatureSwarm/NatureSwarm",
+  "arxiv_id": "2612.06455",
+  "project_url": "https://natureswarm.com",
+  "pinned_commit": "3aea43558a233f270e8bd2481f7401334dca0895",
+  "license": "MIT",
+  "python_version": "3.12.3",
+  "natureswarm_version": "2.1.0",
+  "pytest_offline_suite": {
+    "command": "python -m pytest -q",
+    "passed": 2090,
+    "deselected_slow": 1273,
+    "failed": 0,
+    "wall_seconds": 460.26
+  },
+  "cli_offline_checks": {
+    "quickstart_rescue_basefail_s3": {
+      "coordinator": 0.944,
+      "response_threshold": 0.778,
+      "natureswarm": 0.722
+    },
+    "two_designs_one_mission": {
+      "solitary_mean": 0.1287,
+      "bee_mean": 0.802
+    },
+    "compare_grid_rescue_seeds_0_9": {
+      "natureswarm_default": {
+        "mean": 0.977,
+        "ci95": [
+          0.947,
+          1.007
+        ]
+      },
+      "central_coordinator": {
+        "mean": 0.889,
+        "ci95": [
+          0.787,
+          0.991
+        ]
+      },
+      "message_board": {
+        "mean": 0.785,
+        "ci95": [
+          0.691,
+          0.878
+        ]
+      },
+      "solitary": {
+        "mean": 0.157,
+        "ci95": [
+          0.08,
+          0.234
+        ]
+      }
+    },
+    "span_law": {
+      "inside_95_interval": "12/14",
+      "note": "exact match to REPRODUCE.md"
+    },
+    "pandemic_detect_dallas_16_s400": {
+      "variant_infections": 61475,
+      "all_infections": 182239,
+      "tests": 63400
+    }
+  },
+  "smoke_experiments_a_to_k": {
+    "b_rescue_scaling_smoke": {
+      "episodes": 10,
+      "rows": [
+        {
+          "model": "classic",
+          "cell": "simple-16",
+          "design": "coordinator",
+          "seed": "0",
+          "score": "0.3611111111111111",
+          "calls": "28",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-16",
+          "design": "greedy-planner",
+          "seed": "0",
+          "score": "0.9444444444444444",
+          "calls": "0",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-16",
+          "design": "natureswarm",
+          "seed": "0",
+          "score": "0.8611111111111112",
+          "calls": "130",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-16",
+          "design": "natureswarm-neighbour",
+          "seed": "0",
+          "score": "0.7777777777777778",
+          "calls": "125",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-16",
+          "design": "response-threshold",
+          "seed": "0",
+          "score": "0.9444444444444444",
+          "calls": "127",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-8",
+          "design": "coordinator",
+          "seed": "0",
+          "score": "0.4444444444444444",
+          "calls": "25",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-8",
+          "design": "greedy-planner",
+          "seed": "0",
+          "score": "0.9444444444444444",
+          "calls": "0",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-8",
+          "design": "natureswarm",
+          "seed": "0",
+          "score": "0.8888888888888888",
+          "calls": "66",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-8",
+          "design": "natureswarm-neighbour",
+          "seed": "0",
+          "score": "0.8888888888888888",
+          "calls": "69",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        },
+        {
+          "model": "classic",
+          "cell": "simple-8",
+          "design": "response-threshold",
+          "seed": "0",
+          "score": "1.0",
+          "calls": "64",
+          "prompt_tokens": "0",
+          "output_tokens": "0",
+          "cost_usd": "0.0"
+        }
+      ]
+    },
+    "smoke_a": {
+      "episodes_csv_count": 32,
+      "file_count": 34,
+      "summary_preview": "model,family,design,episodes,norm\nclassic,compete,ant,1,0.6354765616529672\nclassic,compete,bee,1,0.45577786650988433\nclassic,compete,broadcast,1,0.453379530297567\nclassic,compete,coordinator,1,0.6358710980065727\nclassic,compete,flock,1,0.4969006040813667\nclassic,compete,natureswarm,1,0.569386272991356\nclassic,compete,shared-board,1,0.4778655444862387\nclassic,compete,solitary,1,0.5202285431982596\nclassic,forage,ant,1,1.0\nclassic,forage,bee,1,0.8794049263469851\nclassic,forage,broadcast,1,0.7498493834454659\nclassic,forage,coordinator,1,0.8041123751267683\nclassic,forage,flock,1,0.9090311810353899\nclassic,forage,natureswarm,1,0.5593494115520851\nclassic,forage,shared-board,1,0.9998348895972073\nclassic,forage,solitary,1,0.9430473863075794\nclassic,migrate,ant,1,0.8\nclassic,migrate,bee,1,0.8\nclassi"
+    },
+    "smoke_c": {
+      "episodes_csv_count": 16,
+      "file_count": 18,
+      "summary_preview": "disruption,cell,design,episodes,norm\nblocked trail,trail-block-early,coordinator,1,1.0\nblocked trail,trail-block-early,natureswarm,1,0.8060561252277715\nfalse reports,rescue-misinfo,coordinator,1,1.0\nfalse reports,rescue-misinfo,natureswarm,1,0.7222222222222222\nlying scouts,nest-k7-liars,coordinator,1,0.43137254901960786\nlying scouts,nest-k7-liars,natureswarm,1,1.0\nradio loss,rescue-blackout,coordinator,1,0.6666666666666666\nradio loss,rescue-blackout,natureswarm,1,0.8333333333333334\nreference (drones),rescue-clustered,coordinator,1,0.7777777777777778\nreference (drones),rescue-clustered,natureswarm,1,0.8888888888888888\nreference (scouts),nest-k7-static,coordinator,1,0.7787114845938377\nreference (scouts),nest-k7-static,natureswarm,1,1.0\nreference (trail),trail-block,coordinator,1,1.0\nreferenc"
+    },
+    "smoke_d": {
+      "episodes_csv_count": 8,
+      "file_count": 11,
+      "summary_preview": "cell,design,episodes,score,wait_share\nrt-clustered-16-ideal,coordinator,1,1.0,0.1526374859708193\nrt-clustered-16-ideal,natureswarm-neighbour-fade10,1,0.9444444444444444,0.0\nrt-clustered-16-ideal,response-threshold,1,1.0,0.0\nrt-clustered-16-ideal,two-level-coordinator,1,0.6111111111111112,0.09642470205850487\nrt-clustered-16-realistic,coordinator,1,1.0,0.39183222958057395\nrt-clustered-16-realistic,natureswarm-neighbour-fade10,1,0.8333333333333334,0.0125\nrt-clustered-16-realistic,response-threshold,1,1.0,0.021875\nrt-clustered-16-realistic,two-level-coordinator,1,0.4444444444444444,0.32855567805953695\n"
+    },
+    "smoke_e": {
+      "episodes_csv_count": 15,
+      "file_count": 17,
+      "summary_preview": "model,cell,design,episodes,score\nclassic,rescue-basefail,coordinator,1,1.0\nclassic,rescue-basefail,natureswarm,1,1.0\nclassic,rescue-basefail,natureswarm-adaptive,1,1.0\nclassic,rescue-basefail,natureswarm-neighbour-fade10,1,0.9444444444444444\nclassic,rescue-basefail,response-threshold,1,0.9444444444444444\nclassic,simple-16,coordinator,1,0.5277777777777778\nclassic,simple-16,natureswarm,1,0.8055555555555556\nclassic,simple-16,natureswarm-adaptive,1,0.8055555555555556\nclassic,simple-16,natureswarm-neighbour-fade10,1,0.8055555555555556\nclassic,simple-16,response-threshold,1,0.8333333333333334\nclassic,simple-8,coordinator,1,1.0\nclassic,simple-8,natureswarm,1,1.0\nclassic,simple-8,natureswarm-adaptive,1,1.0\nclassic,simple-8,natureswarm-neighbour-fade10,1,0.9444444444444444\nclassic,simple-8,response"
+    },
+    "smoke_f": {
+      "episodes_csv_count": 16,
+      "file_count": 20,
+      "summary_preview": ""
+    },
+    "smoke_g": {
+      "episodes_csv_count": 17,
+      "file_count": 20,
+      "summary_preview": ""
+    },
+    "smoke_h": {
+      "episodes_csv_count": 12,
+      "file_count": 14,
+      "summary_preview": "cell,design,episodes,score\nsimple-32-c00,coordinator,1,0.2222222222222222\nsimple-32-c00,district-planner,1,0.9305555555555556\nsimple-32-c00,greedy-planner,1,0.8611111111111112\nsimple-32-c00,natureswarm-adaptive,1,0.8333333333333334\nsimple-32-c00,natureswarm-neighbour,1,0.6388888888888888\nsimple-32-c00,response-threshold,1,0.9027777777777778\nsimple-32-c75,coordinator,1,0.2222222222222222\nsimple-32-c75,district-planner,1,0.7638888888888888\nsimple-32-c75,greedy-planner,1,0.9305555555555556\nsimple-32-c75,natureswarm-adaptive,1,0.5277777777777778\nsimple-32-c75,natureswarm-neighbour,1,0.5972222222222222\nsimple-32-c75,response-threshold,1,0.8055555555555556\n"
+    },
+    "smoke_i": {
+      "episodes_csv_count": 20,
+      "file_count": 22,
+      "summary_preview": "model,cell,design,episodes,score\nclassic,n04,coordinator,2,1.0\nclassic,n04,evidence-threshold,2,1.0\nclassic,n04,neighbour-exchange,2,1.0\nclassic,n04,shared-board,2,1.0\nclassic,n04,solitary,2,0.375\nclassic,n08,coordinator,2,1.0\nclassic,n08,evidence-threshold,2,0.8125\nclassic,n08,neighbour-exchange,2,0.875\nclassic,n08,shared-board,2,1.0\nclassic,n08,solitary,2,0.375\n"
+    },
+    "smoke_j": {
+      "episodes_csv_count": 0,
+      "file_count": 25,
+      "summary_preview": ""
+    },
+    "smoke_k": {
+      "episodes_csv_count": 28,
+      "file_count": 30,
+      "summary_preview": "model,cell,design,episodes,norm\nclassic,compete-flux-vs-hierarchy,ant,1,0.5068899665600003\nclassic,compete-flux-vs-hierarchy,bee,1,0.5665419461076487\nclassic,compete-flux-vs-hierarchy,broadcast,1,0.5070093519286767\nclassic,compete-flux-vs-hierarchy,coordinator,1,0.5036886660635513\nclassic,compete-flux-vs-hierarchy,flock,1,0.5105828911136473\nclassic,compete-flux-vs-hierarchy,natureswarm,1,0.6101332147382389\nclassic,compete-flux-vs-hierarchy,solitary,1,0.6315801376798378\nclassic,migrate-f30-barrier,ant,1,0.4\nclassic,migrate-f30-barrier,bee,1,0.2\nclassic,migrate-f30-barrier,broadcast,1,0.7\nclassic,migrate-f30-barrier,coordinator,1,1.0\nclassic,migrate-f30-barrier,flock,1,0.0\nclassic,migrate-f30-barrier,natureswarm,1,0.0\nclassic,migrate-f30-barrier,solitary,1,0.2\nclassic,nest-k12-rival,ant,1,0."
+    }
+  },
+  "upstream_key_checksums_sha256": {
+    "pyproject.toml": "30d8d1bc094d116fbcbad619587d49fda92e8ed7b3858d78d18f89b699cff746",
+    "LICENSE": "12bb5313ec19cdf383888e33c5f7a2c6f9735580a9df3167636a227436a16c43",
+    "README.md": "3b47f8f4e71d013bb45a5f2aac5cd620d0ea4a5ea49396c33bb9ca04266e1ec7",
+    "REPRODUCE.md": "905ffa7ebe2e82df65a0444cdd89acf23595f23c0f075bbb22c6f563f6e53f77",
+    "configs/rescue-scaling.json": "3faf80ff98c95ae7ebd2a37d569d7289287c92eb78cf307ac0348682758e8d26",
+    "natureswarm/llm.py": "c9871cec21f80e5375736b1bcd4848e706fbf179d402d2fc7e63d2c1051dca3e",
+    "natureswarm/engine.py": "be9349e45d3394e0f99911cd136d3c2e83187c4121fb9c4a69d66c7187a07868",
+    "natureswarm/designs.py": "5d9d78570d47294e8f6b6a700e929b601415c19c67f084bfe9bb8d975dd8db18",
+    "natureswarm/rescueenv/span.py": "e756ee81bec98802790dfa1c8d4b72954a11f314ffb21f7710b53f55e30c2189",
+    "natureswarm/rescueenv/mosaic_adapt.py": "99f2c1c8a07b9d7a800a427dfc4a0ac2f0622cd4dffad57d28298c340c1a8c35"
+  },
+  "disposition": "NATURESWARM_NATIVE_REPRODUCTION_QUALIFIED"
+}

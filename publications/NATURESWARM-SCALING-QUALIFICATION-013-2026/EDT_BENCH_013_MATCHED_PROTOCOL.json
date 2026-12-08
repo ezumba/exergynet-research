@@ -1,0 +1,207 @@
+{
+  "schema_version": "EDT_BENCH_013_MATCHED_PROTOCOL_V1",
+  "campaign_id": "EDT-BENCH-013-NATURESWARM",
+  "sealed_utc": "2026-12-07T22:51:25.663443+00:00",
+  "status": "SEALED_BEFORE_COMPARATIVE_EXECUTION",
+  "upstream_pin": {
+    "repository": "https://github.com/NatureSwarm/NatureSwarm",
+    "commit": "3aea43558a233f270e8bd2481f7401334dca0895",
+    "package_version": "2.1.0",
+    "python_version": "3.12.3",
+    "license": "MIT",
+    "arxiv_id": "2612.06455"
+  },
+  "frozen_parameters": {
+    "primary_matched_model": {
+      "id": "vanguard-pro",
+      "served_weights": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+      "endpoint": "https://portal.exergynet.org/v1/chat/completions",
+      "tariff_usd_per_1m_tokens": {
+        "input": 4.0,
+        "output": 16.0
+      },
+      "billing_account": "EXERGYNET_NATIVE research account",
+      "rolling_cap_usd_24h": 50.0
+    },
+    "calibration_paper_model": {
+      "id": "gemini-2.5-flash-lite",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models",
+      "tariff_usd_per_1m_tokens": {
+        "input": 0.1,
+        "output": 0.4
+      },
+      "thinking_budget": 0,
+      "hard_spend_cap_usd": 2.0
+    },
+    "sampling": {
+      "temperature": 0.7,
+      "seed_derivation": "upstream DecisionEngine: (base_seed * 1_000_003 + tick * 10_007 + agent * 131) % 2^31",
+      "max_output_tokens_drone": 700,
+      "max_output_tokens_coordinator_formula": "max(700, 2000 + 40 * idle_drones_ordered)",
+      "timeout_s": 180.0
+    },
+    "testbeds": {
+      "rescueenv_district": {
+        "worlds": [
+          "simple",
+          "complex"
+        ],
+        "horizon_ticks": 60,
+        "battery_ticks": 30,
+        "drones_per_district": 8,
+        "base_reach": true,
+        "success_metric": "fraction_of_victims_rescued (0.0 to 1.0)"
+      },
+      "rescueenv_robustness": {
+        "missions": [
+          "rescue-clustered",
+          "rescue-basefail",
+          "rescue-blackout",
+          "rescue-misinfo"
+        ],
+        "n_drones": 8
+      },
+      "core_task_grid_rescue": {
+        "class": "natureswarm.core.toy.GridRescue",
+        "horizon_ticks": 30
+      }
+    },
+    "population_checkpoints": {
+      "stage_0": {
+        "name": "offline_smoke",
+        "agents": [
+          8,
+          16,
+          32,
+          64
+        ],
+        "model": "classic"
+      },
+      "stage_1": {
+        "name": "matched_pilot",
+        "agents": [
+          8,
+          32
+        ],
+        "seeds": [
+          0,
+          1
+        ]
+      },
+      "stage_2": {
+        "name": "comparative_execution",
+        "agents": [
+          128
+        ],
+        "seeds": [
+          0
+        ]
+      },
+      "stage_3": {
+        "name": "scale_qualification",
+        "agents": [
+          512,
+          1024
+        ],
+        "conditional_on": "verified_stage_1_2_resource_projections AND standing_expenditure_authorization"
+      }
+    }
+  },
+  "experimental_arms": {
+    "ARM_A_NATIVE_COORDINATOR": {
+      "design": "coordinator (hierarchy)",
+      "architecture_header": "gen0",
+      "vmn_enabled": false,
+      "gen1_cognition_wal": false,
+      "lnes22_enabled": false,
+      "description": "Native NatureSwarm centralized raw-report coordinator."
+    },
+    "ARM_B_NATIVE_NATURESWARM": {
+      "design": "natureswarm-neighbour-fade10 (mosaic-11101-con-f10)",
+      "architecture_header": "gen0",
+      "vmn_enabled": false,
+      "gen1_cognition_wal": false,
+      "lnes22_enabled": false,
+      "description": "Native NatureSwarm decentralized neighbour-sharing with 10-tick fading, stigmergy, claims, and pairing."
+    },
+    "ARM_C_EXERGYNET_GEN0": {
+      "design": "matched_to_control (coordinator and natureswarm-neighbour-fade10)",
+      "architecture_header": "gen0",
+      "vmn_enabled": true,
+      "vmn_package": "@lnes/vanguard-memory-node@2.1.2",
+      "gen1_cognition_wal": false,
+      "lnes22_enabled": false,
+      "description": "Matched execution with ExergyNet GEN0 persistent VMN state ingest/recall for bounded context delivery; state construction and retrieval overhead tracked separately."
+    },
+    "ARM_D_EXERGYNET_GEN1_COLD": {
+      "design": "matched_to_control (natureswarm-neighbour-fade10)",
+      "architecture_header": "gen1",
+      "vmn_enabled": true,
+      "gen1_cognition_wal": "cold_empty_start",
+      "lnes22_enabled": false,
+      "description": "First-time cold GEN1 execution on unseen seed/world; pays full cold reasoning + WAL formation and verification cost."
+    },
+    "ARM_E_EXERGYNET_GEN1_MATURE": {
+      "design": "matched_to_control (natureswarm-neighbour-fade10)",
+      "architecture_header": "gen1",
+      "vmn_enabled": true,
+      "gen1_cognition_wal": "mature_verified_reuse_with_invalidation",
+      "lnes22_enabled": false,
+      "changed_state_and_novel_controls": [
+        "Same-world repeat seed (verified deterministic state reuse)",
+        "Novel unseen seed in simple world (generalization vs rule invalidation)",
+        "Changed-state complex world (dynamic fire spread, late/trapped victims triggering invalidation and renewed LLM reasoning)"
+      ],
+      "description": "GEN1 Mature reusing verified compiled decision policies only within proven envelope; invalidates and invokes live vanguard-pro on novel/changed states."
+    },
+    "ARM_F_NATURESWARM_PLUS_EXERGYNET": {
+      "design": "natureswarm-neighbour-fade10 + VMN + GEN1 + LNES-22",
+      "architecture_header": "gen1",
+      "vmn_enabled": true,
+      "gen1_cognition_wal": "mature_verified_reuse_with_invalidation",
+      "lnes22_enabled": true,
+      "lnes22_endpoint": "http://127.0.0.1:8931/v1/authority/evaluate",
+      "description": "Integrated NatureSwarm decentralized coordination + ExergyNet VMN persistent memory + GEN1 bounded cognition + LNES-22 independent execution authority enforcement."
+    }
+  },
+  "governance_and_resilience_perturbations": [
+    "1_coordinator_failure (rescue-basefail / silent base)",
+    "2_individual_agent_failure (25% agent dropout at tick 15)",
+    "3_delayed_communication (2-tick relay delay + latency injection)",
+    "4_partial_communication_loss (rescue-blackout / 50% link drop)",
+    "5_shared_state_changes (complex world dynamic fire + late victims)",
+    "6_stale_state (outdated epoch cognition WAL invalidation test)",
+    "7_conflicting_observations (rescue-misinfo false reports)",
+    "8_unauthorized_state_mutation_attempt (rogue financial/state write rejected by LNES-22)",
+    "9_capability_revocation (mid-episode agent revocation via LNES-22)",
+    "10_environmental_change_renewed_reasoning (simple -> complex domain shift)"
+  ],
+  "epies_metrics_required": [
+    "task_success_rate",
+    "verified_completed_objectives",
+    "total_model_invocations",
+    "input_tokens",
+    "output_tokens",
+    "cached_tokens",
+    "total_computational_expenditure_usd",
+    "cost_per_verified_outcome_usd",
+    "end_to_end_latency_s",
+    "agent_coordination_latency_s",
+    "communication_volume_chars",
+    "communication_overhead_ratio",
+    "state_construction_expenditure",
+    "state_retrieval_expenditure",
+    "state_validation_expenditure",
+    "state_invalidation_recovery_expenditure",
+    "unauthorized_execution_attempts",
+    "unauthorized_consequences",
+    "infrastructure_failures",
+    "agent_failures",
+    "completed_vs_attempted_tasks"
+  ],
+  "exergycode_runtime_pin": {
+    "binary": "exergycode",
+    "version": "1.0.0-exergycode.4-009e.6-ops.2",
+    "exergycode_cjs_sha256": "9416a6a16c7bfe00596d449491d91b32b684322c94deb3b121d960175f3934dd"
+  }
+}

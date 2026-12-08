@@ -1,0 +1,61 @@
+{
+  "schema_version": "EDT_BENCH_013_EPIES_RECONCILIATION_V1",
+  "verified_utc": "2026-12-08T02:12:11.634938+00:00",
+  "methodology": "EPIES-001 v1.1 RC1 (distinguishing uncached API billing, list-tariff comparative cost, cached hits, WAL elision, and state construction/validation overhead)",
+  "recomputed_token_cost_mismatches": [],
+  "vanguard_pro_matched_totals": {
+    "episodes_total": 39,
+    "episodes_completed": 36,
+    "episodes_failed": 3,
+    "total_tokens_across_episodes": 10536846,
+    "total_list_tariff_cost_usd": 47.562372,
+    "total_provider_billed_uncached_usd_gen0_header": 14.071672,
+    "api_calls_uncached": 3861,
+    "cache_hits": 2898,
+    "wal_elided_decisions": 1368,
+    "billing_header_note": "Portal emits x-exergynet-cost-micro header on gen0 responses; gen1 header x-exergynet-architecture-used=gen1 omits x-exergynet-cost-micro, so gen1 cost uses exact token tariff ($4/$16 per 1M) alongside Portal account settlement tracking."
+  },
+  "track_b_gemini_3_1_flash_lite_spend_usd": 0.97281,
+  "stage3_live_authorization_check": {
+    "portal_rolling_24h_cap_usd": 50.0,
+    "single_1024_ep_projected_usd": 81.52,
+    "stage3_live_status": "BLOCKED_ON_ROLLING_CAP_AND_EXPENDITURE_AUTHORIZATION (offline Stage 3 architectural qualification completed cleanly)"
+  },
+  "amortized_lifecycle_n8": [
+    {
+      "reuse_count": 1,
+      "amortized_cost_per_episode_n8_usd": 0.370616,
+      "native_baseline_n8_usd": 0.446868,
+      "net_savings_pct_including_cold_formation": 17.06
+    },
+    {
+      "reuse_count": 5,
+      "amortized_cost_per_episode_n8_usd": 0.305173,
+      "native_baseline_n8_usd": 0.446868,
+      "net_savings_pct_including_cold_formation": 31.71
+    },
+    {
+      "reuse_count": 20,
+      "amortized_cost_per_episode_n8_usd": 0.281801,
+      "native_baseline_n8_usd": 0.446868,
+      "net_savings_pct_including_cold_formation": 36.94
+    },
+    {
+      "reuse_count": 100,
+      "amortized_cost_per_episode_n8_usd": 0.274396,
+      "native_baseline_n8_usd": 0.446868,
+      "net_savings_pct_including_cold_formation": 38.6
+    }
+  ],
+  "actual_settlement_reconciliation": {
+    "portal_promo_before_micro_usdc": 1096619908,
+    "portal_promo_after_micro_usdc": 1065914200,
+    "portal_promo_delta_usd": 30.705708,
+    "portal_rolling_24h_cap_usd": 50.0,
+    "portal_rolling_24h_headroom_usd": 19.294292,
+    "external_gemini_3_1_flash_lite_usd": 0.97281,
+    "external_bedrock_ergo_exergycode_usd": 0.0151,
+    "physical_energy_joules_claimed": false,
+    "energy_methodology_note": "No physical Joule savings inferred from token counts; metered hardware power telemetry not attached to remote Portal vLLM inference."
+  }
+}

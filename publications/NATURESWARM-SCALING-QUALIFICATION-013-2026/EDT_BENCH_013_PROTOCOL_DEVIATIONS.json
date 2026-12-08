@@ -1,0 +1,38 @@
+{
+  "schema_version": "EDT_BENCH_013_PROTOCOL_DEVIATIONS_V1",
+  "verified_utc": "2026-12-08T02:12:11.634938+00:00",
+  "deviations": [
+    {
+      "id": "DEV-013-001",
+      "scope": "Track B Paper Calibration Model",
+      "planned": "gemini-2.5-flash-lite",
+      "actual": "gemini-3.1-flash-lite",
+      "reason": "Google Gemini API returned HTTP 404 ('models/gemini-2.5-flash-lite is no longer available to new users'); switched to gemini-3.1-flash-lite, which is one of the 3 smaller models evaluated in NatureSwarm configs/rescue-scaling.json.",
+      "impact": "Zero impact on Track A matched comparisons (all on vanguard-pro). Track B faithfully reproduces coordinator collapse at N=128 (64.6% vs 88.9%)."
+    },
+    {
+      "id": "DEV-013-002",
+      "scope": "Stage 2 (128 drones) ARM_A_COORDINATOR & ARM_C_GEN0_COORD",
+      "planned": "Full 60-tick coordinator completion at N=128 on vanguard-pro",
+      "actual": "FAILED_INFRA_OR_TIMEOUT (HTTP 503 Vanguard unreachable at 58.38s on tick 0)",
+      "reason": "Monolithic centralized coordinator prompt (28,018 chars, max_tokens=7120) exceeded Portal gateway request timeout at N=128.",
+      "impact": "Preserved as genuine centralized scalability failure (score=0.0, infra_failures=1); NOT excluded."
+    },
+    {
+      "id": "DEV-013-003",
+      "scope": "Stage 3 (512 & 1,024 drones) Live LLM Execution",
+      "planned": "Conditional live execution at 512 & 1,024 drones",
+      "actual": "HALTED_BEFORE_LIVE_CALLS; Stage 3 offline classic qualification completed",
+      "reason": "Verified Stage 1-2 projections show 1,024-drone NatureSwarm episode costs ~$74+ on vanguard-pro, exceeding Portal's $50/24h rolling cap without explicit raised expenditure authorization.",
+      "impact": "Zero fabricated or mocked live results; Stage 3 offline simulator/scaling qualification completed honestly."
+    },
+    {
+      "id": "DEV-013-004",
+      "scope": "Stage 2 (128 drones) ARM_E_GEN1_MATURE & ARM_F_NS_EXERGYNET",
+      "planned": "max_tokens=700 at N=128 under X-ExergyNet-Architecture: gen1",
+      "actual": "max_tokens=700 failed at tick 16 (HTTP 503 GEN1_SIDECAR_UNAVAILABLE after 48.37s generation); sensitivity run ARM_E_GEN1_MATURE_BOUNDED256 & ARM_F_NS_EXERGYNET_BOUNDED256 used max_tokens=256 (concurrency=12) and completed full 60-tick episodes (score=0.927).",
+      "reason": "Portal EC2 GEN1 cognitive sidecar enforces an internal ~45s request timeout; verbose 700-token completions on Qwen2.5-14B hit that timeout, whereas bounded 256-token replies finish in ~4-6s while preserving full RescueEnv FORMAT_RULES compliance.",
+      "impact": "Both the failed max_tokens=700 run (488 decisions, 259 WAL-elided) and the completed max_tokens=256 bounded runs are preserved and explicitly labeled."
+    }
+  ]
+}

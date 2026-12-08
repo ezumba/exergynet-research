@@ -3,8 +3,22 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "publications": [
+    {
+      "id": "EDT-BENCH-013-NATURESWARM",
+      "title": "EDT-BENCH-013: Independent Comparative Qualification of ExergyNet and NatureSwarm Multi-Agent Scaling",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24961177",
+      "concept_doi": "10.5281/zenodo.24961176",
+      "doi_url": "https://doi.org/10.5281/zenodo.24961177",
+      "zenodo_url": "https://zenodo.org/records/24961177",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
+      "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-2026/EDT_BENCH_013_PUBLIC_RESEARCH_REPORT.md",
+      "status": "STAGE_0_1_2_AND_GOVERNANCE_QUALIFIED_STAGE3_CAP_BOUNDED"
+    },
     {
       "id": "CICA-H200-2026",
       "title": "Computational Integrity in GPU-Accelerated Cryptography: Lessons from ExergyNet's July 2026 H200 Investigation",
@@ -357,5 +371,5 @@
       }
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-08"
 }

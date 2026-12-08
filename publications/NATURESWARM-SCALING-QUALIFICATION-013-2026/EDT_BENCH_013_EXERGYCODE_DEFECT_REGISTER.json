@@ -1,0 +1,30 @@
+{
+  "schema_version": "EDT_BENCH_013_EXERGYCODE_DEFECT_REGISTER_V1",
+  "generated_utc": "2026-12-07T22:51:25.663443+00:00",
+  "qualified_release_tested": "1.0.0-exergycode.4-009e.6-ops.2",
+  "exergycode_cjs_sha256": "9416a6a16c7bfe00596d449491d91b32b684322c94deb3b121d960175f3934dd",
+  "observations_and_defects": [
+    {
+      "id": "OBS-EC-013-001",
+      "severity": "INFO_TRANSIENT",
+      "status": "RESOLVED_BY_009E_6_OPS_2_RELEASE",
+      "summary": "Transient --version output (009e.5-ops.1) observed during concurrent EDT-BENCH-010 rebuild at 22:34:20Z; once 009e.6-ops.2 release completed, both `exergycode --version` and `exergycode version` report `1.0.0-exergycode.4-009e.6-ops.2` matching release-manifest.json."
+    },
+    {
+      "id": "DEF-EC-013-002",
+      "severity": "P1_EXTERNAL_PORTAL_SIDE_CAR",
+      "status": "OPEN_UPSTREAM_PORTAL_ROUTING",
+      "component": "Portal GEN1 router (`X-ExergyNet-Architecture: gen1`) + ExergyCode tool-calling turns",
+      "reproduction": "exergycode --model vanguard-pro --architecture gen1 --mode build --benchmark-profile -p '...' AND direct POST https://portal.exergynet.org/v1/chat/completions with tools=[...] + X-ExergyNet-Architecture: gen1",
+      "evidence": {
+        "gen0_tool_calls": "finish_reason=tool_calls, tool_calls=[run_cmd] on both vanguard-pro and vanguard-ultra",
+        "gen1_tool_calls": "finish_reason=length, tool_calls=[] (prose simulation) on both vanguard-pro and vanguard-ultra",
+        "exergycode_session_vanguard_pro_gen1": "sess_90286aef-16d0-40e7-bf2d-e50978b8bde7 -> toolCallCount=0, caught by ExergyCode completion gate as COMPLETED_PARTIAL",
+        "exergycode_session_vanguard_ultra_gen1": "sess_77f81726-5cc4-47ac-8c4e-20af4683987c -> toolCallCount=0, caught by ExergyCode completion gate as COMPLETED_PARTIAL",
+        "exergycode_session_vanguard_pro_gen0": "sess_3d50b75f-a705-453b-a447-d67ca1298b80 -> tool calls succeeded cleanly ($0.0509 managed)",
+        "exergycode_session_ergo_gen0": "sess_8df45095-d14c-459b-80d7-c5264d291757 -> tool calls succeeded cleanly ($0.0037 est)"
+      },
+      "governance_note": "ExergyCode's completion gate properly refused false certification (COMPLETED_PARTIAL). Plain chat-completion workloads (such as NatureSwarm agent decision prompts without OpenAI `tools` field) work on Portal GEN1, whereas tool-calling ExergyCode agent sessions require `gen0` or `aws-bedrock/us.amazon.ergo-1.0` until Portal's EC2 GEN1 sidecar forwards OpenAI `tools`/`tool_choice`."
+    }
+  ]
+}

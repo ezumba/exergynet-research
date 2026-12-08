@@ -1,0 +1,23 @@
+{
+  "schema_version": "INDEPENDENT_CLAIM_TO_EVIDENCE_AUDIT_V1",
+  "independent_auditor_session_id": "ses_da8301717ffeJ3kpnfeLYplMSm",
+  "execution_supervisor_session_id": "kilo_requalification_004_root",
+  "overall_verdict": "PASS",
+  "directive": "EDT-SCIENTIFIC-INTEGRITY-REQUALIFICATION-004",
+  "directive_item": 12,
+  "audit_mode": "STRICT_READ_ONLY_ZERO_MUTATION",
+  "audit_timestamp_utc": "2026-12-08T22:39:33Z",
+  "discrepancies_count": 0,
+  "total_campaign_expenditure_usd": 21.816765,
+  "authorized_campaign_ceiling_usd": 28.91,
+  "remaining_budget_headroom_usd": 7.093235,
+  "campaigns_verified": [
+    "EDT-BENCH-005-PIQ-FRONTIER-38FLASH",
+    "EDT-BENCH-005-PIQ-TRACKA-35LITE",
+    "EDT-BENCH-007-IND03-MIT",
+    "EDT-BENCH-007-IND04-LOCOMO-NC",
+    "EDT-BENCH-009-R3-ERGO",
+    "EDT-BENCH-013-PROD-GEN1-NATURESWARM",
+    "EXERGYCODE-1.0.0-EXERGYCODE.4-009E.12"
+  ]
+}

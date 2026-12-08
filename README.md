@@ -4,7 +4,20 @@ Official ExergyNet research publications, computational efficiency evaluations, 
 
 ---
 
-## Foundational Research Papers
+## Canonical Scientific Integrity Requalification & Supersession Register (2026-12-08)
+
+All four affected benchmark campaigns completed live corrective execution, cross-model blinded rubric scoring, independent claim-to-evidence verification (`ses_da8301717ffeJ3kpnfeLYplMSm`), and fail-closed `PUB-GATE-01..08` qualification (`exergynet-epies pub-gate`, `8/8 PASS`). Historical records remain preserved unmodified in git/Zenodo history and are explicitly designated `SUPERSEDED`:
+
+| Campaign | Canonical Requalified Result | Canonical Zenodo DOI | Superseded Historical Record(s) | Report |
+|---|---|---|---|---|
+| **EDT-BENCH-009-R3 (Amazon Ergo, GEN0)** | Disjoint Held-Out `30Q`: Native `83.33% ($4.5554)` vs Canonical `VMN@2.1.2` `73.33% ($0.1920)`, **-96.81%** tokens, **-95.79%** spend, **20.88x** $/correct (`p=0.4531` exact / `0.5078` asymp.; **GEN0, not GEN1**) | [10.5281/zenodo.24988960](https://doi.org/10.5281/zenodo.24988960) | `24944380` (Pilot v1 900c slice), R2 100Q | [Closure Report](publications/ERGO-COMPARATIVE-009-2026/requalification_004/EDT_BENCH_009_CONSOLIDATED_SUPERSESSION_AND_CLOSURE.md) |
+| **EDT-BENCH-005-PIQ (Canonical VMN@2.1.2, 500Q)** | `gemini-3.8-flash`: Canonical `VMN@2.1.2` `79.00% ($1.5121)` vs Matched BM25 `83.40% ($5.6854)` (`-74.81%` tok, `3.56x` $/ok, `p=0.0214`); `3.5-flash-lite`: `73.20%` vs `72.20%` (`+1.00 pp` parity, `3.76x` $/ok) | [10.5281/zenodo.24988963](https://doi.org/10.5281/zenodo.24988963) | `24763046` (`xLMP RC v2` candidate adapter) | [Requal Report](standards/EPIES-001/requalification_004/EDT_BENCH_005_CANONICAL_VMN_REQUALIFICATION_REPORT.md) |
+| **EDT-BENCH-007 (Matched Turn-Level & Blinded Rescore)** | MIT `IND_03 (N=105)`: Canonical `VMN@2.1.2` `60.00%` vs Matched Turn-BM25 `61.90%` (`p=0.8238` NS, `-50.23%` tok); SemCache unstr. `20/20 -> 4/20 (20.0%)`; `IND_04` LoCoMo (`32.0%` vs `32.0%`) segregated `CC BY-NC 4.0` | [10.5281/zenodo.24988970](https://doi.org/10.5281/zenodo.24988970) | `24901528` (vacuous `len>=12` & 900c BM25) | [Requal Report](publications/GEN1-COMPETITIVE-2026/requalification_004/EDT_BENCH_007_CANONICAL_REQUALIFICATION_REPORT.md) |
+| **EDT-BENCH-013 (Authenticated Production GEN1)** | `11` live uncached multi-drone `RescueEnv` episodes (`1,257` decisions, `1,049` `Gen1ObservationReceipt`s): `90.74%` (`N=8`), `80.56%/84.72%` (`N=32`), `0%` fake open-ended elision, `49` fail-closed `LNES-22` revocations | [10.5281/zenodo.24988978](https://doi.org/10.5281/zenodo.24988978) | `24961177`, `24976448`, `24979957` (local `CognitionWAL`) | [Requal Report](publications/NATURESWARM-SCALING-QUALIFICATION-013-R3-2026/requalification_004/EDT_BENCH_013_PRODUCTION_GEN1_REQUALIFICATION_REPORT.md) |
+
+---
+
+## Historical & Foundational Research Papers
 
 ### GEN1 Scientific Research Portfolio & EPIES-001 Track F (2026-12-06)
 

@@ -1,0 +1,162 @@
+{
+  "schema_version": "EDT_BENCH_013_PROD_GEN1_NATURESWARM_REQUALIFICATION_V1",
+  "directive": "EDT-SCIENTIFIC-INTEGRITY-REQUALIFICATION-004",
+  "directive_item": 3,
+  "generated_utc": "2026-12-08T22:30:32Z",
+  "vmn_core_sha256": "c046fbe523054fd2bea09ac24712af55e6425bc684fdb6beeb52022eb05d22ac",
+  "local_cognition_wal_used": false,
+  "local_http_cache_used": false,
+  "part_a_live_multidrone_rescueenv_episodes": {
+    "total_episodes": 11,
+    "total_live_drone_decisions": 1257,
+    "total_gen1_observation_receipts": 1049,
+    "groups": {
+      "ARM_B_NATURESWARM_GEN0__n8_simple": {
+        "episodes_n": 2,
+        "seeds": [
+          0,
+          1
+        ],
+        "mean_rescue_score": 0.9444,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 159,
+        "total_uncached_api_calls": 159,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 0,
+        "total_lnes22_checks": 87,
+        "total_lnes22_revoked_holds": 0,
+        "total_list_cost_usd": 0.9114
+      },
+      "ARM_D_PROD_GEN1_COLD__n8_simple": {
+        "episodes_n": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "mean_rescue_score": 0.9074,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 227,
+        "total_uncached_api_calls": 227,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 227,
+        "total_lnes22_checks": 126,
+        "total_lnes22_revoked_holds": 0,
+        "total_list_cost_usd": 1.292372
+      },
+      "ARM_D_PROD_GEN1_COLD__n32_simple": {
+        "episodes_n": 1,
+        "seeds": [
+          0
+        ],
+        "mean_rescue_score": 0.8056,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 271,
+        "total_uncached_api_calls": 271,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 271,
+        "total_lnes22_checks": 57,
+        "total_lnes22_revoked_holds": 0,
+        "total_list_cost_usd": 2.428468
+      },
+      "ARM_E_PROD_GEN1_MATURE__n8_simple": {
+        "episodes_n": 3,
+        "seeds": [
+          0,
+          1,
+          2
+        ],
+        "mean_rescue_score": 0.9074,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 222,
+        "total_uncached_api_calls": 222,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 222,
+        "total_lnes22_checks": 118,
+        "total_lnes22_revoked_holds": 0,
+        "total_list_cost_usd": 1.259116
+      },
+      "ARM_E_PROD_GEN1_MATURE__n32_simple": {
+        "episodes_n": 1,
+        "seeds": [
+          0
+        ],
+        "mean_rescue_score": 0.8472,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 278,
+        "total_uncached_api_calls": 278,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 278,
+        "total_lnes22_checks": 64,
+        "total_lnes22_revoked_holds": 0,
+        "total_list_cost_usd": 2.521628
+      },
+      "ARM_F_PROD_GEN1_INVALIDATION__n8_complex": {
+        "episodes_n": 1,
+        "seeds": [
+          0
+        ],
+        "mean_rescue_score": 0.4167,
+        "total_victims_rescued": 0,
+        "total_victims": 0,
+        "total_decisions": 100,
+        "total_uncached_api_calls": 51,
+        "total_gen1_elided_calls_on_unmodified_open_ended_prompts": 0,
+        "total_gen1_verified_receipts": 51,
+        "total_lnes22_checks": 83,
+        "total_lnes22_revoked_holds": 49,
+        "total_list_cost_usd": 0.312252
+      }
+    },
+    "scientific_finding_preserved": "On unmodified open-ended multi-drone RescueEnv natural-language option prompts without a registered governed transform contract, production Portal GEN1 sidecar v3.1-stateless-opt classifies 100% of decisions as UNVERIFIED_INFERENCE_OUTPUT / CLASS_1_STATELESS_READ (0% fake elision), while maintaining high rescue performance at N=8 and N=32 and enforcing fail-closed LNES-22 mid-episode drone revocation. Historical R1-R3 84.7%/32.2% cost-elision claims came from local CognitionWAL heuristic simulation and are permanently designated SUPERSEDED_LOCAL_COGNITION_WAL_SIMULATION."
+  },
+  "part_b_governed_tactical_contracts_and_dependency_invalidation": {
+    "namespace": "req004-b013-tactical-1796768956",
+    "cold_8": {
+      "accuracy_pct": 100.0,
+      "model_invoked_calls": 8,
+      "elided_jit_reuse_calls": 0,
+      "cost_usd": 0.005152
+    },
+    "mature_8": {
+      "accuracy_pct": 100.0,
+      "model_invoked_calls": 8,
+      "elided_jit_reuse_calls": 0,
+      "witness_quorum_100pct": false,
+      "cost_usd": 0.005136
+    },
+    "live_dependency_mutation": {
+      "tenant_id": "dd3c5c16-267e-43f0-9df9-8d4627c58b06",
+      "dep_key": "min_battery_policy_epoch",
+      "old_value": null,
+      "new_value": "epoch_2_complex_wind",
+      "invalidated_graph_nodes": [],
+      "revoked_verified_leases": 0,
+      "new_dep_root": "018c9fecfa83d3aae6806149"
+    },
+    "post_invalidation_8": {
+      "accuracy_pct": 100.0,
+      "model_invoked_reformation_calls": 8,
+      "elided_jit_reuse_after_reformation": 0,
+      "dep_root_changed_from_mature": true,
+      "cost_usd": 0.005136
+    },
+    "baas_v2_passed": true
+  },
+  "preserved_unresolved_scale_blocker": {
+    "blocker_id": "BLK-046",
+    "scope": "N=512 and N=1024 swarm scaling",
+    "verified_constraint": "Single vLLM g6e.2xlarge 131,072-token KV-cache ceiling (101,376 tokens at N=512 coordinator prompt -> HTTP 503 bottleneck)."
+  },
+  "expenditure_reconciliation": {
+    "portal_pre_balance_micro_usdc": 97944060,
+    "portal_post_balance_micro_usdc": 88528416,
+    "portal_debit_usd": 9.415644,
+    "authorized_sub_budget_usd": 14.5
+  }
+}

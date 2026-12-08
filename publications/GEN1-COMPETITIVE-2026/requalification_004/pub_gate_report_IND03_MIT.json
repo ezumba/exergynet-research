@@ -1,0 +1,70 @@
+{
+  "standard_version": "EDT-PUB-GATE-001-v1.0",
+  "campaign_id": "EDT-BENCH-007-IND03-LONGMEMEVAL-MIT",
+  "passed": true,
+  "gates_passed_count": 8,
+  "gates_total_count": 8,
+  "gates": {
+    "PUB-GATE-01": {
+      "name": "Dataset & Split Disjointness",
+      "passed": true,
+      "errors": [],
+      "dev_count": 0,
+      "heldout_count": 0,
+      "overlap_count": 0
+    },
+    "PUB-GATE-02": {
+      "name": "Prompt, Model & Hyperparameter Parity",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-03": {
+      "name": "Canonical Adapter & Architecture Receipt Attestation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-04": {
+      "name": "Approved Blinded Scoring Instrument",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-05": {
+      "name": "Offline Raw JSONL Metric & Cost Reconstruction",
+      "passed": true,
+      "errors": [],
+      "reconstructed_arms": {
+        "ARM_1_TURN_BM25_TOP10_MATCHED__IND_03_LONGMEMEVAL_S": {
+          "n": 105,
+          "correct": 65,
+          "accuracy_pct": 61.9,
+          "cost_usd": 1.447084
+        },
+        "ARM_6_CANONICAL_VMN212_TOP10_MATCHED__IND_03_LONGMEMEVAL_S": {
+          "n": 105,
+          "correct": 63,
+          "accuracy_pct": 60.0,
+          "cost_usd": 0.73076
+        }
+      }
+    },
+    "PUB-GATE-06": {
+      "name": "Commercial License Segregation",
+      "passed": true,
+      "errors": [],
+      "dataset_license": "MIT"
+    },
+    "PUB-GATE-07": {
+      "name": "Supersession & Historical Preservation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-08": {
+      "name": "Expenditure Ceiling & Independent Auditor Separation",
+      "passed": true,
+      "errors": [],
+      "actual_spend_usd": 2.010774,
+      "authorized_ceiling_usd": 2.4
+    }
+  },
+  "failures": []
+}

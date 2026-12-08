@@ -1,0 +1,76 @@
+{
+  "standard_version": "EDT-PUB-GATE-001-v1.0",
+  "campaign_id": "EDT-BENCH-009-R3-CANONICAL-HELDOUT30-ERGO",
+  "passed": true,
+  "gates_passed_count": 8,
+  "gates_total_count": 8,
+  "gates": {
+    "PUB-GATE-01": {
+      "name": "Dataset & Split Disjointness",
+      "passed": true,
+      "errors": [],
+      "dev_count": 17,
+      "heldout_count": 30,
+      "overlap_count": 0
+    },
+    "PUB-GATE-02": {
+      "name": "Prompt, Model & Hyperparameter Parity",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-03": {
+      "name": "Canonical Adapter & Architecture Receipt Attestation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-04": {
+      "name": "Approved Blinded Scoring Instrument",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-05": {
+      "name": "Offline Raw JSONL Metric & Cost Reconstruction",
+      "passed": true,
+      "errors": [],
+      "reconstructed_arms": {
+        "HELDOUT30_A_NATIVE": {
+          "n": 30,
+          "correct": 25,
+          "accuracy_pct": 83.33,
+          "cost_usd": 4.555426
+        },
+        "HELDOUT30_B_003_TURN_VMN": {
+          "n": 30,
+          "correct": 22,
+          "accuracy_pct": 73.33,
+          "cost_usd": 0.191997
+        },
+        "HELDOUT30_B_008_HYBRID_RRF": {
+          "n": 30,
+          "correct": 22,
+          "accuracy_pct": 73.33,
+          "cost_usd": 0.454536
+        }
+      }
+    },
+    "PUB-GATE-06": {
+      "name": "Commercial License Segregation",
+      "passed": true,
+      "errors": [],
+      "dataset_license": "MIT"
+    },
+    "PUB-GATE-07": {
+      "name": "Supersession & Historical Preservation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-08": {
+      "name": "Expenditure Ceiling & Independent Auditor Separation",
+      "passed": true,
+      "errors": [],
+      "actual_spend_usd": 5.503061,
+      "authorized_ceiling_usd": 8.498863
+    }
+  },
+  "failures": []
+}

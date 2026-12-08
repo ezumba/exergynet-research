@@ -1,0 +1,70 @@
+{
+  "standard_version": "EDT-PUB-GATE-001-v1.0",
+  "campaign_id": "EDT-BENCH-013-PROD-GEN1-NATURESWARM",
+  "passed": true,
+  "gates_passed_count": 8,
+  "gates_total_count": 8,
+  "gates": {
+    "PUB-GATE-01": {
+      "name": "Dataset & Split Disjointness",
+      "passed": true,
+      "errors": [],
+      "dev_count": 0,
+      "heldout_count": 0,
+      "overlap_count": 0
+    },
+    "PUB-GATE-02": {
+      "name": "Prompt, Model & Hyperparameter Parity",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-03": {
+      "name": "Canonical Adapter & Architecture Receipt Attestation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-04": {
+      "name": "Approved Blinded Scoring Instrument",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-05": {
+      "name": "Offline Raw JSONL Metric & Cost Reconstruction",
+      "passed": true,
+      "errors": [],
+      "reconstructed_arms": {
+        "ARM_D_TACTICAL_PROD_GEN1_COLD": {
+          "n": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0,
+          "cost_usd": 0.005152
+        },
+        "ARM_E_TACTICAL_PROD_GEN1_MATURE": {
+          "n": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0,
+          "cost_usd": 0.005136
+        }
+      }
+    },
+    "PUB-GATE-06": {
+      "name": "Commercial License Segregation",
+      "passed": true,
+      "errors": [],
+      "dataset_license": "MIT"
+    },
+    "PUB-GATE-07": {
+      "name": "Supersession & Historical Preservation",
+      "passed": true,
+      "errors": []
+    },
+    "PUB-GATE-08": {
+      "name": "Expenditure Ceiling & Independent Auditor Separation",
+      "passed": true,
+      "errors": [],
+      "actual_spend_usd": 9.415644,
+      "authorized_ceiling_usd": 14.5
+    }
+  },
+  "failures": []
+}

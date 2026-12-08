@@ -1,10 +1,83 @@
 {
-  "index_version": "1.5",
+  "index_version": "1.6",
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
   "last_updated": "2026-12-08",
   "publications": [
+    {
+      "id": "EDT-BENCH-013-PROD-GEN1-R4",
+      "title": "EDT-BENCH-013 Canonical Requalification: Authenticated Production GEN1 Multi-Drone NatureSwarm & LNES-22 Authority",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24988978",
+      "concept_doi": "10.5281/zenodo.24961176",
+      "doi_url": "https://doi.org/10.5281/zenodo.24988978",
+      "zenodo_url": "https://zenodo.org/records/24988978",
+      "supersedes": [
+        "10.5281/zenodo.24979957",
+        "10.5281/zenodo.24976448",
+        "10.5281/zenodo.24961177"
+      ],
+      "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
+      "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-R3-2026/requalification_004/EDT_BENCH_013_PRODUCTION_GEN1_REQUALIFICATION_REPORT.md",
+      "status": "CANONICAL_QUALIFIED_PUB_GATE_01_TO_08_PASS"
+    },
+    {
+      "id": "EDT-BENCH-009-ERGO-R3-CANONICAL",
+      "title": "EDT-BENCH-009-R3 Consolidated Canonical GEN0 Requalification on Amazon Ergo 1.0 (BLK-042 Resolved)",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24988960",
+      "concept_doi": "10.5281/zenodo.24944379",
+      "doi_url": "https://doi.org/10.5281/zenodo.24988960",
+      "zenodo_url": "https://zenodo.org/records/24988960",
+      "supersedes": [
+        "10.5281/zenodo.24944380",
+        "10.5281/zenodo.24974310"
+      ],
+      "exergynet_url": "https://exergynet.org/research-edt-bench-009-ergo.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO",
+      "github_path": "publications/ERGO-COMPARATIVE-009-2026/requalification_004/EDT_BENCH_009_CONSOLIDATED_SUPERSESSION_AND_CLOSURE.md",
+      "status": "CANONICAL_QUALIFIED_GEN0_ONLY_PUB_GATE_01_TO_08_PASS"
+    },
+    {
+      "id": "EDT-BENCH-007-PCQ-COMPETITIVE-R2-CANONICAL",
+      "title": "EDT-BENCH-007 Canonical Attribution Correction, Unstructured Rescoring & Matched Turn-Level VMN@2.1.2 Requalification",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24988970",
+      "concept_doi": "10.5281/zenodo.24901527",
+      "doi_url": "https://doi.org/10.5281/zenodo.24988970",
+      "zenodo_url": "https://zenodo.org/records/24988970",
+      "supersedes": [
+        "10.5281/zenodo.24901528",
+        "10.5281/zenodo.24974305"
+      ],
+      "exergynet_url": "https://exergynet.org/research-edt-bench-007-competitive.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ-COMPETITIVE",
+      "github_path": "publications/GEN1-COMPETITIVE-2026/requalification_004/EDT_BENCH_007_CANONICAL_REQUALIFICATION_REPORT.md",
+      "status": "CANONICAL_QUALIFIED_PUB_GATE_01_TO_08_PASS"
+    },
+    {
+      "id": "EDT-BENCH-005-PIQ-CANONICAL-VMN212",
+      "title": "EDT-BENCH-005-PIQ Canonical VMN@2.1.2 Matched 500-Question Requalification & EPIES-001 Standard",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24988963",
+      "concept_doi": "10.5281/zenodo.24763045",
+      "doi_url": "https://doi.org/10.5281/zenodo.24988963",
+      "zenodo_url": "https://zenodo.org/records/24988963",
+      "supersedes": [
+        "10.5281/zenodo.24763046",
+        "10.5281/zenodo.24974300"
+      ],
+      "exergynet_url": "https://exergynet.org/research-edt-bench-005-piq.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ",
+      "github_path": "standards/EPIES-001/requalification_004/EDT_BENCH_005_CANONICAL_VMN_REQUALIFICATION_REPORT.md",
+      "status": "CANONICAL_QUALIFIED_PUB_GATE_01_TO_08_PASS"
+    },
     {
       "id": "EDT-BENCH-013-NATURESWARM-R3",
       "title": "EDT-BENCH-013-R3: Final Causal Qualification, Attribution Separation & Semantic LNES-22 Binding",
@@ -19,7 +92,7 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
       "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-R3-2026/EDT_BENCH_013_PUBLIC_RESEARCH_REPORT.md",
-      "status": "R3_FINAL_CAUSAL_AND_SEMANTIC_QUALIFICATION_STAGE3_CAP_BOUNDED"
+      "status": "SUPERSEDED_BY_10.5281/zenodo.24988978_LOCAL_COGNITION_WAL_HISTORICAL_PRESERVED"
     },
     {
       "id": "EDT-BENCH-013-NATURESWARM-R2",
@@ -34,7 +107,7 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
       "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-R2-2026/EDT_BENCH_013_PUBLIC_RESEARCH_REPORT.md",
-      "status": "R2_CAUSAL_INTEGRITY_AND_GEN1_TOOLS_QUALIFIED_STAGE3_CAP_BOUNDED"
+      "status": "SUPERSEDED_BY_10.5281/zenodo.24988978_LOCAL_COGNITION_WAL_HISTORICAL_PRESERVED"
     },
     {
       "id": "EDT-BENCH-013-NATURESWARM",
@@ -48,7 +121,7 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
       "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-2026/EDT_BENCH_013_PUBLIC_RESEARCH_REPORT.md",
-      "status": "STAGE_0_1_2_AND_GOVERNANCE_QUALIFIED_STAGE3_CAP_BOUNDED"
+      "status": "SUPERSEDED_BY_10.5281/zenodo.24988978_LOCAL_COGNITION_WAL_HISTORICAL_PRESERVED"
     },
     {
       "id": "CICA-H200-2026",
@@ -77,7 +150,7 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-009-ergo.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO",
       "github_path": "publications/ERGO-COMPARATIVE-009-2026/README.md",
-      "status": "R3_CANONICAL_GEN0_REQUALIFIED_GEN1_ERGO_PORTAL_BLOCKED",
+      "status": "SUPERSEDED_PILOT_V1_BY_R3_CANONICAL_10.5281/zenodo.24988960_HISTORICAL_PRESERVED",
       "zenodo_doi": "10.5281/zenodo.24944380",
       "zenodo_concept_doi": "10.5281/zenodo.24944379",
       "r1_reconciliation_path": "publications/ERGO-COMPARATIVE-009-2026/R1_RECONCILIATION.md",
@@ -122,7 +195,7 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-007-competitive.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-007-PCQ-COMPETITIVE",
       "github_path": "publications/GEN1-COMPETITIVE-2026/COMPETITIVE_PUBLIC_MANUSCRIPT.pdf",
-      "status": "PUBLIC_RELEASE_VERIFIED"
+      "status": "SUPERSEDED_V1_BY_CANONICAL_MATCHED_10.5281/zenodo.24988970_HISTORICAL_PRESERVED"
     },
     {
       "id": "EDT-BENCH-007-PCQ",
@@ -143,7 +216,7 @@
       "type": "benchmark_and_evaluation_standard",
       "title": "ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard",
       "date": "2026-12-02",
-      "status": "PUBLISHED",
+      "status": "SUPERSEDED_CANDIDATE_RC_BY_CANONICAL_VMN212_10.5281/zenodo.24988963_HISTORICAL_PRESERVED",
       "authorization_date": "2026-12-02",
       "license": "CC-BY-4.0 (report/data/spec); Apache-2.0 (validator/tooling)",
       "doi": "10.5281/zenodo.24763046",

@@ -46,13 +46,14 @@
       "exergynet_url": "https://exergynet.org/research-edt-bench-009-ergo.html",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO",
       "github_path": "publications/ERGO-COMPARATIVE-009-2026/README.md",
-      "status": "BUDGET_BOUNDED_QUALIFICATION_ADAPTER_CONFOUND_ISOLATED",
+      "status": "R3_CANONICAL_GEN0_REQUALIFIED_GEN1_ERGO_PORTAL_BLOCKED",
       "zenodo_doi": "10.5281/zenodo.24944380",
       "zenodo_concept_doi": "10.5281/zenodo.24944379",
       "r1_reconciliation_path": "publications/ERGO-COMPARATIVE-009-2026/R1_RECONCILIATION.md",
       "r2_full_report_path": "publications/ERGO-COMPARATIVE-009-2026/R2_FULL_REPORT.md",
       "r2_causal_audit_path": "publications/ERGO-COMPARATIVE-009-2026/R2_CAUSAL_AND_MATCHED_ECON_REPORT.md",
-      "architectural_fidelity_audit_path": "publications/ERGO-COMPARATIVE-009-2026/ARCHITECTURAL_FIDELITY_AUDIT_REPORT.md"
+      "architectural_fidelity_audit_path": "publications/ERGO-COMPARATIVE-009-2026/ARCHITECTURAL_FIDELITY_AUDIT_REPORT.md",
+      "r3_canonical_requalification_path": "publications/ERGO-COMPARATIVE-009-2026/R3_CANONICAL_REQUALIFICATION_REPORT.md"
     },
     {
       "id": "EPIES-001-TRACK-F",

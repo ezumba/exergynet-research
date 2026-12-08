@@ -1,0 +1,90 @@
+{
+  "order3_authentic_gen1_check": {
+    "ergo_on_portal_gen1": {
+      "http_status": 403,
+      "error_code": "STANDARD_INTERNAL_ONLY",
+      "error_message": "vanguard-standard is restricted to internal/capped entitlements. Use vanguard-pro ($4/$16 per 1M) or vanguard-ultra ($8/$32 per 1M).",
+      "blocker_registered": "BLK-046: Portal production GEN1 cannot route aws-bedrock/us.amazon.ergo-1.0"
+    },
+    "vanguard_pro_production_gen1_lifecycle": {
+      "cold": {
+        "http_status": 200,
+        "arch_header": null,
+        "usage": {
+          "prompt_tokens": 36,
+          "total_tokens": 136,
+          "completion_tokens": 100,
+          "prompt_tokens_details": null
+        },
+        "exergynet_receipt": null,
+        "output": "To convert from Celsius (C) to Fahrenheit (F), you can use the formula:\n\n\\[ F = C \\times \\frac{9}{5} + 32 \\]\n\nFor 25\u00b0C:\n\n\\[ F = 25 \\times \\frac{9}{5} + 32 \\]\n\\[ F = 45 + 32 \\]\n\\[ F = 77\u00b0F \\]\n\nSo, 25\u00b0C is equal to 77\u00b0F."
+      },
+      "mature_jit_reuse": {
+        "http_status": 200,
+        "arch_header": null,
+        "usage": {
+          "prompt_tokens": 36,
+          "total_tokens": 164,
+          "completion_tokens": 128,
+          "prompt_tokens_details": null
+        },
+        "exergynet_receipt": null,
+        "output": "To convert from Celsius (C) to Fahrenheit (F), you can use the formula:\n\n\\[ F = C \\times \\frac{9}{5} + 32 \\]\n\nGiven that the temperature is 42\u00b0C, we plug this into the formula:\n\n\\[ F = 42 \\times \\frac{9}{5} + 32 \\]\n\\[ F = 42 \\times 1.8 + 32 \\]\n\\[ F = 75.6 + 32 \\]\n\\[ F = 107.6 \\]\n\nSo, 42\u00b0C is equivalent to "
+      },
+      "new_transform_v2": {
+        "http_status": 200,
+        "arch_header": null,
+        "usage": {
+          "prompt_tokens": 37,
+          "total_tokens": 117,
+          "completion_tokens": 80,
+          "prompt_tokens_details": null
+        },
+        "exergynet_receipt": null,
+        "output": "To convert from Celsius (\u00b0C) to Kelvin (K), you simply add 273.15 to the temperature in Celsius. So for 100\u00b0C:\n\n\\[ K = \u00b0C + 273.15 \\]\n\nTherefore,\n\n\\[ 100\u00b0C + 273.15 = 373.15 K \\]"
+      }
+    }
+  },
+  "order4_pilot_30q_official_rescore": {
+    "summary": {
+      "A_NATIVE_30Q": {
+        "n": 30,
+        "lexical_correct": 13,
+        "lexical_acc_pct": 43.33,
+        "official_judge_correct": 23,
+        "official_judge_acc_pct": 76.67,
+        "single_session_preference_lexical": "0/5",
+        "single_session_preference_official_judge": "3/5"
+      },
+      "B_GEN0_009_30Q": {
+        "n": 30,
+        "lexical_correct": 7,
+        "lexical_acc_pct": 23.33,
+        "official_judge_correct": 11,
+        "official_judge_acc_pct": 36.67,
+        "single_session_preference_lexical": "0/5",
+        "single_session_preference_official_judge": "2/5"
+      },
+      "C1_GEN1_COLD_30Q": {
+        "n": 30,
+        "lexical_correct": 8,
+        "lexical_acc_pct": 26.67,
+        "official_judge_correct": 11,
+        "official_judge_acc_pct": 36.67,
+        "single_session_preference_lexical": "0/5",
+        "single_session_preference_official_judge": "2/5"
+      },
+      "C2_GEN1_MATURE_30Q": {
+        "n": 30,
+        "lexical_correct": 7,
+        "lexical_acc_pct": 23.33,
+        "official_judge_correct": 11,
+        "official_judge_acc_pct": 36.67,
+        "single_session_preference_lexical": "0/5",
+        "single_session_preference_official_judge": "2/5"
+      }
+    },
+    "judge_http_errors": 0,
+    "note": "Zero-error 42 RPM blinded vanguard-ultra official get_anscheck_prompt() rescore on 30Q pilot pred_preview (up to 180 chars); original lexical scores preserved."
+  }
+}

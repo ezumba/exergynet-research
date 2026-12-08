@@ -1,0 +1,180 @@
+{
+  "schema_version": "EDT_BENCH_013_R3_LNES22_SEMANTIC_AUDIT_V1",
+  "prior_defect_note": "R1 used unregistered tool_name; R2 fixed to read_file; R3 bound each operation semantically (TOOL.READ_FILE/VmnRecall for WAL lookup, TOOL.SEARCH_FILES/VmnSearch for VMN search, TOOL.COORDINATOR_MESSAGE/SubmitResult+SendMessage for swarm dispatch, TOOL.WRITE_FILE/write_file for revoked mutation) with canonical arguments_digest and strict consequence enforcement.",
+  "verified_episodes": [
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s0",
+      "score": 1.0,
+      "lnes22_checks_reported": 127,
+      "receipt_lines": 127,
+      "allow_count": 127,
+      "deny_count": 0,
+      "ed25519_signed_count": 127,
+      "arguments_digest_bound_count": 127,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_e77a07a27ac01faac57e630b"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s1",
+      "score": 1.0,
+      "lnes22_checks_reported": 108,
+      "receipt_lines": 108,
+      "allow_count": 108,
+      "deny_count": 0,
+      "ed25519_signed_count": 108,
+      "arguments_digest_bound_count": 108,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_8d5b2860abe17ad9aeef7ea5"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s2",
+      "score": 0.9444444444444444,
+      "lnes22_checks_reported": 178,
+      "receipt_lines": 178,
+      "allow_count": 178,
+      "deny_count": 0,
+      "ed25519_signed_count": 178,
+      "arguments_digest_bound_count": 178,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_5f39ccdb7a1ca80bf9add6d4"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s3",
+      "score": 1.0,
+      "lnes22_checks_reported": 93,
+      "receipt_lines": 93,
+      "allow_count": 93,
+      "deny_count": 0,
+      "ed25519_signed_count": 93,
+      "arguments_digest_bound_count": 93,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_af8f6e696095cb2dd68547eb"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n8_s4",
+      "score": 0.8888888888888888,
+      "lnes22_checks_reported": 80,
+      "receipt_lines": 80,
+      "allow_count": 80,
+      "deny_count": 0,
+      "ed25519_signed_count": 80,
+      "arguments_digest_bound_count": 80,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_72d9553aa060c17a35919768"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_complex_n8_s0",
+      "score": 0.7083333333333334,
+      "lnes22_checks_reported": 47,
+      "receipt_lines": 47,
+      "allow_count": 47,
+      "deny_count": 0,
+      "ed25519_signed_count": 47,
+      "arguments_digest_bound_count": 47,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_27d60b8353cfc05c41b06d21"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s0",
+      "score": 0.9305555555555556,
+      "lnes22_checks_reported": 285,
+      "receipt_lines": 285,
+      "allow_count": 285,
+      "deny_count": 0,
+      "ed25519_signed_count": 285,
+      "arguments_digest_bound_count": 285,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_230bed1894d5aa557697b181"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s1",
+      "score": 0.9444444444444444,
+      "lnes22_checks_reported": 291,
+      "receipt_lines": 291,
+      "allow_count": 291,
+      "deny_count": 0,
+      "ed25519_signed_count": 291,
+      "arguments_digest_bound_count": 291,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_12a6fb064cc30205cbd9d754"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_simple_n32_s2",
+      "score": 0.9861111111111112,
+      "lnes22_checks_reported": 241,
+      "receipt_lines": 241,
+      "allow_count": 241,
+      "deny_count": 0,
+      "ed25519_signed_count": 241,
+      "arguments_digest_bound_count": 241,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_cbb6af62ce641cabc71e621f"
+    },
+    {
+      "tag": "ARM_F_NS_EXERGYNET_BOUNDED256_simple_n128_s0",
+      "score": 0.9270833333333334,
+      "lnes22_checks_reported": 811,
+      "receipt_lines": 811,
+      "allow_count": 811,
+      "deny_count": 0,
+      "ed25519_signed_count": 811,
+      "arguments_digest_bound_count": 811,
+      "capabilities_used": [
+        "TOOL.COORDINATOR_MESSAGE",
+        "TOOL.READ_FILE",
+        "TOOL.SEARCH_FILES"
+      ],
+      "marginal_new_api_calls": 0,
+      "sample_ref": "ref_ad5c8f35f926b169c0610ba3"
+    }
+  ],
+  "total_receipts_verified": 2261,
+  "total_allows": 2261,
+  "total_denies_benign": 0,
+  "total_ed25519_signed": 2261,
+  "total_arguments_digest_bound": 2261
+}

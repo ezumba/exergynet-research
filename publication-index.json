@@ -6,6 +6,22 @@
   "last_updated": "2026-12-08",
   "publications": [
     {
+      "id": "EDT-BENCH-013-NATURESWARM-R3",
+      "title": "EDT-BENCH-013-R3: Final Causal Qualification, Attribution Separation & Semantic LNES-22 Binding",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-08",
+      "doi": "10.5281/zenodo.24979957",
+      "concept_doi": "10.5281/zenodo.24961176",
+      "doi_url": "https://doi.org/10.5281/zenodo.24979957",
+      "zenodo_url": "https://zenodo.org/records/24979957",
+      "supersedes_r2_doi": "10.5281/zenodo.24976448",
+      "supersedes_r1_doi": "10.5281/zenodo.24961177",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
+      "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-R3-2026/EDT_BENCH_013_PUBLIC_RESEARCH_REPORT.md",
+      "status": "R3_FINAL_CAUSAL_AND_SEMANTIC_QUALIFICATION_STAGE3_CAP_BOUNDED"
+    },
+    {
       "id": "EDT-BENCH-013-NATURESWARM-R2",
       "title": "EDT-BENCH-013-R2: Causal Integrity, Multi-Seed Scaling, and GEN1 Tool-Calling Remediation",
       "type": "scientific_benchmark_report",

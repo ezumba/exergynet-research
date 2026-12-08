@@ -1,0 +1,950 @@
+{
+  "schema_version": "EDT_BENCH_013_POPULATION_SCALING_V1",
+  "generated_utc": "2026-12-08T13:50:54.789295+00:00",
+  "live_checkpoints_verified": [
+    8,
+    32,
+    128
+  ],
+  "live_checkpoints_blocked_on_cap": [
+    512,
+    1024
+  ],
+  "track_a_vanguard_pro_paired": {
+    "n_8": {
+      "ARM_A_COORDINATOR": {
+        "status": "COMPLETED",
+        "score": 0.7222222222222222,
+        "llm_calls": 22,
+        "total_decisions": 22,
+        "wal_elided": 0,
+        "total_tokens": 22854,
+        "list_tariff_cost_usd": 0.111564,
+        "cost_per_verified_outcome_usd": 0.154473,
+        "lnes22_checks": 0
+      },
+      "ARM_B_NATURESWARM": {
+        "status": "COMPLETED",
+        "score": 0.9444444444444444,
+        "llm_calls": 77,
+        "total_decisions": 77,
+        "wal_elided": 0,
+        "total_tokens": 95085,
+        "list_tariff_cost_usd": 0.446868,
+        "cost_per_verified_outcome_usd": 0.473154,
+        "lnes22_checks": 0
+      },
+      "ARM_C_GEN0_COORD": {
+        "status": "COMPLETED",
+        "score": 0.7222222222222222,
+        "llm_calls": 22,
+        "total_decisions": 22,
+        "wal_elided": 0,
+        "total_tokens": 22854,
+        "list_tariff_cost_usd": 0.111564,
+        "cost_per_verified_outcome_usd": 0.154473,
+        "lnes22_checks": 0
+      },
+      "ARM_C_GEN0_NS": {
+        "status": "COMPLETED",
+        "score": 0.9444444444444444,
+        "llm_calls": 77,
+        "total_decisions": 77,
+        "wal_elided": 0,
+        "total_tokens": 95085,
+        "list_tariff_cost_usd": 0.446868,
+        "cost_per_verified_outcome_usd": 0.473154,
+        "lnes22_checks": 0
+      },
+      "ARM_D_GEN1_COLD": {
+        "status": "COMPLETED",
+        "score": 0.8888888888888888,
+        "llm_calls": 81,
+        "total_decisions": 81,
+        "wal_elided": 0,
+        "total_tokens": 102207,
+        "list_tariff_cost_usd": 0.46878,
+        "cost_per_verified_outcome_usd": 0.527378,
+        "lnes22_checks": 0
+      },
+      "ARM_E1_GEN1_MATURE_REPEAT": {
+        "status": "COMPLETED",
+        "score": 1.0,
+        "llm_calls": 46,
+        "total_decisions": 96,
+        "wal_elided": 50,
+        "total_tokens": 57997,
+        "list_tariff_cost_usd": 0.272452,
+        "cost_per_verified_outcome_usd": 0.272452,
+        "lnes22_checks": 0
+      },
+      "ARM_F_NS_EXERGYNET": {
+        "status": "COMPLETED",
+        "score": 1.0,
+        "llm_calls": 46,
+        "total_decisions": 96,
+        "wal_elided": 50,
+        "total_tokens": 57997,
+        "list_tariff_cost_usd": 0.272452,
+        "cost_per_verified_outcome_usd": 0.272452,
+        "lnes22_checks": 74
+      },
+      "delta_GEN1_MATURE_vs_NATIVE_NS": {
+        "score_pp_delta": 5.56,
+        "llm_call_reduction_pct": 40.26,
+        "token_reduction_pct": 39.01,
+        "list_cost_reduction_pct": 39.03
+      },
+      "delta_ARM_F_vs_NATIVE_NS": {
+        "score_pp_delta": 5.56,
+        "llm_call_reduction_pct": 40.26,
+        "token_reduction_pct": 39.01,
+        "lnes22_checks": 74
+      }
+    },
+    "n_32": {
+      "ARM_A_COORDINATOR": {
+        "status": "COMPLETED",
+        "score": 0.5,
+        "llm_calls": 25,
+        "total_decisions": 25,
+        "wal_elided": 0,
+        "total_tokens": 87278,
+        "list_tariff_cost_usd": 0.392204,
+        "cost_per_verified_outcome_usd": 0.784408,
+        "lnes22_checks": 0
+      },
+      "ARM_B_NATURESWARM": {
+        "status": "COMPLETED",
+        "score": 0.8611111111111112,
+        "llm_calls": 313,
+        "total_decisions": 313,
+        "wal_elided": 0,
+        "total_tokens": 476362,
+        "list_tariff_cost_usd": 2.150332,
+        "cost_per_verified_outcome_usd": 2.49716,
+        "lnes22_checks": 0
+      },
+      "ARM_C_GEN0_COORD": {
+        "status": "COMPLETED",
+        "score": 0.5,
+        "llm_calls": 25,
+        "total_decisions": 25,
+        "wal_elided": 0,
+        "total_tokens": 87278,
+        "list_tariff_cost_usd": 0.392204,
+        "cost_per_verified_outcome_usd": 0.784408,
+        "lnes22_checks": 0
+      },
+      "ARM_E_GEN1_MATURE": {
+        "status": "COMPLETED",
+        "score": 0.9305555555555556,
+        "llm_calls": 198,
+        "total_decisions": 311,
+        "wal_elided": 113,
+        "total_tokens": 311369,
+        "list_tariff_cost_usd": 1.40834,
+        "cost_per_verified_outcome_usd": 1.51344,
+        "lnes22_checks": 0
+      },
+      "ARM_F_NS_EXERGYNET": {
+        "status": "COMPLETED",
+        "score": 0.9305555555555556,
+        "llm_calls": 198,
+        "total_decisions": 311,
+        "wal_elided": 113,
+        "total_tokens": 311369,
+        "list_tariff_cost_usd": 1.40834,
+        "cost_per_verified_outcome_usd": 1.51344,
+        "lnes22_checks": 166
+      },
+      "delta_GEN1_MATURE_vs_NATIVE_NS": {
+        "score_pp_delta": 6.94,
+        "llm_call_reduction_pct": 36.74,
+        "token_reduction_pct": 34.64,
+        "list_cost_reduction_pct": 34.51
+      },
+      "delta_ARM_F_vs_NATIVE_NS": {
+        "score_pp_delta": 6.94,
+        "llm_call_reduction_pct": 36.74,
+        "token_reduction_pct": 34.64,
+        "lnes22_checks": 166
+      }
+    },
+    "n_128": {
+      "ARM_A_COORDINATOR": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 0,
+        "total_decisions": 0,
+        "wal_elided": 0,
+        "total_tokens": 0,
+        "list_tariff_cost_usd": 0.0,
+        "cost_per_verified_outcome_usd": null,
+        "lnes22_checks": 0
+      },
+      "ARM_B_NATURESWARM": {
+        "status": "COMPLETED",
+        "score": 0.90625,
+        "llm_calls": 1196,
+        "total_decisions": 1196,
+        "wal_elided": 0,
+        "total_tokens": 1916699,
+        "list_tariff_cost_usd": 8.601572,
+        "cost_per_verified_outcome_usd": 9.49139,
+        "lnes22_checks": 0
+      },
+      "ARM_C_GEN0_COORD": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 0,
+        "total_decisions": 0,
+        "wal_elided": 0,
+        "total_tokens": 0,
+        "list_tariff_cost_usd": 0.0,
+        "cost_per_verified_outcome_usd": null,
+        "lnes22_checks": 0
+      },
+      "ARM_C_GEN0_NS": {
+        "status": "COMPLETED",
+        "score": 0.90625,
+        "llm_calls": 1196,
+        "total_decisions": 1196,
+        "wal_elided": 0,
+        "total_tokens": 1916699,
+        "list_tariff_cost_usd": 8.601572,
+        "cost_per_verified_outcome_usd": 9.49139,
+        "lnes22_checks": 0
+      },
+      "ARM_E_GEN1_MATURE": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 229,
+        "total_decisions": 488,
+        "wal_elided": 259,
+        "total_tokens": 395281,
+        "list_tariff_cost_usd": 1.777984,
+        "cost_per_verified_outcome_usd": null,
+        "lnes22_checks": 0
+      },
+      "ARM_E_GEN1_MATURE_BOUNDED256": {
+        "status": "COMPLETED",
+        "score": 0.9270833333333334,
+        "llm_calls": 899,
+        "total_decisions": 1272,
+        "wal_elided": 373,
+        "total_tokens": 1546433,
+        "list_tariff_cost_usd": 6.918968,
+        "cost_per_verified_outcome_usd": 7.463156,
+        "lnes22_checks": 0
+      },
+      "ARM_F_NS_EXERGYNET_BOUNDED256": {
+        "status": "COMPLETED",
+        "score": 0.9270833333333334,
+        "llm_calls": 899,
+        "total_decisions": 1272,
+        "wal_elided": 373,
+        "total_tokens": 1546433,
+        "list_tariff_cost_usd": 6.918968,
+        "cost_per_verified_outcome_usd": 7.463156,
+        "lnes22_checks": 432
+      },
+      "delta_GEN1_MATURE_vs_NATIVE_NS": {
+        "score_pp_delta": 2.08,
+        "llm_call_reduction_pct": 24.83,
+        "token_reduction_pct": 19.32,
+        "list_cost_reduction_pct": 19.56
+      },
+      "delta_ARM_F_vs_NATIVE_NS": {
+        "score_pp_delta": 2.08,
+        "llm_call_reduction_pct": 24.83,
+        "token_reduction_pct": 19.32,
+        "lnes22_checks": 432
+      }
+    }
+  },
+  "track_b_gemini_3_1_flash_lite": [
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-128",
+      "design": "coordinator",
+      "seed": "0",
+      "score": "0.6458333333333334",
+      "calls": "29",
+      "prompt_tokens": "345027",
+      "output_tokens": "13320",
+      "cost_usd": "0.106237"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-128",
+      "design": "natureswarm-neighbour-fade10",
+      "seed": "0",
+      "score": "0.8888888888888888",
+      "calls": "1314",
+      "prompt_tokens": "2035735",
+      "output_tokens": "97877",
+      "cost_usd": "0.655749"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-32",
+      "design": "coordinator",
+      "seed": "0",
+      "score": "0.7777777777777778",
+      "calls": "25",
+      "prompt_tokens": "85708",
+      "output_tokens": "3806",
+      "cost_usd": "0.027136"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-32",
+      "design": "natureswarm-neighbour-fade10",
+      "seed": "0",
+      "score": "0.875",
+      "calls": "315",
+      "prompt_tokens": "444115",
+      "output_tokens": "23146",
+      "cost_usd": "0.145748"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-8",
+      "design": "coordinator",
+      "seed": "0",
+      "score": "1.0",
+      "calls": "21",
+      "prompt_tokens": "20617",
+      "output_tokens": "1929",
+      "cost_usd": "0.008048"
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "cell": "simple-8",
+      "design": "natureswarm-neighbour-fade10",
+      "seed": "0",
+      "score": "0.8888888888888888",
+      "calls": "73",
+      "prompt_tokens": "88877",
+      "output_tokens": "5115",
+      "cost_usd": "0.029892"
+    }
+  ],
+  "scaling_exponents_and_stage3_projections": {
+    "ARM_B_NATIVE_NS": {
+      "observed_points": [
+        {
+          "n": 8,
+          "tokens": 95085,
+          "list_cost_usd": 0.446868,
+          "score": 0.9444444444444444
+        },
+        {
+          "n": 32,
+          "tokens": 476362,
+          "list_cost_usd": 2.150332,
+          "score": 0.8611111111111112
+        },
+        {
+          "n": 128,
+          "tokens": 1916699,
+          "list_cost_usd": 8.601572,
+          "score": 0.90625
+        }
+      ],
+      "token_scaling_exponent_alpha": 1.0833,
+      "cost_scaling_exponent_alpha": 1.0667,
+      "scaling_regime": "near-linear",
+      "projected_512_drones_1ep_vanguard_pro_usd": 38.92,
+      "projected_1024_drones_1ep_vanguard_pro_usd": 81.52
+    },
+    "ARM_E_GEN1_MATURE": {
+      "observed_points": [
+        {
+          "n": 8,
+          "tokens": 57997,
+          "list_cost_usd": 0.272452,
+          "score": 1.0
+        },
+        {
+          "n": 32,
+          "tokens": 311369,
+          "list_cost_usd": 1.40834,
+          "score": 0.9305555555555556
+        },
+        {
+          "n": 128,
+          "tokens": 1546433,
+          "list_cost_usd": 6.918968,
+          "score": 0.9270833333333334
+        }
+      ],
+      "token_scaling_exponent_alpha": 1.1842,
+      "cost_scaling_exponent_alpha": 1.1666,
+      "scaling_regime": "superlinear",
+      "projected_512_drones_1ep_vanguard_pro_usd": 35.16,
+      "projected_1024_drones_1ep_vanguard_pro_usd": 78.94
+    },
+    "ARM_F_NS_EXERGYNET": {
+      "observed_points": [
+        {
+          "n": 8,
+          "tokens": 57997,
+          "list_cost_usd": 0.272452,
+          "score": 1.0
+        },
+        {
+          "n": 32,
+          "tokens": 311369,
+          "list_cost_usd": 1.40834,
+          "score": 0.9305555555555556
+        },
+        {
+          "n": 128,
+          "tokens": 1546433,
+          "list_cost_usd": 6.918968,
+          "score": 0.9270833333333334
+        }
+      ],
+      "token_scaling_exponent_alpha": 1.1842,
+      "cost_scaling_exponent_alpha": 1.1666,
+      "scaling_regime": "superlinear",
+      "projected_512_drones_1ep_vanguard_pro_usd": 35.16,
+      "projected_1024_drones_1ep_vanguard_pro_usd": 78.94
+    }
+  },
+  "stage3_offline_classic_qualification": {
+    "schema_version": "EDT_BENCH_013_STAGE3_OFFLINE_V1",
+    "note": "Model-free classic policy ONLY; not live LLM inference.",
+    "runs": [
+      {
+        "n_drones": 512,
+        "design": "natureswarm-neighbour-fade10",
+        "policy": "classic (offline rule-based)",
+        "score": 0.8029513888888888,
+        "calls_simulated": 4565,
+        "wall_s": 125.93
+      },
+      {
+        "n_drones": 512,
+        "design": "greedy-planner",
+        "policy": "classic (offline rule-based)",
+        "score": 0.9453125,
+        "calls_simulated": 0,
+        "wall_s": 118.369
+      },
+      {
+        "n_drones": 1024,
+        "design": "natureswarm-neighbour-fade10",
+        "policy": "classic (offline rule-based)",
+        "score": 0.78515625,
+        "calls_simulated": 8946,
+        "wall_s": 447.95
+      },
+      {
+        "n_drones": 1024,
+        "design": "greedy-planner",
+        "policy": "classic (offline rule-based)",
+        "score": 0.9574652777777778,
+        "calls_simulated": 0,
+        "wall_s": 449.561
+      }
+    ]
+  },
+  "r2_multi_seed_statistics": {
+    "N_8_5_seeds": {
+      "n_paired_seeds": 5,
+      "arm_a_coordinator_score_pct": {
+        "n": 5,
+        "mean": 80.0,
+        "sd": 17.8298,
+        "ci95_half_width": 22.1382,
+        "ci95": [
+          57.8618,
+          102.1382
+        ],
+        "values": [
+          72.2222,
+          55.5556,
+          94.4444,
+          100.0,
+          77.7778
+        ]
+      },
+      "arm_b_native_ns_score_pct": {
+        "n": 5,
+        "mean": 90.0,
+        "sd": 8.2402,
+        "ci95_half_width": 10.2314,
+        "ci95": [
+          79.7686,
+          100.2314
+        ],
+        "values": [
+          94.4444,
+          88.8889,
+          88.8889,
+          100.0,
+          77.7778
+        ]
+      },
+      "arm_e_gen1_mature_score_pct": {
+        "n": 5,
+        "mean": 96.6667,
+        "sd": 4.969,
+        "ci95_half_width": 6.1698,
+        "ci95": [
+          90.4969,
+          102.8364
+        ],
+        "values": [
+          100.0,
+          100.0,
+          94.4444,
+          100.0,
+          88.8889
+        ]
+      },
+      "arm_f_ns_exergynet_score_pct": {
+        "n": 5,
+        "mean": 96.6667,
+        "sd": 4.969,
+        "ci95_half_width": 6.1698,
+        "ci95": [
+          90.4969,
+          102.8364
+        ],
+        "values": [
+          100.0,
+          100.0,
+          94.4444,
+          100.0,
+          88.8889
+        ]
+      },
+      "paired_delta_b_vs_a_pp": {
+        "n": 5,
+        "mean": 10.0,
+        "sd": 16.8508,
+        "ci95_half_width": 20.9227,
+        "ci95": [
+          -10.9227,
+          30.9227
+        ],
+        "values": [
+          22.2222,
+          33.3333,
+          -5.5556,
+          0.0,
+          0.0
+        ]
+      },
+      "paired_delta_e_vs_b_pp": {
+        "n": 5,
+        "mean": 6.6667,
+        "sd": 4.6481,
+        "ci95_half_width": 5.7713,
+        "ci95": [
+          0.8954,
+          12.438
+        ],
+        "values": [
+          5.5556,
+          11.1111,
+          5.5556,
+          0.0,
+          11.1111
+        ]
+      },
+      "paired_llm_call_reduction_e_vs_b_pct": {
+        "n": 5,
+        "mean": 41.553,
+        "sd": 7.6594,
+        "ci95_half_width": 9.5102,
+        "ci95": [
+          32.0428,
+          51.0632
+        ],
+        "values": [
+          40.2597,
+          40.2439,
+          53.6585,
+          41.25,
+          32.3529
+        ]
+      },
+      "paired_token_reduction_e_vs_b_pct": {
+        "n": 5,
+        "mean": 39.8818,
+        "sd": 7.9172,
+        "ci95_half_width": 9.8304,
+        "ci95": [
+          30.0515,
+          49.7122
+        ],
+        "values": [
+          39.0051,
+          36.6208,
+          52.8066,
+          39.5915,
+          31.3852
+        ]
+      },
+      "paired_list_cost_reduction_e_vs_b_pct": {
+        "n": 5,
+        "mean": 39.9366,
+        "sd": 8.0928,
+        "ci95_half_width": 10.0484,
+        "ci95": [
+          29.8882,
+          49.985
+        ],
+        "values": [
+          39.0308,
+          36.7452,
+          52.8685,
+          40.2473,
+          30.7912
+        ]
+      }
+    },
+    "N_32_3_seeds": {
+      "n_paired_seeds": 3,
+      "arm_a_coordinator_score_pct": {
+        "n": 3,
+        "mean": 61.1111,
+        "sd": 21.6951,
+        "ci95_half_width": 53.8943,
+        "ci95": [
+          7.2168,
+          115.0054
+        ],
+        "values": [
+          50.0,
+          47.2222,
+          86.1111
+        ]
+      },
+      "arm_b_native_ns_score_pct": {
+        "n": 3,
+        "mean": 93.9815,
+        "sd": 6.8512,
+        "ci95_half_width": 17.0196,
+        "ci95": [
+          76.9619,
+          111.0011
+        ],
+        "values": [
+          86.1111,
+          98.6111,
+          97.2222
+        ]
+      },
+      "arm_e_gen1_mature_score_pct": {
+        "n": 3,
+        "mean": 95.3704,
+        "sd": 2.8912,
+        "ci95_half_width": 7.1822,
+        "ci95": [
+          88.1881,
+          102.5526
+        ],
+        "values": [
+          93.0556,
+          94.4444,
+          98.6111
+        ]
+      },
+      "arm_f_ns_exergynet_score_pct": {
+        "n": 3,
+        "mean": 95.3704,
+        "sd": 2.8912,
+        "ci95_half_width": 7.1822,
+        "ci95": [
+          88.1881,
+          102.5526
+        ],
+        "values": [
+          93.0556,
+          94.4444,
+          98.6111
+        ]
+      },
+      "paired_delta_b_vs_a_pp": {
+        "n": 3,
+        "mean": 32.8704,
+        "sd": 20.3335,
+        "ci95_half_width": 50.5118,
+        "ci95": [
+          -17.6414,
+          83.3822
+        ],
+        "values": [
+          36.1111,
+          51.3889,
+          11.1111
+        ]
+      },
+      "paired_delta_e_vs_b_pp": {
+        "n": 3,
+        "mean": 1.3889,
+        "sd": 5.5556,
+        "ci95_half_width": 13.8009,
+        "ci95": [
+          -12.412,
+          15.1898
+        ],
+        "values": [
+          6.9444,
+          -4.1667,
+          1.3889
+        ]
+      },
+      "paired_llm_call_reduction_e_vs_b_pct": {
+        "n": 3,
+        "mean": 28.5489,
+        "sd": 7.591,
+        "ci95_half_width": 18.8572,
+        "ci95": [
+          9.6917,
+          47.4061
+        ],
+        "values": [
+          36.7412,
+          27.1523,
+          21.7532
+        ]
+      },
+      "paired_token_reduction_e_vs_b_pct": {
+        "n": 3,
+        "mean": 24.8207,
+        "sd": 9.8752,
+        "ci95_half_width": 24.5317,
+        "ci95": [
+          0.289,
+          49.3524
+        ],
+        "values": [
+          34.6361,
+          24.9395,
+          14.8866
+        ]
+      },
+      "paired_list_cost_reduction_e_vs_b_pct": {
+        "n": 3,
+        "mean": 24.8697,
+        "sd": 9.4649,
+        "ci95_half_width": 23.5123,
+        "ci95": [
+          1.3575,
+          48.382
+        ],
+        "values": [
+          34.5059,
+          24.5172,
+          15.5861
+        ]
+      }
+    },
+    "N_128_unbounded_700": {
+      "ARM_A_COORDINATOR_s0": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 0,
+        "wal_elided": 0,
+        "total_tokens": 0,
+        "list_cost_usd": 0.0,
+        "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+      },
+      "ARM_C_GEN0_COORD_s0": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 0,
+        "wal_elided": 0,
+        "total_tokens": 0,
+        "list_cost_usd": 0.0,
+        "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+      },
+      "ARM_B_NATURESWARM_s0": {
+        "status": "COMPLETED",
+        "score": 0.90625,
+        "llm_calls": 1196,
+        "wal_elided": 0,
+        "total_tokens": 1916699,
+        "list_cost_usd": 8.601572,
+        "error": ""
+      },
+      "ARM_C_GEN0_NS_s0": {
+        "status": "COMPLETED",
+        "score": 0.90625,
+        "llm_calls": 1196,
+        "wal_elided": 0,
+        "total_tokens": 1916699,
+        "list_cost_usd": 8.601572,
+        "error": ""
+      },
+      "ARM_E_GEN1_MATURE_s0_FAILED_700": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 229,
+        "wal_elided": 259,
+        "total_tokens": 395281,
+        "list_cost_usd": 1.777984,
+        "error": "PORTAL_RETRY_EXHAUSTED: HTTP 503: {\"error\":{\"code\":\"GEN1_SIDECAR_UNAVAILABLE\",\"message\":\"GEN1 cognitive sidecar unavailable.\"}}"
+      }
+    },
+    "N_128_bounded256_sensitivity": {
+      "causal_status": "UNMATCHED_SENSITIVITY_CONTROL_CAP_BLOCKED",
+      "reason": "ARM_E_GEN1_MATURE_BOUNDED256 and ARM_F_NS_EXERGYNET_BOUNDED256 completed s0 (92.7%), while matched control ARM_B_NATURESWARM_BOUNDED256 hit Portal $50.00/24h DAILY_SPEND_CAP_EXCEEDED after 290 decisions ($49.978 / $50.00). Must NOT be reported as a strictly matched 128-agent causal comparison until ARM_B_BOUNDED256 finishes.",
+      "records": {
+        "ARM_B_NATURESWARM_BOUNDED256_s0": {
+          "status": "FAILED_INFRA_OR_TIMEOUT",
+          "score": 0.0,
+          "llm_calls": 290,
+          "wal_elided": 0,
+          "total_tokens": 409507,
+          "list_cost_usd": 1.85968,
+          "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49978140,\"daily_cap_micro\":50000000}"
+        },
+        "ARM_E_GEN1_MATURE_BOUNDED256_s0": {
+          "status": "COMPLETED",
+          "score": 0.9270833333333334,
+          "llm_calls": 899,
+          "wal_elided": 373,
+          "total_tokens": 1546433,
+          "list_cost_usd": 6.918968,
+          "error": ""
+        },
+        "ARM_F_NS_EXERGYNET_BOUNDED256_s0": {
+          "status": "COMPLETED",
+          "score": 0.9270833333333334,
+          "llm_calls": 899,
+          "wal_elided": 373,
+          "total_tokens": 1546433,
+          "list_cost_usd": 6.918968,
+          "error": ""
+        },
+        "ARM_B_NATURESWARM_BOUNDED256_s1": {
+          "status": "FAILED_INFRA_OR_TIMEOUT",
+          "score": 0.0,
+          "llm_calls": 0,
+          "wal_elided": 0,
+          "total_tokens": 29549,
+          "list_cost_usd": 0.135344,
+          "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49991428,\"daily_cap_micro\":50000000}"
+        },
+        "ARM_E_GEN1_MATURE_BOUNDED256_s1": {
+          "status": "FAILED_INFRA_OR_TIMEOUT",
+          "score": 0.0,
+          "llm_calls": 12,
+          "wal_elided": 151,
+          "total_tokens": 26411,
+          "list_cost_usd": 0.119564,
+          "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49987652, \"daily_cap_micro\": 50000000}"
+        },
+        "ARM_F_NS_EXERGYNET_BOUNDED256_s1": {
+          "status": "FAILED_INFRA_OR_TIMEOUT",
+          "score": 0.0,
+          "llm_calls": 12,
+          "wal_elided": 151,
+          "total_tokens": 26411,
+          "list_cost_usd": 0.119564,
+          "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49975920, \"daily_cap_micro\": 50000000}"
+        }
+      }
+    }
+  },
+  "stage3_expenditure_projection": {
+    "schema_version": "EDT_BENCH_013_R2_STAGE3_EXPENDITURE_PROJECTION_V1",
+    "generated_utc": "2026-12-08T13:50:54.789295+00:00",
+    "blocker_preserved": "BLK-046",
+    "rolling_cap_policy": "Portal daily per-account spending cap strictly observed ($50.00/24h); NOT raised without Trustee authorization.",
+    "fitted_scaling_exponents": {
+      "ARM_B_alpha_cost": 1.0664,
+      "ARM_E_alpha_cost": 1.1737
+    },
+    "stage3_512_agents": {
+      "3_seed_pilot": {
+        "agents": 512,
+        "repetitions_per_arm": 3,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 6.83,
+          "ARM_B_NS": 38.83,
+          "ARM_C_GEN0_NS": 38.83,
+          "ARM_D_COLD": 38.83,
+          "ARM_E_MATURE": 37.22,
+          "ARM_F_EXERGYNET": 37.22
+        },
+        "base_6_arm_live_usd": 593.28,
+        "verification_and_controls_15pct_usd": 88.99,
+        "retries_overhead_10pct_usd": 59.33,
+        "contingency_20pct_usd": 148.32,
+        "total_required_vanguard_pro_usd": 889.92,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 60.54,
+        "portal_days_required_at_50_usd_per_24h_cap": 18
+      },
+      "5_seed_full": {
+        "agents": 512,
+        "repetitions_per_arm": 5,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 6.83,
+          "ARM_B_NS": 38.83,
+          "ARM_C_GEN0_NS": 38.83,
+          "ARM_D_COLD": 38.83,
+          "ARM_E_MATURE": 37.22,
+          "ARM_F_EXERGYNET": 37.22
+        },
+        "base_6_arm_live_usd": 988.8,
+        "verification_and_controls_15pct_usd": 148.32,
+        "retries_overhead_10pct_usd": 98.88,
+        "contingency_20pct_usd": 247.2,
+        "total_required_vanguard_pro_usd": 1483.2,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 100.9,
+        "portal_days_required_at_50_usd_per_24h_cap": 30
+      }
+    },
+    "stage3_1024_agents": {
+      "3_seed_pilot": {
+        "agents": 1024,
+        "repetitions_per_arm": 3,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 13.66,
+          "ARM_B_NS": 81.31,
+          "ARM_C_GEN0_NS": 81.31,
+          "ARM_D_COLD": 81.31,
+          "ARM_E_MATURE": 83.97,
+          "ARM_F_EXERGYNET": 83.97
+        },
+        "base_6_arm_live_usd": 1276.59,
+        "verification_and_controls_15pct_usd": 191.49,
+        "retries_overhead_10pct_usd": 127.66,
+        "contingency_20pct_usd": 319.15,
+        "total_required_vanguard_pro_usd": 1914.89,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 130.26,
+        "portal_days_required_at_50_usd_per_24h_cap": 39
+      },
+      "5_seed_full": {
+        "agents": 1024,
+        "repetitions_per_arm": 5,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 13.66,
+          "ARM_B_NS": 81.31,
+          "ARM_C_GEN0_NS": 81.31,
+          "ARM_D_COLD": 81.31,
+          "ARM_E_MATURE": 83.97,
+          "ARM_F_EXERGYNET": 83.97
+        },
+        "base_6_arm_live_usd": 2127.65,
+        "verification_and_controls_15pct_usd": 319.15,
+        "retries_overhead_10pct_usd": 212.77,
+        "contingency_20pct_usd": 531.91,
+        "total_required_vanguard_pro_usd": 3191.48,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 217.11,
+        "portal_days_required_at_50_usd_per_24h_cap": 64
+      }
+    },
+    "combined_512_plus_1024_3_seed_vanguard_pro_usd": 2804.81,
+    "combined_512_plus_1024_5_seed_vanguard_pro_usd": 4674.68
+  }
+}

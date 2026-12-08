@@ -1,0 +1,71 @@
+{
+  "schema_version": "EDT_BENCH_013_R2_SAMPLING_PLAN_V1",
+  "sealed_utc": "2026-12-08T12:19:48.886152+00:00",
+  "status": "SEALED_BEFORE_R2_EXECUTION",
+  "model": "vanguard-pro (Qwen/Qwen2.5-14B-Instruct-AWQ)",
+  "endpoint": "https://portal.exergynet.org/v1/chat/completions",
+  "budget_envelope": {
+    "portal_rolling_24h_cap_usd": 95.0,
+    "prior_r1_spend_usd": 30.71,
+    "projected_r2_new_spend_usd": 34.52,
+    "projected_total_24h_usd": 65.23
+  },
+  "checkpoints": {
+    "N_8_standard": {
+      "world": "simple",
+      "max_output_tokens": 700,
+      "concurrency": 24,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "arms": [
+        "ARM_A_COORDINATOR",
+        "ARM_B_NATURESWARM",
+        "ARM_E_GEN1_MATURE",
+        "ARM_F_NS_EXERGYNET"
+      ],
+      "note": "Seeds 0,1 already completed in R1; extending matched seeds 2,3,4."
+    },
+    "N_32_standard": {
+      "world": "simple",
+      "max_output_tokens": 700,
+      "concurrency": 24,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "arms": [
+        "ARM_A_COORDINATOR",
+        "ARM_B_NATURESWARM",
+        "ARM_E_GEN1_MATURE",
+        "ARM_F_NS_EXERGYNET"
+      ],
+      "note": "Seed 0 already completed in R1; extending matched seeds 1,2."
+    },
+    "N_128_bounded256_matched": {
+      "world": "simple",
+      "max_output_tokens": 256,
+      "concurrency": 12,
+      "seeds": [
+        0,
+        1
+      ],
+      "arms": [
+        "ARM_B_NATURESWARM_BOUNDED256",
+        "ARM_E_GEN1_MATURE_BOUNDED256",
+        "ARM_F_NS_EXERGYNET_BOUNDED256"
+      ],
+      "preserved_unbounded_failures": [
+        "ARM_A_COORDINATOR_simple_n128_s0 (HTTP 503 @ 58.38s)",
+        "ARM_C_GEN0_COORD_simple_n128_s0 (HTTP 503 @ 58s)",
+        "ARM_E_GEN1_MATURE_simple_n128_s0 (max_tokens=700 HTTP 503 GEN1_SIDECAR_UNAVAILABLE @ tick 16)"
+      ],
+      "note": "Strictly isolates BOUNDED256 sensitivity arm with matched BOUNDED256 native NatureSwarm control (ORDER 2)."
+    }
+  }
+}

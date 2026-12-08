@@ -1,0 +1,89 @@
+{
+  "schema_version": "EDT_BENCH_013_R3_INFERENCE_ATTRIBUTION_V1",
+  "generated_utc": "2026-12-08T15:47:41.978235+00:00",
+  "attribution_principle": "Strictly distinguishes: (1) Native Portal GEN1 sidecar elision, (2) Benchmark-local CognitionWAL deterministic rule elision, (3) Local .cache/portal_vanguard HTTP replay, and (4) Cold/Mature/Lifecycle cost.",
+  "layer_1_native_portal_gen1_sidecar": {
+    "rescueenv_uncached_no_wal_n8_s0": {
+      "source": "/home/edt/EDT_CORRECTIVE_QUALIFICATION_002/order6_pilots/bench013_natureswarm/pilot_summary.json",
+      "arm_b_gen0": {
+        "score": 1.0,
+        "api_calls_uncached": 89,
+        "list_cost_usd": 0.50574
+      },
+      "arm_f_gen1_no_wal": {
+        "score": 0.9444444444444444,
+        "api_calls_uncached": 80,
+        "list_cost_usd": 0.4532,
+        "native_gen1_elisions": 0
+      },
+      "finding": "Portal remote GEN1 sidecar performs 0 elisions on unverified varying RescueEnv drone prompts (x-exergynet-elision-source=NONE)."
+    },
+    "server_verified_tool_contract": {
+      "source": "EDT_BENCH_013_R2_GEN1_TOOLS_QUALIFICATION.json",
+      "cold_model_invoked": true,
+      "mature_elision_source": "VERIFIED_LEASE",
+      "mature_model_invoked": false,
+      "mature_tokens": 0,
+      "changed_state_post_invalidation_model_invoked": true,
+      "finding": "Native Portal GEN1 sidecar eliminates 100% of inference tokens ONLY when a server-registered governed contract verifies the response."
+    }
+  },
+  "layer_2_benchmark_local_cognition_wal_elision": {
+    "N_8_5_seeds_mean_llm_call_reduction_pct": 41.553,
+    "N_32_3_seeds_mean_llm_call_reduction_pct": 28.5489,
+    "N_128_bounded256_s0_wal_elided": "373 / 1,272 decisions (29.3% of total decisions; 899 live LLM calls vs 1,196 in unbounded ARM_B)",
+    "changed_state_invalidation_complex_n8_s0": "76 WAL invalidations -> 0 WAL hits, 76/76 live LLM calls, score 0.708 vs 0.583",
+    "attribution_note": "Inference elimination in ARM_E/ARM_F on RescueEnv comes from benchmark-local CognitionWAL deterministic safety/exploration rules, NOT remote Portal GEN1 sidecar elision."
+  },
+  "layer_3_local_cache_replay_separation": {
+    "arm_e_uncached_calls": 2091,
+    "arm_f_marginal_uncached_calls_on_matched_seeds": 0,
+    "arm_f_live_non_cached_operations": {
+      "lnes22_ed25519_semantic_allow_receipts": 2261,
+      "lnes22_arguments_digest_bound": 2261,
+      "vmn_live_ingests_and_searches": "executed live per 10 ticks in every ARM_F episode"
+    }
+  },
+  "layer_4_cold_mature_lifecycle_accounting": {
+    "cold_start_n8_s0_usd": 0.46878,
+    "mature_state_n8_5seed_mean_usd": 0.267158,
+    "amortized_lifecycle": [
+      {
+        "scale": "N=8 (5-seed mean)",
+        "reuse_count": 1,
+        "cold_formation_cost_usd": 0.46878,
+        "mean_mature_episode_cost_usd": 0.267158,
+        "amortized_lifecycle_cost_per_ep_usd": 0.367969,
+        "mean_native_ns_cost_usd": 0.447202,
+        "net_lifecycle_savings_pct": 17.72
+      },
+      {
+        "scale": "N=8 (5-seed mean)",
+        "reuse_count": 5,
+        "cold_formation_cost_usd": 0.46878,
+        "mean_mature_episode_cost_usd": 0.267158,
+        "amortized_lifecycle_cost_per_ep_usd": 0.300762,
+        "mean_native_ns_cost_usd": 0.447202,
+        "net_lifecycle_savings_pct": 32.75
+      },
+      {
+        "scale": "N=8 (5-seed mean)",
+        "reuse_count": 20,
+        "cold_formation_cost_usd": 0.46878,
+        "mean_mature_episode_cost_usd": 0.267158,
+        "amortized_lifecycle_cost_per_ep_usd": 0.276759,
+        "mean_native_ns_cost_usd": 0.447202,
+        "net_lifecycle_savings_pct": 38.11
+      },
+      {
+        "scale": "N=8 (5-seed mean)",
+        "reuse_count": 100,
+        "cold_formation_cost_usd": 0.46878,
+        "mean_mature_episode_cost_usd": 0.267158,
+        "amortized_lifecycle_cost_per_ep_usd": 0.269155,
+        "mean_native_ns_cost_usd": 0.447202,
+        "net_lifecycle_savings_pct": 39.81
+      }
+    ]
+  }
+}

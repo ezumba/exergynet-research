@@ -1,0 +1,60 @@
+{
+  "schema_version": "EDT_BENCH_013_R3_LOWER_COST_SCALE_PROTOCOL_V1",
+  "sealed_utc": "2026-12-08T15:47:41.978235+00:00",
+  "status": "SEALED_AWAITING_EXPENDITURE_AUTHORIZATION",
+  "authorization_guard": "NO_LIVE_EXPENDITURE_INITIATED",
+  "rationale": "Separately matched protocol using gemini-3.1-flash-lite ($0.25/$1.50 per 1M, thinking_budget=0, max_output_tokens=256) reduces 512+1024 live campaign cost ~17x-28x vs vanguard-pro ($4/$16 per 1M) while preserving matched-model causal parity across all arms.",
+  "frozen_model": {
+    "model_id": "gemini-3.1-flash-lite",
+    "tariff_usd_per_1m": {
+      "input": 0.25,
+      "output": 1.5
+    },
+    "thinking_budget": 0,
+    "temperature": 0.7,
+    "max_output_tokens": 256,
+    "cache_mode": "STRICT_NO_REPLAY_BETWEEN_ARMS (ephemeral per-arm cache so ARM_E and ARM_F pay independent uncached inference or explicit attribution)",
+    "lnes22_semantic_binding": "TOOL.COORDINATOR_MESSAGE / TOOL.READ_FILE / TOOL.SEARCH_FILES with arguments_digest & Ed25519 receipt verification"
+  },
+  "stage_3_512_agents": {
+    "agents": 512,
+    "per_episode_usd": {
+      "ARM_A": 0.42,
+      "ARM_B_NS": 2.94,
+      "ARM_C_GEN0_NS": 2.94,
+      "ARM_D_COLD": 2.94,
+      "ARM_E_MATURE": 2.29,
+      "ARM_F_EXERGYNET": 2.29
+    },
+    "full_6arm_repetitions": 2,
+    "full_6arm_base_usd": 27.64,
+    "verification_15pct_usd": 4.15,
+    "retries_10pct_usd": 2.76,
+    "contingency_20pct_usd": 6.91,
+    "full_6arm_total_usd": 41.46,
+    "lean_2arm_B_vs_F_1seed_with_overhead_usd": 7.58
+  },
+  "stage_3_1024_agents": {
+    "agents": 1024,
+    "per_episode_usd": {
+      "ARM_A": 0.84,
+      "ARM_B_NS": 6.24,
+      "ARM_C_GEN0_NS": 6.24,
+      "ARM_D_COLD": 6.24,
+      "ARM_E_MATURE": 4.87,
+      "ARM_F_EXERGYNET": 4.87
+    },
+    "full_6arm_repetitions": 2,
+    "full_6arm_base_usd": 58.6,
+    "verification_15pct_usd": 8.79,
+    "retries_10pct_usd": 5.86,
+    "contingency_20pct_usd": 14.65,
+    "full_6arm_total_usd": 87.9,
+    "lean_2arm_B_vs_F_1seed_with_overhead_usd": 16.11
+  },
+  "total_projected_budget_usd": {
+    "lean_stage3a_B_vs_F_1seed_512_plus_1024_usd": 23.69,
+    "full_6arm_2seed_512_plus_1024_usd": 129.36,
+    "comparison_vs_vanguard_pro_3seed_usd": 2804.81
+  }
+}

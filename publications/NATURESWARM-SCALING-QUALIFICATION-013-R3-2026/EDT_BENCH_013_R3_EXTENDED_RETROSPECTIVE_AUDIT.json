@@ -1,0 +1,57 @@
+{
+  "schema_version": "EDT_BENCH_013_R3_EXTENDED_RETROSPECTIVE_AUDIT_V1",
+  "audited_utc": "2026-12-08T15:47:41.978235+00:00",
+  "defects_audited": [
+    "DEF-EC-013-002 (Portal GEN1 tool-definition & SSE tool_calls stripping prior to 2026-12-08T12:30Z fix)",
+    "EC-DEFECT-005-CLIENT-SSE (ExergyCode client JSON->SSE tool_calls loss fixed in 009e.8/009e.9)",
+    "CognitionWAL / local benchmark-cache replay attribution vs native GEN1 elision",
+    "LNES-22 unregistered tool_name & semantic binding gap (fixed in R2/R3)"
+  ],
+  "campaigns": [
+    {
+      "campaign": "EDT-BENCH-001 through EDT-BENCH-008 (incl. ACQ/SLB/Closure-003)",
+      "status": "UNAFFECTED_BY_DEF_EC_013_002",
+      "note": "Did not pass OpenAI tools through Portal GEN1 sidecar (SLB used Bedrock toolConfig; Closure-003 used gen0)."
+    },
+    {
+      "campaign": "EDT-BENCH-009 R1/R2 & R3",
+      "status": "UNAFFECTED_BY_DEF_EC_013_002",
+      "note": "R1/R2/R3 LME used Bedrock ergo-1.0; R3 authentic GEN1 probe used non-tool temperature conversion on vanguard-pro; earlier GEN1 adapter gap reconciled in R3."
+    },
+    {
+      "campaign": "EDT-BENCH-010 (v1.0 & v1.1)",
+      "status": "UNAFFECTED_BY_DEF_EC_013_002",
+      "note": "ExergyCode runs used aws-bedrock/us.amazon.ergo-1.0 and vanguard-pro gen0."
+    },
+    {
+      "campaign": "EDT-CICA-PUBLIC-COMMERCIAL-ACTIVATION-002",
+      "status": "UNAFFECTED",
+      "note": "Commercial portal/email/assurance activation; no Portal GEN1 tool-calling benchmarks."
+    },
+    {
+      "campaign": "EDT-SINK-002 through 005A",
+      "status": "UNAFFECTED",
+      "note": "Solidity/Foundry/PG/AWS IAM/EIP-3009 disbursement & VMN sync; no Portal GEN1 tool-calling benchmarks."
+    },
+    {
+      "campaign": "EXERGYCODE-NATIVE-EXECUTION-001 & 002",
+      "status": "DETECTED_AND_RESOLVED",
+      "note": "001 verified gen0/ergo; 002 reconciled exergynet-auth.ts entitlement gap + EC-DEFECT-005 client SSE and promoted 009e.8 -> 009e.9."
+    },
+    {
+      "campaign": "EDT-INDEPENDENT-BENCHMARK-AUDIT-001",
+      "status": "DETECTED_AND_REMEDIATED",
+      "note": "Audited all 14 campaign groups; staged EC-DEFECT-005 server/client fix and EDT-BAAS-001 attestation standard."
+    },
+    {
+      "campaign": "EDT-SCIENTIFIC-INTEGRITY-PRODUCTION-AND-REQUALIFICATION-002",
+      "status": "POST_FIX_QUALIFIED",
+      "note": "Executed after Portal GEN1 tool/SSE deployment (sess_2a9ec038 PASS) and ran live uncached CognitionWAL-disabled BENCH-013 n=8 pilot ($0.9589)."
+    },
+    {
+      "campaign": "EDT-BENCH-013 (R1, R2, R3)",
+      "status": "RECONCILED_AND_QUALIFIED",
+      "note": "R1 hit DEF-EC-013-002 on 2 CLI probes (caught as COMPLETED_PARTIAL); R2 resolved & verified 7/7 tool checks; R3 separated CognitionWAL/cache replay & bound LNES-22 semantically (2,261 Ed25519 receipts)."
+    }
+  ]
+}

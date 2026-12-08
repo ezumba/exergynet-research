@@ -1,0 +1,723 @@
+{
+  "schema_version": "EDT_BENCH_013_STATISTICAL_ANALYSIS_R3_V1",
+  "verified_utc": "2026-12-08T15:47:41.978235+00:00",
+  "sampling_plan_sha256": "e2679cfdb116c0936a9861dfc759c27865af73ee0d44b8c39854bfae73c40139",
+  "episodes_audited": 64,
+  "failed_runs_preserved": [
+    {
+      "file": "ARM_A_COORDINATOR_simple_n128_s0.json",
+      "arm_id": "ARM_A_COORDINATOR",
+      "n_drones": 128,
+      "seed": 0,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+    },
+    {
+      "file": "ARM_B_NATURESWARM_BOUNDED256_simple_n128_s0.json",
+      "arm_id": "ARM_B_NATURESWARM_BOUNDED256",
+      "n_drones": 128,
+      "seed": 0,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49978140,\"daily_cap_micro\":50000000}"
+    },
+    {
+      "file": "ARM_B_NATURESWARM_BOUNDED256_simple_n128_s1.json",
+      "arm_id": "ARM_B_NATURESWARM_BOUNDED256",
+      "n_drones": 128,
+      "seed": 1,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49991428,\"daily_cap_micro\":50000000}"
+    },
+    {
+      "file": "ARM_C_GEN0_COORD_simple_n128_s0.json",
+      "arm_id": "ARM_C_GEN0_COORD",
+      "n_drones": 128,
+      "seed": 0,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+    },
+    {
+      "file": "ARM_E_GEN1_MATURE_BOUNDED256_simple_n128_s1.json",
+      "arm_id": "ARM_E_GEN1_MATURE_BOUNDED256",
+      "n_drones": 128,
+      "seed": 1,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49987652, \"daily_cap_micro\": 50000000}"
+    },
+    {
+      "file": "ARM_E_GEN1_MATURE_simple_n128_s0.json",
+      "arm_id": "ARM_E_GEN1_MATURE",
+      "n_drones": 128,
+      "seed": 0,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_RETRY_EXHAUSTED: HTTP 503: {\"error\":{\"code\":\"GEN1_SIDECAR_UNAVAILABLE\",\"message\":\"GEN1 cognitive sidecar unavailable.\"}}"
+    },
+    {
+      "file": "ARM_F_NS_EXERGYNET_BOUNDED256_simple_n128_s1.json",
+      "arm_id": "ARM_F_NS_EXERGYNET_BOUNDED256",
+      "n_drones": 128,
+      "seed": 1,
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49975920, \"daily_cap_micro\": 50000000}"
+    }
+  ],
+  "N_8_matched_5_seeds": {
+    "n_paired_seeds": 5,
+    "arm_a_coordinator_score_pct": {
+      "n": 5,
+      "mean": 80.0,
+      "sd": 17.8298,
+      "ci95_half_width": 22.1382,
+      "ci95": [
+        57.8618,
+        102.1382
+      ],
+      "values": [
+        72.2222,
+        55.5556,
+        94.4444,
+        100.0,
+        77.7778
+      ]
+    },
+    "arm_b_native_ns_score_pct": {
+      "n": 5,
+      "mean": 90.0,
+      "sd": 8.2402,
+      "ci95_half_width": 10.2314,
+      "ci95": [
+        79.7686,
+        100.2314
+      ],
+      "values": [
+        94.4444,
+        88.8889,
+        88.8889,
+        100.0,
+        77.7778
+      ]
+    },
+    "arm_e_gen1_mature_score_pct": {
+      "n": 5,
+      "mean": 96.6667,
+      "sd": 4.969,
+      "ci95_half_width": 6.1698,
+      "ci95": [
+        90.4969,
+        102.8364
+      ],
+      "values": [
+        100.0,
+        100.0,
+        94.4444,
+        100.0,
+        88.8889
+      ]
+    },
+    "arm_f_ns_exergynet_score_pct": {
+      "n": 5,
+      "mean": 96.6667,
+      "sd": 4.969,
+      "ci95_half_width": 6.1698,
+      "ci95": [
+        90.4969,
+        102.8364
+      ],
+      "values": [
+        100.0,
+        100.0,
+        94.4444,
+        100.0,
+        88.8889
+      ]
+    },
+    "paired_delta_b_vs_a_pp": {
+      "n": 5,
+      "mean": 10.0,
+      "sd": 16.8508,
+      "ci95_half_width": 20.9227,
+      "ci95": [
+        -10.9227,
+        30.9227
+      ],
+      "values": [
+        22.2222,
+        33.3333,
+        -5.5556,
+        0.0,
+        0.0
+      ]
+    },
+    "paired_delta_e_vs_b_pp": {
+      "n": 5,
+      "mean": 6.6667,
+      "sd": 4.6481,
+      "ci95_half_width": 5.7713,
+      "ci95": [
+        0.8954,
+        12.438
+      ],
+      "values": [
+        5.5556,
+        11.1111,
+        5.5556,
+        0.0,
+        11.1111
+      ]
+    },
+    "paired_llm_call_reduction_e_vs_b_pct": {
+      "n": 5,
+      "mean": 41.553,
+      "sd": 7.6594,
+      "ci95_half_width": 9.5102,
+      "ci95": [
+        32.0428,
+        51.0632
+      ],
+      "values": [
+        40.2597,
+        40.2439,
+        53.6585,
+        41.25,
+        32.3529
+      ]
+    },
+    "paired_token_reduction_e_vs_b_pct": {
+      "n": 5,
+      "mean": 39.8818,
+      "sd": 7.9172,
+      "ci95_half_width": 9.8304,
+      "ci95": [
+        30.0515,
+        49.7122
+      ],
+      "values": [
+        39.0051,
+        36.6208,
+        52.8066,
+        39.5915,
+        31.3852
+      ]
+    },
+    "paired_list_cost_reduction_e_vs_b_pct": {
+      "n": 5,
+      "mean": 39.9366,
+      "sd": 8.0928,
+      "ci95_half_width": 10.0484,
+      "ci95": [
+        29.8882,
+        49.985
+      ],
+      "values": [
+        39.0308,
+        36.7452,
+        52.8685,
+        40.2473,
+        30.7912
+      ]
+    },
+    "nonparametric_sensitivity": {
+      "paired_delta_e_vs_b_pp": {
+        "n": 5,
+        "nonzero_n": 4,
+        "mean": 6.6667,
+        "hodges_lehmann_median": 5.5556,
+        "bootstrap_95ci": [
+          3.3333,
+          10.0
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.125,
+        "exact_sign_test_p_two_sided": 0.125,
+        "exact_wilcoxon_w_plus": 10.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.125,
+        "minimum_achievable_two_sided_p": 0.0625
+      },
+      "paired_delta_b_vs_a_pp": {
+        "n": 5,
+        "nonzero_n": 3,
+        "mean": 10.0,
+        "hodges_lehmann_median": 11.1111,
+        "bootstrap_95ci": [
+          -2.2222,
+          24.4444
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.5,
+        "exact_sign_test_p_two_sided": 1.0,
+        "exact_wilcoxon_w_plus": 5.0,
+        "exact_wilcoxon_w_minus": 1.0,
+        "exact_wilcoxon_p_two_sided": 0.5,
+        "minimum_achievable_two_sided_p": 0.0625
+      },
+      "paired_llm_call_reduction_e_vs_b_pct": {
+        "n": 5,
+        "nonzero_n": 5,
+        "mean": 41.553,
+        "hodges_lehmann_median": 40.7469,
+        "bootstrap_95ci": [
+          35.7137,
+          48.299
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.0625,
+        "exact_sign_test_p_two_sided": 0.0625,
+        "exact_wilcoxon_w_plus": 15.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.0625,
+        "minimum_achievable_two_sided_p": 0.0625
+      },
+      "paired_token_reduction_e_vs_b_pct": {
+        "n": 5,
+        "nonzero_n": 5,
+        "mean": 39.8818,
+        "hodges_lehmann_median": 39.0051,
+        "bootstrap_95ci": [
+          34.5266,
+          46.9264
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.0625,
+        "exact_sign_test_p_two_sided": 0.0625,
+        "exact_wilcoxon_w_plus": 15.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.0625,
+        "minimum_achievable_two_sided_p": 0.0625
+      },
+      "paired_list_cost_reduction_e_vs_b_pct": {
+        "n": 5,
+        "nonzero_n": 5,
+        "mean": 39.9366,
+        "hodges_lehmann_median": 39.0308,
+        "bootstrap_95ci": [
+          34.3303,
+          47.1196
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.0625,
+        "exact_sign_test_p_two_sided": 0.0625,
+        "exact_wilcoxon_w_plus": 15.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.0625,
+        "minimum_achievable_two_sided_p": 0.0625
+      },
+      "statistical_scope_warning": "Small-sample sensitivity (5 paired seeds): minimum achievable exact two-sided permutation/sign p-value is 0.0625. Do NOT claim generalized statistical superiority from <=5 seeds."
+    }
+  },
+  "N_32_matched_3_seeds": {
+    "n_paired_seeds": 3,
+    "arm_a_coordinator_score_pct": {
+      "n": 3,
+      "mean": 61.1111,
+      "sd": 21.6951,
+      "ci95_half_width": 53.8943,
+      "ci95": [
+        7.2168,
+        115.0054
+      ],
+      "values": [
+        50.0,
+        47.2222,
+        86.1111
+      ]
+    },
+    "arm_b_native_ns_score_pct": {
+      "n": 3,
+      "mean": 93.9815,
+      "sd": 6.8512,
+      "ci95_half_width": 17.0196,
+      "ci95": [
+        76.9619,
+        111.0011
+      ],
+      "values": [
+        86.1111,
+        98.6111,
+        97.2222
+      ]
+    },
+    "arm_e_gen1_mature_score_pct": {
+      "n": 3,
+      "mean": 95.3704,
+      "sd": 2.8912,
+      "ci95_half_width": 7.1822,
+      "ci95": [
+        88.1881,
+        102.5526
+      ],
+      "values": [
+        93.0556,
+        94.4444,
+        98.6111
+      ]
+    },
+    "arm_f_ns_exergynet_score_pct": {
+      "n": 3,
+      "mean": 95.3704,
+      "sd": 2.8912,
+      "ci95_half_width": 7.1822,
+      "ci95": [
+        88.1881,
+        102.5526
+      ],
+      "values": [
+        93.0556,
+        94.4444,
+        98.6111
+      ]
+    },
+    "paired_delta_b_vs_a_pp": {
+      "n": 3,
+      "mean": 32.8704,
+      "sd": 20.3335,
+      "ci95_half_width": 50.5118,
+      "ci95": [
+        -17.6414,
+        83.3822
+      ],
+      "values": [
+        36.1111,
+        51.3889,
+        11.1111
+      ]
+    },
+    "paired_delta_e_vs_b_pp": {
+      "n": 3,
+      "mean": 1.3889,
+      "sd": 5.5556,
+      "ci95_half_width": 13.8009,
+      "ci95": [
+        -12.412,
+        15.1898
+      ],
+      "values": [
+        6.9444,
+        -4.1667,
+        1.3889
+      ]
+    },
+    "paired_llm_call_reduction_e_vs_b_pct": {
+      "n": 3,
+      "mean": 28.5489,
+      "sd": 7.591,
+      "ci95_half_width": 18.8572,
+      "ci95": [
+        9.6917,
+        47.4061
+      ],
+      "values": [
+        36.7412,
+        27.1523,
+        21.7532
+      ]
+    },
+    "paired_token_reduction_e_vs_b_pct": {
+      "n": 3,
+      "mean": 24.8207,
+      "sd": 9.8752,
+      "ci95_half_width": 24.5317,
+      "ci95": [
+        0.289,
+        49.3524
+      ],
+      "values": [
+        34.6361,
+        24.9395,
+        14.8866
+      ]
+    },
+    "paired_list_cost_reduction_e_vs_b_pct": {
+      "n": 3,
+      "mean": 24.8697,
+      "sd": 9.4649,
+      "ci95_half_width": 23.5123,
+      "ci95": [
+        1.3575,
+        48.382
+      ],
+      "values": [
+        34.5059,
+        24.5172,
+        15.5861
+      ]
+    },
+    "nonparametric_sensitivity": {
+      "paired_delta_e_vs_b_pp": {
+        "n": 3,
+        "nonzero_n": 3,
+        "mean": 1.3889,
+        "hodges_lehmann_median": 1.3889,
+        "bootstrap_95ci": [
+          -4.1667,
+          6.9444
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.75,
+        "exact_sign_test_p_two_sided": 1.0,
+        "exact_wilcoxon_w_plus": 4.0,
+        "exact_wilcoxon_w_minus": 2.0,
+        "exact_wilcoxon_p_two_sided": 0.75,
+        "minimum_achievable_two_sided_p": 0.25
+      },
+      "paired_delta_b_vs_a_pp": {
+        "n": 3,
+        "nonzero_n": 3,
+        "mean": 32.8704,
+        "hodges_lehmann_median": 33.6805,
+        "bootstrap_95ci": [
+          11.1111,
+          51.3889
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.25,
+        "exact_sign_test_p_two_sided": 0.25,
+        "exact_wilcoxon_w_plus": 6.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.25,
+        "minimum_achievable_two_sided_p": 0.25
+      },
+      "paired_llm_call_reduction_e_vs_b_pct": {
+        "n": 3,
+        "nonzero_n": 3,
+        "mean": 28.5489,
+        "hodges_lehmann_median": 28.1998,
+        "bootstrap_95ci": [
+          21.7532,
+          36.7412
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.25,
+        "exact_sign_test_p_two_sided": 0.25,
+        "exact_wilcoxon_w_plus": 6.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.25,
+        "minimum_achievable_two_sided_p": 0.25
+      },
+      "paired_token_reduction_e_vs_b_pct": {
+        "n": 3,
+        "nonzero_n": 3,
+        "mean": 24.8207,
+        "hodges_lehmann_median": 24.8504,
+        "bootstrap_95ci": [
+          14.8866,
+          34.6361
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.25,
+        "exact_sign_test_p_two_sided": 0.25,
+        "exact_wilcoxon_w_plus": 6.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.25,
+        "minimum_achievable_two_sided_p": 0.25
+      },
+      "paired_list_cost_reduction_e_vs_b_pct": {
+        "n": 3,
+        "nonzero_n": 3,
+        "mean": 24.8697,
+        "hodges_lehmann_median": 24.7816,
+        "bootstrap_95ci": [
+          15.5861,
+          34.5059
+        ],
+        "exact_sign_flip_permutation_p_two_sided": 0.25,
+        "exact_sign_test_p_two_sided": 0.25,
+        "exact_wilcoxon_w_plus": 6.0,
+        "exact_wilcoxon_w_minus": 0,
+        "exact_wilcoxon_p_two_sided": 0.25,
+        "minimum_achievable_two_sided_p": 0.25
+      },
+      "statistical_scope_warning": "Small-sample sensitivity (3 paired seeds): minimum achievable exact two-sided permutation/sign p-value is 0.2500. Do NOT claim generalized statistical superiority from <=5 seeds."
+    }
+  },
+  "N_128_failure_inclusive_unbounded_700": {
+    "ARM_A_COORDINATOR_s0": {
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "score": 0.0,
+      "llm_calls": 0,
+      "wal_elided": 0,
+      "total_tokens": 0,
+      "list_cost_usd": 0.0,
+      "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+    },
+    "ARM_C_GEN0_COORD_s0": {
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "score": 0.0,
+      "llm_calls": 0,
+      "wal_elided": 0,
+      "total_tokens": 0,
+      "list_cost_usd": 0.0,
+      "error": "PORTAL_COORDINATOR_503_BOTTLENECK: HTTP 503: {\"error\":\"Vanguard unreachable\"}"
+    },
+    "ARM_B_NATURESWARM_s0": {
+      "status": "COMPLETED",
+      "score": 0.90625,
+      "llm_calls": 1196,
+      "wal_elided": 0,
+      "total_tokens": 1916699,
+      "list_cost_usd": 8.601572,
+      "error": ""
+    },
+    "ARM_C_GEN0_NS_s0": {
+      "status": "COMPLETED",
+      "score": 0.90625,
+      "llm_calls": 1196,
+      "wal_elided": 0,
+      "total_tokens": 1916699,
+      "list_cost_usd": 8.601572,
+      "error": ""
+    },
+    "ARM_E_GEN1_MATURE_s0_FAILED_700": {
+      "status": "FAILED_INFRA_OR_TIMEOUT",
+      "score": 0.0,
+      "llm_calls": 229,
+      "wal_elided": 259,
+      "total_tokens": 395281,
+      "list_cost_usd": 1.777984,
+      "error": "PORTAL_RETRY_EXHAUSTED: HTTP 503: {\"error\":{\"code\":\"GEN1_SIDECAR_UNAVAILABLE\",\"message\":\"GEN1 cognitive sidecar unavailable.\"}}"
+    }
+  },
+  "N_128_bounded256_sensitivity_and_cap_block": {
+    "causal_status": "UNMATCHED_SENSITIVITY_CONTROL_CAP_BLOCKED",
+    "reason": "ARM_E_GEN1_MATURE_BOUNDED256 and ARM_F_NS_EXERGYNET_BOUNDED256 completed s0 (92.7%), while matched control ARM_B_NATURESWARM_BOUNDED256 hit Portal $50.00/24h DAILY_SPEND_CAP_EXCEEDED after 290 decisions ($49.978 / $50.00). Must NOT be reported as a strictly matched 128-agent causal comparison until ARM_B_BOUNDED256 finishes.",
+    "records": {
+      "ARM_B_NATURESWARM_BOUNDED256_s0": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 290,
+        "wal_elided": 0,
+        "total_tokens": 409507,
+        "list_cost_usd": 1.85968,
+        "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49978140,\"daily_cap_micro\":50000000}"
+      },
+      "ARM_E_GEN1_MATURE_BOUNDED256_s0": {
+        "status": "COMPLETED",
+        "score": 0.9270833333333334,
+        "llm_calls": 899,
+        "wal_elided": 373,
+        "total_tokens": 1546433,
+        "list_cost_usd": 6.918968,
+        "error": ""
+      },
+      "ARM_F_NS_EXERGYNET_BOUNDED256_s0": {
+        "status": "COMPLETED",
+        "score": 0.9270833333333334,
+        "llm_calls": 899,
+        "wal_elided": 373,
+        "total_tokens": 1546433,
+        "list_cost_usd": 6.918968,
+        "error": ""
+      },
+      "ARM_B_NATURESWARM_BOUNDED256_s1": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 0,
+        "wal_elided": 0,
+        "total_tokens": 29549,
+        "list_cost_usd": 0.135344,
+        "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\":\"Daily per-account spending limit exceeded\",\"code\":\"DAILY_SPEND_CAP_EXCEEDED\",\"spent_24h_micro\":49991428,\"daily_cap_micro\":50000000}"
+      },
+      "ARM_E_GEN1_MATURE_BOUNDED256_s1": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 12,
+        "wal_elided": 151,
+        "total_tokens": 26411,
+        "list_cost_usd": 0.119564,
+        "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49987652, \"daily_cap_micro\": 50000000}"
+      },
+      "ARM_F_NS_EXERGYNET_BOUNDED256_s1": {
+        "status": "FAILED_INFRA_OR_TIMEOUT",
+        "score": 0.0,
+        "llm_calls": 12,
+        "wal_elided": 151,
+        "total_tokens": 26411,
+        "list_cost_usd": 0.119564,
+        "error": "PORTAL_BUDGET_OR_CAP_STOP: HTTP 429: {\"error\": \"Daily per-account spending limit exceeded\", \"code\": \"DAILY_SPEND_CAP_EXCEEDED\", \"spent_24h_micro\": 49975920, \"daily_cap_micro\": 50000000}"
+      }
+    }
+  },
+  "stage3_expenditure_projection_summary": {
+    "schema_version": "EDT_BENCH_013_R2_STAGE3_EXPENDITURE_PROJECTION_V1",
+    "generated_utc": "2026-12-08T13:50:54.789295+00:00",
+    "blocker_preserved": "BLK-046",
+    "rolling_cap_policy": "Portal daily per-account spending cap strictly observed ($50.00/24h); NOT raised without Trustee authorization.",
+    "fitted_scaling_exponents": {
+      "ARM_B_alpha_cost": 1.0664,
+      "ARM_E_alpha_cost": 1.1737
+    },
+    "stage3_512_agents": {
+      "3_seed_pilot": {
+        "agents": 512,
+        "repetitions_per_arm": 3,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 6.83,
+          "ARM_B_NS": 38.83,
+          "ARM_C_GEN0_NS": 38.83,
+          "ARM_D_COLD": 38.83,
+          "ARM_E_MATURE": 37.22,
+          "ARM_F_EXERGYNET": 37.22
+        },
+        "base_6_arm_live_usd": 593.28,
+        "verification_and_controls_15pct_usd": 88.99,
+        "retries_overhead_10pct_usd": 59.33,
+        "contingency_20pct_usd": 148.32,
+        "total_required_vanguard_pro_usd": 889.92,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 60.54,
+        "portal_days_required_at_50_usd_per_24h_cap": 18
+      },
+      "5_seed_full": {
+        "agents": 512,
+        "repetitions_per_arm": 5,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 6.83,
+          "ARM_B_NS": 38.83,
+          "ARM_C_GEN0_NS": 38.83,
+          "ARM_D_COLD": 38.83,
+          "ARM_E_MATURE": 37.22,
+          "ARM_F_EXERGYNET": 37.22
+        },
+        "base_6_arm_live_usd": 988.8,
+        "verification_and_controls_15pct_usd": 148.32,
+        "retries_overhead_10pct_usd": 98.88,
+        "contingency_20pct_usd": 247.2,
+        "total_required_vanguard_pro_usd": 1483.2,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 100.9,
+        "portal_days_required_at_50_usd_per_24h_cap": 30
+      }
+    },
+    "stage3_1024_agents": {
+      "3_seed_pilot": {
+        "agents": 1024,
+        "repetitions_per_arm": 3,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 13.66,
+          "ARM_B_NS": 81.31,
+          "ARM_C_GEN0_NS": 81.31,
+          "ARM_D_COLD": 81.31,
+          "ARM_E_MATURE": 83.97,
+          "ARM_F_EXERGYNET": 83.97
+        },
+        "base_6_arm_live_usd": 1276.59,
+        "verification_and_controls_15pct_usd": 191.49,
+        "retries_overhead_10pct_usd": 127.66,
+        "contingency_20pct_usd": 319.15,
+        "total_required_vanguard_pro_usd": 1914.89,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 130.26,
+        "portal_days_required_at_50_usd_per_24h_cap": 39
+      },
+      "5_seed_full": {
+        "agents": 1024,
+        "repetitions_per_arm": 5,
+        "per_episode_vanguard_pro_usd": {
+          "ARM_A_est": 13.66,
+          "ARM_B_NS": 81.31,
+          "ARM_C_GEN0_NS": 81.31,
+          "ARM_D_COLD": 81.31,
+          "ARM_E_MATURE": 83.97,
+          "ARM_F_EXERGYNET": 83.97
+        },
+        "base_6_arm_live_usd": 2127.65,
+        "verification_and_controls_15pct_usd": 319.15,
+        "retries_overhead_10pct_usd": 212.77,
+        "contingency_20pct_usd": 531.91,
+        "total_required_vanguard_pro_usd": 3191.48,
+        "total_required_gemini_3_1_flash_lite_equiv_usd": 217.11,
+        "portal_days_required_at_50_usd_per_24h_cap": 64
+      }
+    },
+    "combined_512_plus_1024_3_seed_vanguard_pro_usd": 2804.81,
+    "combined_512_plus_1024_5_seed_vanguard_pro_usd": 4674.68
+  }
+}

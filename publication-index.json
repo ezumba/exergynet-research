@@ -6,6 +6,31 @@
   "last_updated": "2026-12-08",
   "publications": [
     {
+      "id": "CDC-2026",
+      "type": "public_empirical_report",
+      "title": "Computational Demand Control: Empirical Evidence for Resource-Efficient Intelligence Infrastructure",
+      "date": "2026-12-10",
+      "status": "PUBLISHED",
+      "authorization_date": "2026-12-10",
+      "license": "All Rights Reserved (EDT INC, free to read; non-retroactive)",
+      "doi": "10.5281/zenodo.25052234",
+      "concept_doi": "10.5281/zenodo.25052233",
+      "doi_url": "https://doi.org/10.5281/zenodo.25052234",
+      "zenodo_url": "https://zenodo.org/records/25052234",
+      "path": "publications/COMPUTATIONAL-DEMAND-CONTROL-2026/",
+      "pdf_file": "publications/COMPUTATIONAL-DEMAND-CONTROL-2026/CDCP_PUBLIC_SANITIZED_EDITION.pdf",
+      "pdf_sha256": "41b46a15e7c7202e928c63fb8dd8bfad605721e0a362cff060da4d788efa4750",
+      "markdown_file": "publications/COMPUTATIONAL-DEMAND-CONTROL-2026/CDCP_PUBLIC_SANITIZED_EDITION.md",
+      "website_url": "https://exergynet.org/research-cdc.html",
+      "notice": "The publication has been revised to align with EDT's intellectual property disclosure standards. The revised edition preserves the empirical conclusions and applicable experimental boundaries while limiting proprietary implementation disclosure.",
+      "related_dois": [
+        "10.5281/zenodo.24685204",
+        "10.5281/zenodo.24544305",
+        "10.5281/zenodo.24763046",
+        "10.5281/zenodo.24021817"
+      ]
+    },
+    {
       "id": "EDT-BENCH-013-PROD-GEN1-R4",
       "title": "EDT-BENCH-013 Canonical Requalification: Authenticated Production GEN1 Multi-Drone NatureSwarm & LNES-22 Authority",
       "type": "scientific_benchmark_report",

@@ -180,3 +180,10 @@ Wu, D., Wang, H., Yu, W., Zhang, Y., Chang, K.-W., & Yu, D. (2024). LongMemEval:
 4. **Independent EPIES-001 Evaluation (`0` external E4 submissions to date):**
    - `pip install exergynet-gbench==0.2.1` · [EPIES-001 Standard](https://exergynet.org/epies.html) · [Evaluator Console](https://eval.exergynet.org/evaluator?src=github&repo=exergynet-research)
 5. **Enterprise Engagement (EDT INC):** [exergynet.org/enterprise.html](https://exergynet.org/enterprise.html) · `ai@exergynet.org`
+
+
+### CDC-2026 (2026-12-10 — Revised Empirical Edition)
+- **Title:** *Computational Demand Control: Empirical Evidence for Resource-Efficient Intelligence Infrastructure*
+- **Zenodo DOI:** [`10.5281/zenodo.25052234`](https://doi.org/10.5281/zenodo.25052234) (Concept DOI: `10.5281/zenodo.25052233`)
+- **Directory:** [`publications/COMPUTATIONAL-DEMAND-CONTROL-2026/`](publications/COMPUTATIONAL-DEMAND-CONTROL-2026/)
+- **Notice:** The publication has been revised to align with EDT's intellectual property disclosure standards. The revised edition preserves the empirical conclusions and applicable experimental boundaries while limiting proprietary implementation disclosure.

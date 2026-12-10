@@ -1,0 +1,113 @@
+{
+  "protocol_id": "EDT_BENCH_011_MATCHED_PROTOCOL_V1",
+  "benchmark_id": "EDT-BENCH-011-C2C",
+  "directive": "EDT-BENCH-011-C2C-ACTIVATION-001",
+  "sealed_utc": "2026-12-09T18:54:00Z",
+  "protocol_sha256_at_seal": "7b8e3ffd5ae2eeb2511511f9155d198fdb68dc32caca09caf6077d14f201f265",
+  "protocol_status": "SEALED_FROZEN_PRE_COMPARATIVE",
+  "hypotheses": {
+    "H1_native_c2c_reproduction": "Official thu-nics/C2C (Qwen3-0.6B + Qwen2.5-0.5B-Instruct + C2C_Fuser) transfers sharer KV-cache representations without intermediate text tokenization, improving or matching receiver accuracy while avoiding two-stage text generation overhead.",
+    "H2_first_encounter_separation": "On first-encounter tasks, C2C optimizes inter-model semantic communication while ExergyNet GEN0 and GEN1 Cold incur standard single-request or admission+verification overhead.",
+    "H3_cognition_reuse_vs_communication": "On eligible repeated/parametric verifiable workloads, ExergyNet GEN1 Mature eliminates downstream model invocations (0 model calls, 0 inference tokens) via verified executable cognition, whereas C2C still executes full dual-model forward+projection inference per request.",
+    "H4_complementary_coexistence": "C2C and ExergyNet GEN1 operate at orthogonal layers (first-encounter inter-model KV communication vs governed post-verification cognition reuse) and can coexist when C2C-generated outputs pass independent ExergyNet verification and admission."
+  },
+  "model_pairs": {
+    "local_c2c_pair": {
+      "arm_a0_receiver": "Qwen/Qwen3-0.6B",
+      "arm_a1_sharer": "Qwen/Qwen2.5-0.5B-Instruct",
+      "arm_b_text_to_text": "TwoStageInference (Qwen/Qwen2.5-0.5B-Instruct -> Qwen/Qwen3-0.6B)",
+      "arm_c_native_c2c": "RosettaModel (Qwen/Qwen3-0.6B + Qwen/Qwen2.5-0.5B-Instruct + nics-efc/C2C_Fuser/qwen3_0.6b+qwen2.5_0.5b_Fuser/final)"
+    },
+    "exergynet_governed_pair": {
+      "primary_model": "account:exergynet-vanguard/vanguard-pro",
+      "secondary_portability_model": "account:exergynet-vanguard/vanguard-ultra",
+      "orchestrator_runtime": "ExergyCode 1.0.0-exergycode.4-009e.14 -> 1.0.0-exergycode.4-009e.15"
+    }
+  },
+  "datasets": {
+    "suite_1_nlp_reasoning": {
+      "sources": [
+        {
+          "name": "edinburgh-dawg/mmlu-redux-2.0",
+          "subjects": ["abstract_algebra", "college_computer_science", "formal_logic", "machine_learning", "nutrition"],
+          "sampling": "First 2 valid non-error items per subject sorted by original index (10 items total)",
+          "sample_ids": [
+            "mmlu_redux:abstract_algebra:0", "mmlu_redux:abstract_algebra:1",
+            "mmlu_redux:college_computer_science:0", "mmlu_redux:college_computer_science:1",
+            "mmlu_redux:formal_logic:0", "mmlu_redux:formal_logic:1",
+            "mmlu_redux:machine_learning:0", "mmlu_redux:machine_learning:1",
+            "mmlu_redux:nutrition:0", "mmlu_redux:nutrition:1"
+          ]
+        },
+        {
+          "name": "openai/gsm8k",
+          "config": "main",
+          "split": "test",
+          "sampling": "First 10 deterministic test items (indices 0..9)",
+          "sample_ids": [
+            "gsm8k:test:0", "gsm8k:test:1", "gsm8k:test:2", "gsm8k:test:3", "gsm8k:test:4",
+            "gsm8k:test:5", "gsm8k:test:6", "gsm8k:test:7", "gsm8k:test:8", "gsm8k:test:9"
+          ]
+        }
+      ],
+      "total_matched_items": 20
+    },
+    "suite_2_executable_cognition": {
+      "name": "exergynet_c_to_f_deterministic_transforms",
+      "sampling": "20 deterministic Celsius temperatures across cold admission (items 1..3), unseen inputs (items 4..13, 19..20), and exact repeats (items 14..18)",
+      "inputs_celsius": [0.0, 10.0, 20.0, 25.0, 37.0, 100.0, -40.0, 15.5, 42.0, 88.5, 12.0, -17.5, 65.0, 25.0, 37.0, 100.0, 0.0, -40.0, 73.25, 212.0],
+      "sample_ids": [
+        "c2f:01", "c2f:02", "c2f:03", "c2f:04", "c2f:05",
+        "c2f:06", "c2f:07", "c2f:08", "c2f:09", "c2f:10",
+        "c2f:11", "c2f:12", "c2f:13", "c2f:14", "c2f:15",
+        "c2f:16", "c2f:17", "c2f:18", "c2f:19", "c2f:20"
+      ],
+      "total_matched_items": 20
+    }
+  },
+  "evaluation_criteria": {
+    "mmlu_redux": "Official rosetta.utils.evaluate.extract_answer_from_content exact match against gold choice letter A/B/C/D",
+    "gsm8k": "Exact numeric match (abs(pred - gold) <= 1e-6) extracted from final answer / #### token",
+    "c_to_f": "Exact numeric match (abs(pred - (x * 9/5 + 32)) <= 1e-2)"
+  },
+  "hardware_and_precision": {
+    "local_c2c_hardware": "Intel Core Ultra 9 288V (8 cores, 4 P-core threads), 15 GiB RAM, CUDA unavailable (CPU execution)",
+    "local_c2c_precision": "torch.bfloat16",
+    "exergynet_portal_precision": "Server-hosted AWQ (vanguard-pro / vanguard-ultra)"
+  },
+  "generation_parameters": {
+    "do_sample": false,
+    "temperature": 0.0,
+    "max_new_tokens_mmlu": 64,
+    "max_new_tokens_gsm8k": 160,
+    "max_new_tokens_c2f": 48,
+    "two_stage_background_max_new_tokens": 96
+  },
+  "cache_and_warmup_policies": {
+    "c2c_cache_policy": "Fresh per-item KV-cache extraction and projection; zero cross-request persistent cache",
+    "gen0_cache_policy": "Stateless GEN0 routing (X-ExergyNet-Architecture: gen0); zero cognition reuse",
+    "gen1_cold_policy": "Fresh isolated namespace with zero prior admissions; includes admission/verification overhead",
+    "gen1_mature_policy": "Verified namespace post-ADMIT_COMPILE; every fallback model call logged",
+    "warmup": "1 unrecorded warmup forward pass per local model before timing; GEN1 cold admission steps explicitly recorded in Cold arm"
+  },
+  "repetition_and_statistics": {
+    "pilot_repetitions_per_item": 1,
+    "lifecycle_track_iii_cases": 10,
+    "statistical_tests": [
+      "McNemar exact paired test for matched binary accuracy",
+      "Bootstrap 95% confidence intervals (B=2000) for accuracy (mean) and latency (median)",
+      "Wilcoxon signed-rank test (signed z) for paired latency",
+      "Median, P95, P99 (sample max at n<=20), variance, and cost per correct result"
+    ],
+    "predeclared_noninferiority_margin": -0.10,
+    "sample_power_classification": "Controlled bounded pilot (n=20 per suite); descriptive + paired non-parametric inference, not a full-corpus powered claim"
+  },
+  "expenditure_ceiling": {
+    "max_portal_promotional_spend_usd": 2.0,
+    "financial_execution": "HARD_DISABLED"
+  },
+  "exclusion_and_acceptance_criteria": {
+    "exclusion": "No silent exclusion of valid items; HTTP/runtime failures logged verbatim in RAW_EXECUTION_RECORDS.jsonl",
+    "acceptance": "All 9 arms (A0..H) measured or causal incompatibility documented with actual telemetry; 100% adapter integrity gate pass; orchestration tokens strictly separated from competitor tokens"
+  }
+}

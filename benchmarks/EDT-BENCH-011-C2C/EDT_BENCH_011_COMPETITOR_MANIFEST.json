@@ -1,0 +1,43 @@
+{
+  "schema": "EDT_BENCH_011_COMPETITOR_MANIFEST_V1",
+  "paper": {
+    "title": "Cache-to-Cache: Direct Semantic Communication Between Large Language Models",
+    "arxiv": "https://arxiv.org/abs/2510.03215",
+    "iclr_2026": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/474ada926b331d78f06d95e8913111cc-Abstract-Conference.html",
+    "version": "arXiv:2510.03215v2 (2026-03-02)"
+  },
+  "repository": {
+    "url": "https://github.com/thu-nics/C2C",
+    "local_path": "./C2C",
+    "commit_sha": "5eac72b90faf7b3dc2638e874fe7cba1e74c8bcf",
+    "license": "Apache-2.0 (see C2C/LICENSE)"
+  },
+  "checkpoints_source": "huggingface://nics-efc/C2C_Fuser",
+  "selected_checkpoint": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final",
+  "paper_reported_baselines_qwen3_0_6b_plus_qwen2_5_0_5b": {
+    "openbookqa_full_500": {
+      "receiver_acc": 39.2,
+      "sharer_acc": 45.6,
+      "t2t_acc": 44.0,
+      "c2c_acc": 52.6,
+      "t2t_time_a100_s": 0.81,
+      "c2c_time_a100_s": 0.3
+    },
+    "arc_challenge_full_1172": {
+      "receiver_acc": 41.04,
+      "sharer_acc": 42.09,
+      "t2t_acc": 49.48,
+      "c2c_acc": 54.52,
+      "t2t_time_a100_s": 1.0,
+      "c2c_time_a100_s": 0.36
+    },
+    "mmlu_redux_full": {
+      "receiver_acc": 35.53,
+      "sharer_acc": 38.42,
+      "t2t_acc": 41.03,
+      "c2c_acc": 42.92,
+      "t2t_time_a100_s": 1.52,
+      "c2c_time_a100_s": 0.4
+    }
+  }
+}

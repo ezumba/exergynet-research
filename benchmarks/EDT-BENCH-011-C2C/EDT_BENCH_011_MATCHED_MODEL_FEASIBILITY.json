@@ -1,0 +1,27 @@
+{
+  "order": "ORDER_5_MATCHED_MODEL_QUALIFICATION",
+  "target_pair": [
+    "Qwen/Qwen3-0.6B",
+    "Qwen/Qwen2.5-0.5B-Instruct"
+  ],
+  "exergycode_provider_registry": [
+    "account:exergynet-vanguard (vanguard-pro, vanguard-ultra)",
+    "google",
+    "openai",
+    "anthropic",
+    "aws-bedrock",
+    "codex-runtime",
+    "claude-code"
+  ],
+  "portal_gen1_sidecar_models": [
+    "vanguard-pro (Qwen2.5-14B-Instruct-AWQ)",
+    "vanguard-ultra (Qwen2.5-32B-Instruct-AWQ)"
+  ],
+  "can_official_c2c_0_6b_pair_route_through_gen1_sidecar": false,
+  "causal_reason": "Portal GEN1 sidecar fronts only Portal-hosted vanguard-pro/vanguard-ultra endpoints and does not expose or proxy arbitrary local HuggingFace 0.6B/0.5B weights; ExergyCode does not register a local unauthenticated HuggingFace/PyTorch model provider without bypassing governed provider boundaries.",
+  "matched_model_controls_completed_instead": [
+    "Homogeneous C2C control: Qwen3-0.6B vs Qwen2.5-0.5B vs Text-to-Text vs Native C2C (Suite 1 & Suite 2)",
+    "Homogeneous ExergyNet control: vanguard-pro Two-Stage Text-to-Text vs GEN0 vs GEN1 Cold vs GEN1 Mature (Suite 1, Suite 2, and persistent app-server paired turns)"
+  ],
+  "prohibition_enforced": "Architecture-level superiority claims derived from comparing heterogeneous 0.6B+0.5B models against 14B/32B vanguard-pro models remain strictly prohibited."
+}

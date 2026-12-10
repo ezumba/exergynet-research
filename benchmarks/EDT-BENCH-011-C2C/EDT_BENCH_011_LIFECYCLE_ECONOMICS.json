@@ -1,0 +1,89 @@
+{
+  "benchmark_id": "EDT-BENCH-011-C2C",
+  "c2c_cost_components": {
+    "projection_training_recipe": "500,000 OpenHermesChat samples, 1 epoch, 8x CUDA GPUs (from C2C_0.6+0.5.json; pretrained nics-efc/C2C_Fuser reused at $0 additional training spend)",
+    "checkpoint_footprint_mb": 913,
+    "local_memory_residency_mb": 3952.83,
+    "inter_model_kv_transfer_bytes_suite1": 33509376
+  },
+  "exergynet_cost_components": {
+    "gen0_unit_cost_usd_suite2": 0.018012,
+    "gen1_cold_3obs_admission_cost_usd": 0.036464,
+    "gen1_mature_unit_cost_usd": 0.0,
+    "exact_match_cache_control_suite2": {
+      "total_items": 20,
+      "exact_repeat_hits": 5,
+      "exact_match_model_calls_required": 15,
+      "gen1_mature_model_calls_required": 3,
+      "gen1_advantage_over_exact_match_cache": "Parametric verified executable cognition generalizes to unseen values (c2f:04..13) where exact-match response caching has 0% hit rate."
+    },
+    "break_even_requests_vs_gen0": 4
+  },
+  "workload_repetition_levels": [
+    {
+      "workload_requests": 1,
+      "epistemic_status": "measured",
+      "gen0_model_calls": 1,
+      "gen0_estimated_cost_usd": 0.018012,
+      "gen1_cold_plus_mature_model_calls": 1,
+      "gen1_model_call_avoidance_rate": 0.0,
+      "gen1_estimated_cost_usd": 0.012155,
+      "exact_match_cache_control_model_calls_on_parametric_stream": 1,
+      "c2c_local_model_forward_pairs": 1,
+      "c2c_estimated_cpu_compute_sec": 3.45,
+      "t2t_estimated_cpu_compute_sec": 3.17
+    },
+    {
+      "workload_requests": 10,
+      "epistemic_status": "mathematically_extrapolated_from_n20_pilot",
+      "gen0_model_calls": 10,
+      "gen0_estimated_cost_usd": 0.18012,
+      "gen1_cold_plus_mature_model_calls": 3,
+      "gen1_model_call_avoidance_rate": 0.7,
+      "gen1_estimated_cost_usd": 0.036464,
+      "exact_match_cache_control_model_calls_on_parametric_stream": 10,
+      "c2c_local_model_forward_pairs": 10,
+      "c2c_estimated_cpu_compute_sec": 34.51,
+      "t2t_estimated_cpu_compute_sec": 31.71
+    },
+    {
+      "workload_requests": 100,
+      "epistemic_status": "mathematically_extrapolated_from_n20_pilot",
+      "gen0_model_calls": 100,
+      "gen0_estimated_cost_usd": 1.8012,
+      "gen1_cold_plus_mature_model_calls": 3,
+      "gen1_model_call_avoidance_rate": 0.97,
+      "gen1_estimated_cost_usd": 0.036464,
+      "exact_match_cache_control_model_calls_on_parametric_stream": 75.0,
+      "c2c_local_model_forward_pairs": 100,
+      "c2c_estimated_cpu_compute_sec": 345.11,
+      "t2t_estimated_cpu_compute_sec": 317.13
+    },
+    {
+      "workload_requests": 1000,
+      "epistemic_status": "mathematically_extrapolated_from_n20_pilot",
+      "gen0_model_calls": 1000,
+      "gen0_estimated_cost_usd": 18.012,
+      "gen1_cold_plus_mature_model_calls": 3,
+      "gen1_model_call_avoidance_rate": 0.997,
+      "gen1_estimated_cost_usd": 0.036464,
+      "exact_match_cache_control_model_calls_on_parametric_stream": 750.0,
+      "c2c_local_model_forward_pairs": 1000,
+      "c2c_estimated_cpu_compute_sec": 3451.09,
+      "t2t_estimated_cpu_compute_sec": 3171.31
+    },
+    {
+      "workload_requests": 10000,
+      "epistemic_status": "mathematically_extrapolated_from_n20_pilot",
+      "gen0_model_calls": 10000,
+      "gen0_estimated_cost_usd": 180.12,
+      "gen1_cold_plus_mature_model_calls": 3,
+      "gen1_model_call_avoidance_rate": 0.9997,
+      "gen1_estimated_cost_usd": 0.036464,
+      "exact_match_cache_control_model_calls_on_parametric_stream": 7500.0,
+      "c2c_local_model_forward_pairs": 10000,
+      "c2c_estimated_cpu_compute_sec": 34510.9,
+      "t2t_estimated_cpu_compute_sec": 31713.1
+    }
+  ]
+}

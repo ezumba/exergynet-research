@@ -1,0 +1,179 @@
+{
+  "order": "ORDER_3_MATCHED_ARCHITECTURE_CONTROLS",
+  "matched_model": "account:exergynet-vanguard/vanguard-pro",
+  "matched_sample_ids": [
+    "mmlu_redux:abstract_algebra:0",
+    "mmlu_redux:college_computer_science:0",
+    "gsm8k:test:0",
+    "gsm8k:test:1",
+    "gsm8k:test:2",
+    "c2f:01",
+    "c2f:04",
+    "c2f:05",
+    "c2f:07",
+    "c2f:09"
+  ],
+  "arms_on_identical_vanguard_pro_model": {
+    "ARM_B_MATCHED_T2T_VANGUARD_PRO_n10": {
+      "n": 10,
+      "accuracy": 0.8,
+      "total_model_calls": 20,
+      "total_tokens": 87984,
+      "total_cost_usd": 0.359256
+    },
+    "ARM_D_GEN0_VANGUARD_PRO_n10": {
+      "n": 10,
+      "accuracy": 0.9,
+      "total_model_calls": 10,
+      "total_tokens": 34026,
+      "total_cost_usd": 0.144216
+    },
+    "ARM_E_GEN1_COLD_VANGUARD_PRO_available": {
+      "n": 8,
+      "accuracy": 0.875,
+      "total_model_calls": 8,
+      "total_tokens": 25002,
+      "total_cost_usd": 0.107424
+    },
+    "ARM_F_GEN1_MATURE_VANGUARD_PRO_suite2_n5": {
+      "n": 5,
+      "accuracy": 1.0,
+      "total_model_calls": 1,
+      "total_tokens": 4484,
+      "total_cost_usd": 0.017972
+    }
+  },
+  "two_stage_records": [
+    {
+      "sample_id": "mmlu_redux:abstract_algebra:0",
+      "suite": "suite_1_nlp",
+      "gold": "B",
+      "parsed": "B",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9554,
+      "cost_usd": 0.039368,
+      "sharer_session_id": "sess_169c9903-9751-49a4-b3ba-53ed5cdf9f3e",
+      "receiver_session_id": "sess_95dc7b0e-b604-48c8-8376-a20e10bbc725"
+    },
+    {
+      "sample_id": "mmlu_redux:college_computer_science:0",
+      "suite": "suite_1_nlp",
+      "gold": "C",
+      "parsed": "A",
+      "correct": false,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9680,
+      "cost_usd": 0.039644,
+      "sharer_session_id": "sess_ef3b0527-250d-4edd-aa45-01eb06fb2845",
+      "receiver_session_id": "sess_7ee9624e-283c-4175-b3d4-b6ac94839d0a"
+    },
+    {
+      "sample_id": "gsm8k:test:0",
+      "suite": "suite_1_nlp",
+      "gold": 18.0,
+      "parsed": "18",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 4998,
+      "cost_usd": 0.020556,
+      "sharer_session_id": "sess_1f5a9c57-ddee-4b04-b8a2-5ab39ac31d8a",
+      "receiver_session_id": "sess_71bcdb6b-490d-43a2-ac8c-3cf4eb1f992e"
+    },
+    {
+      "sample_id": "gsm8k:test:1",
+      "suite": "suite_1_nlp",
+      "gold": 3.0,
+      "parsed": "3",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9091,
+      "cost_usd": 0.036904,
+      "sharer_session_id": "sess_3572a171-6784-47f0-b311-57250201c781",
+      "receiver_session_id": "sess_f12465e0-5147-41c2-bec2-d6f2bd017396"
+    },
+    {
+      "sample_id": "gsm8k:test:2",
+      "suite": "suite_1_nlp",
+      "gold": 70000.0,
+      "parsed": "80000",
+      "correct": false,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9405,
+      "cost_usd": 0.04056,
+      "sharer_session_id": "sess_1819866b-ff5e-4d0d-aecf-876e4f88efd3",
+      "receiver_session_id": "sess_07a7a0fd-7bd3-4659-befa-42f56573cb8a"
+    },
+    {
+      "sample_id": "c2f:01",
+      "suite": "suite_2_c2f",
+      "gold": 32.0,
+      "parsed": "32",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9010,
+      "cost_usd": 0.036112,
+      "sharer_session_id": "sess_c77d7ec2-00c5-4fa5-927b-217426a1b1f3",
+      "receiver_session_id": "sess_0986f19e-ef56-482d-b676-14430bd8ee39"
+    },
+    {
+      "sample_id": "c2f:04",
+      "suite": "suite_2_c2f",
+      "gold": 77.0,
+      "parsed": "77.0",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9022,
+      "cost_usd": 0.036208,
+      "sharer_session_id": "sess_d4f9547a-9bf1-4984-b20b-a11c71f1ba67",
+      "receiver_session_id": "sess_0af49105-7485-4638-a28f-e56b3bcce6f0"
+    },
+    {
+      "sample_id": "c2f:05",
+      "suite": "suite_2_c2f",
+      "gold": 98.6,
+      "parsed": "98.6",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9022,
+      "cost_usd": 0.036208,
+      "sharer_session_id": "sess_bf0ead43-d8f3-488a-889d-dfcfe703eae2",
+      "receiver_session_id": "sess_1a41abca-a54c-4748-8b95-14d7046e4c61"
+    },
+    {
+      "sample_id": "c2f:07",
+      "suite": "suite_2_c2f",
+      "gold": -40.0,
+      "parsed": "-40.0",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9176,
+      "cost_usd": 0.037448,
+      "sharer_session_id": "sess_8c8a58e1-23af-4510-9e2b-0ca5dfdbf42e",
+      "receiver_session_id": "sess_8cd680d8-399b-47cd-bcf2-29af8e008093"
+    },
+    {
+      "sample_id": "c2f:09",
+      "suite": "suite_2_c2f",
+      "gold": 107.6,
+      "parsed": "107.6",
+      "correct": true,
+      "model": "vanguard-pro (2-stage Text-to-Text)",
+      "model_calls": 2,
+      "total_tokens": 9026,
+      "cost_usd": 0.036248,
+      "sharer_session_id": "sess_6d84b7b0-861f-4b5d-b9c9-46c94bf77a0e",
+      "receiver_session_id": "sess_66af60fa-34b3-4531-b453-6a9fb6714885"
+    }
+  ],
+  "heterogeneous_attribution_disclaimer": "Accuracy differences between local Qwen3-0.6B+Qwen2.5-0.5B and Portal vanguard-pro are due to model scale/family, NOT ExergyNet architecture. Within vanguard-pro alone, GEN1 Mature reduces model calls and inference tokens by 100% on c_to_f post-admission while preserving 100% accuracy."
+}

@@ -1,0 +1,420 @@
+{
+  "order": "ORDER_1_MEASUREMENT_BOUNDARY_CORRECTION",
+  "correction_note": "Withdrawn prior unsupported claim comparing GEN1 Mature sidecar latency (216.3 ms) against GEN0 full CLI wall latency (23,384.7 ms). All arms are reconstructed below on identical boundaries from raw exergycode-2026-12-09.jsonl timestamps and sidecar provenance.",
+  "suites": {
+    "suite_1_nlp": {
+      "ARM_D_EXERGYNET_GEN0": {
+        "backend_processing_ms": {
+          "n": 20,
+          "min_ms": 878.0,
+          "median_ms": 4515.5,
+          "mean_ms": 5670.35,
+          "p95_ms": 13923.0,
+          "max_ms": 14414.0
+        },
+        "full_cli_wall_ms": {
+          "n": 20,
+          "min_ms": 20188.46,
+          "median_ms": 25001.98,
+          "mean_ms": 26058.27,
+          "p95_ms": 33877.84,
+          "max_ms": 34571.05
+        },
+        "runtime_init_overhead_ms": {
+          "n": 20,
+          "min_ms": 15058.0,
+          "median_ms": 15155.5,
+          "mean_ms": 15143.55,
+          "p95_ms": 15234.0,
+          "max_ms": 15302.0
+        },
+        "post_model_finalization_ms": {
+          "n": 20,
+          "min_ms": 1558.0,
+          "median_ms": 1653.0,
+          "mean_ms": 1659.3,
+          "p95_ms": 1748.0,
+          "max_ms": 1864.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 0
+        }
+      },
+      "ARM_E_EXERGYNET_GEN1_COLD": {
+        "backend_processing_ms": {
+          "n": 20,
+          "min_ms": 866.0,
+          "median_ms": 4370.0,
+          "mean_ms": 8003.9,
+          "p95_ms": 17145.0,
+          "max_ms": 62004.0
+        },
+        "full_cli_wall_ms": {
+          "n": 20,
+          "min_ms": 20152.0,
+          "median_ms": 25398.22,
+          "mean_ms": 28247.72,
+          "p95_ms": 37148.54,
+          "max_ms": 82787.43
+        },
+        "runtime_init_overhead_ms": {
+          "n": 20,
+          "min_ms": 15076.0,
+          "median_ms": 15113.0,
+          "mean_ms": 15132.15,
+          "p95_ms": 15234.0,
+          "max_ms": 15275.0
+        },
+        "post_model_finalization_ms": {
+          "n": 20,
+          "min_ms": 1544.0,
+          "median_ms": 1623.0,
+          "mean_ms": 1693.75,
+          "p95_ms": 1871.0,
+          "max_ms": 2878.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 19,
+          "min_ms": 196.73,
+          "median_ms": 1175.93,
+          "mean_ms": 4250.72,
+          "p95_ms": 9340.96,
+          "max_ms": 16286.3
+        }
+      },
+      "ARM_F_EXERGYNET_GEN1_MATURE": {
+        "backend_processing_ms": {
+          "n": 6,
+          "min_ms": 1385.0,
+          "median_ms": 1794.5,
+          "mean_ms": 2131.0,
+          "p95_ms": 3981.0,
+          "max_ms": 3981.0
+        },
+        "full_cli_wall_ms": {
+          "n": 6,
+          "min_ms": 22239.48,
+          "median_ms": 23783.79,
+          "mean_ms": 23881.18,
+          "p95_ms": 26041.92,
+          "max_ms": 26041.92
+        },
+        "runtime_init_overhead_ms": {
+          "n": 6,
+          "min_ms": 15118.0,
+          "median_ms": 15178.5,
+          "mean_ms": 15210.67,
+          "p95_ms": 15436.0,
+          "max_ms": 15436.0
+        },
+        "post_model_finalization_ms": {
+          "n": 6,
+          "min_ms": 1547.0,
+          "median_ms": 1689.0,
+          "mean_ms": 1866.83,
+          "p95_ms": 2943.0,
+          "max_ms": 2943.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 6,
+          "min_ms": 358.23,
+          "median_ms": 541.93,
+          "mean_ms": 673.96,
+          "p95_ms": 1175.8,
+          "max_ms": 1175.8
+        }
+      },
+      "ARM_G_C2C_PLUS_GEN0": {
+        "backend_processing_ms": {
+          "n": 3,
+          "min_ms": 1594.0,
+          "median_ms": 1596.0,
+          "mean_ms": 3811.0,
+          "p95_ms": 8243.0,
+          "max_ms": 8243.0
+        },
+        "full_cli_wall_ms": {
+          "n": 3,
+          "min_ms": 19299.83,
+          "median_ms": 19351.57,
+          "mean_ms": 21606.32,
+          "p95_ms": 26167.57,
+          "max_ms": 26167.57
+        },
+        "runtime_init_overhead_ms": {
+          "n": 3,
+          "min_ms": 15073.0,
+          "median_ms": 15076.0,
+          "mean_ms": 15076.67,
+          "p95_ms": 15081.0,
+          "max_ms": 15081.0
+        },
+        "post_model_finalization_ms": {
+          "n": 3,
+          "min_ms": 1092.0,
+          "median_ms": 1139.0,
+          "mean_ms": 1162.67,
+          "p95_ms": 1257.0,
+          "max_ms": 1257.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 0
+        }
+      }
+    },
+    "suite_2_c2f": {
+      "ARM_D_EXERGYNET_GEN0": {
+        "backend_processing_ms": {
+          "n": 20,
+          "min_ms": 1097.0,
+          "median_ms": 1941.5,
+          "mean_ms": 2651.6,
+          "p95_ms": 9496.0,
+          "max_ms": 11551.0
+        },
+        "full_cli_wall_ms": {
+          "n": 20,
+          "min_ms": 21248.17,
+          "median_ms": 23384.65,
+          "mean_ms": 24139.01,
+          "p95_ms": 32615.91,
+          "max_ms": 33585.89
+        },
+        "runtime_init_overhead_ms": {
+          "n": 20,
+          "min_ms": 15088.0,
+          "median_ms": 15193.0,
+          "mean_ms": 15193.35,
+          "p95_ms": 15295.0,
+          "max_ms": 15316.0
+        },
+        "post_model_finalization_ms": {
+          "n": 20,
+          "min_ms": 1582.0,
+          "median_ms": 1683.5,
+          "mean_ms": 1781.5,
+          "p95_ms": 2036.0,
+          "max_ms": 2803.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 0
+        }
+      },
+      "ARM_E_EXERGYNET_GEN1_COLD": {
+        "backend_processing_ms": {
+          "n": 6,
+          "min_ms": 1139.0,
+          "median_ms": 1256.0,
+          "mean_ms": 1316.17,
+          "p95_ms": 1659.0,
+          "max_ms": 1659.0
+        },
+        "full_cli_wall_ms": {
+          "n": 6,
+          "min_ms": 22382.38,
+          "median_ms": 23171.28,
+          "mean_ms": 23077.26,
+          "p95_ms": 23743.52,
+          "max_ms": 23743.52
+        },
+        "runtime_init_overhead_ms": {
+          "n": 6,
+          "min_ms": 15186.0,
+          "median_ms": 15253.5,
+          "mean_ms": 15266.67,
+          "p95_ms": 15365.0,
+          "max_ms": 15365.0
+        },
+        "post_model_finalization_ms": {
+          "n": 6,
+          "min_ms": 1661.0,
+          "median_ms": 1759.5,
+          "mean_ms": 1743.17,
+          "p95_ms": 1820.0,
+          "max_ms": 1820.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 6,
+          "min_ms": 206.28,
+          "median_ms": 271.04,
+          "mean_ms": 351.82,
+          "p95_ms": 692.91,
+          "max_ms": 692.91
+        }
+      },
+      "ARM_F_COLD_ADMISSION": {
+        "backend_processing_ms": {
+          "n": 3,
+          "min_ms": 1803.0,
+          "median_ms": 1942.0,
+          "mean_ms": 1898.0,
+          "p95_ms": 1949.0,
+          "max_ms": 1949.0
+        },
+        "full_cli_wall_ms": {
+          "n": 3,
+          "min_ms": 22033.96,
+          "median_ms": 22299.69,
+          "mean_ms": 22305.37,
+          "p95_ms": 22582.47,
+          "max_ms": 22582.47
+        },
+        "runtime_init_overhead_ms": {
+          "n": 3,
+          "min_ms": 15111.0,
+          "median_ms": 15134.0,
+          "mean_ms": 15132.0,
+          "p95_ms": 15151.0,
+          "max_ms": 15151.0
+        },
+        "post_model_finalization_ms": {
+          "n": 3,
+          "min_ms": 1535.0,
+          "median_ms": 1600.0,
+          "mean_ms": 1593.33,
+          "p95_ms": 1645.0,
+          "max_ms": 1645.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 3,
+          "min_ms": 878.62,
+          "median_ms": 882.06,
+          "mean_ms": 910.33,
+          "p95_ms": 970.32,
+          "max_ms": 970.32
+        }
+      },
+      "ARM_F_MATURE": {
+        "backend_processing_ms": {
+          "n": 17,
+          "min_ms": 1085.0,
+          "median_ms": 1183.0,
+          "mean_ms": 1679.06,
+          "p95_ms": 1414.0,
+          "max_ms": 9440.0
+        },
+        "full_cli_wall_ms": {
+          "n": 17,
+          "min_ms": 20957.02,
+          "median_ms": 22862.2,
+          "mean_ms": 23270.47,
+          "p95_ms": 26750.79,
+          "max_ms": 31802.71
+        },
+        "runtime_init_overhead_ms": {
+          "n": 17,
+          "min_ms": 15082.0,
+          "median_ms": 15179.0,
+          "mean_ms": 15183.35,
+          "p95_ms": 15346.0,
+          "max_ms": 15349.0
+        },
+        "post_model_finalization_ms": {
+          "n": 17,
+          "min_ms": 1549.0,
+          "median_ms": 1649.0,
+          "mean_ms": 1707.41,
+          "p95_ms": 1909.0,
+          "max_ms": 2382.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 17,
+          "min_ms": 202.06,
+          "median_ms": 216.26,
+          "mean_ms": 211.91,
+          "p95_ms": 219.03,
+          "max_ms": 219.94
+        }
+      },
+      "ARM_G_C2C_PLUS_GEN0": {
+        "backend_processing_ms": {
+          "n": 2,
+          "min_ms": 1350.0,
+          "median_ms": 1393.0,
+          "mean_ms": 1393.0,
+          "p95_ms": 1436.0,
+          "max_ms": 1436.0
+        },
+        "full_cli_wall_ms": {
+          "n": 2,
+          "min_ms": 19124.53,
+          "median_ms": 19144.53,
+          "mean_ms": 19144.53,
+          "p95_ms": 19164.53,
+          "max_ms": 19164.53
+        },
+        "runtime_init_overhead_ms": {
+          "n": 2,
+          "min_ms": 15097.0,
+          "median_ms": 15108.5,
+          "mean_ms": 15108.5,
+          "p95_ms": 15120.0,
+          "max_ms": 15120.0
+        },
+        "post_model_finalization_ms": {
+          "n": 2,
+          "min_ms": 1006.0,
+          "median_ms": 1036.5,
+          "mean_ms": 1036.5,
+          "p95_ms": 1067.0,
+          "max_ms": 1067.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 0
+        }
+      },
+      "ARM_H_C2C_PLUS_GEN1": {
+        "backend_processing_ms": {
+          "n": 6,
+          "min_ms": 681.0,
+          "median_ms": 1036.0,
+          "mean_ms": 1036.17,
+          "p95_ms": 1394.0,
+          "max_ms": 1394.0
+        },
+        "full_cli_wall_ms": {
+          "n": 6,
+          "min_ms": 18414.68,
+          "median_ms": 18772.33,
+          "mean_ms": 18788.48,
+          "p95_ms": 19221.53,
+          "max_ms": 19221.53
+        },
+        "runtime_init_overhead_ms": {
+          "n": 6,
+          "min_ms": 15072.0,
+          "median_ms": 15080.5,
+          "mean_ms": 15080.17,
+          "p95_ms": 15085.0,
+          "max_ms": 15085.0
+        },
+        "post_model_finalization_ms": {
+          "n": 6,
+          "min_ms": 1018.0,
+          "median_ms": 1025.5,
+          "mean_ms": 1047.33,
+          "p95_ms": 1137.0,
+          "max_ms": 1137.0
+        },
+        "sidecar_verification_retrieval_ms": {
+          "n": 6,
+          "min_ms": 205.89,
+          "median_ms": 531.16,
+          "mean_ms": 548.58,
+          "p95_ms": 919.55,
+          "max_ms": 919.55
+        }
+      }
+    }
+  },
+  "matched_boundary_deltas_suite2_gen1_mature_vs_gen0": {
+    "backend_processing_median_gen0_ms": 1941.5,
+    "backend_processing_median_gen1_mature_ms": 1183.0,
+    "backend_latency_reduction_pct": 39.07,
+    "full_cli_wall_median_gen0_ms": 23384.65,
+    "full_cli_wall_median_gen1_mature_ms": 22862.2,
+    "full_cli_latency_reduction_pct": 2.23,
+    "sidecar_retrieval_median_ms": 216.26,
+    "explanation": "Full CLI wall latency is dominated by ~15s per-process Node/MCP startup overhead in standalone -p runs; isolating backend request execution yields the true server-side latency reduction."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "EDT_BENCH_011_MODEL_PAIR_MANIFEST_V1",
+  "receiver_model": "Qwen/Qwen3-0.6B",
+  "sharer_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "fuser_checkpoint": "nics-efc/C2C_Fuser/qwen3_0.6b+qwen2.5_0.5b_Fuser/final",
+  "fuser_layers": 28,
+  "exergynet_model": "vanguard-pro",
+  "exergynet_fallback_or_cross_model": "vanguard-ultra"
+}

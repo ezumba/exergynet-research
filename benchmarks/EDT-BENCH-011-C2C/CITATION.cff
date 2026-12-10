@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you reference the EDT-BENCH-011-C2C comparative pilot, please cite it as below."
+title: "Governed Cognition Reuse Across Heterogeneous Model Communication: An ExergyNet GEN1 and Cache-to-Cache Integration Pilot"
+version: "1.1.0"
+date-released: "2026-12-09"
+doi: "10.5281/zenodo.25028114"
+authors:
+  - name: "Seven Ezumba"
+    affiliation: "Ezumba Dynasty Trust / ExergyNet"
+  - name: "Ezumba Dynasty Trust Engineering"
+    affiliation: "ExergyNet"
+keywords:
+  - "Cache-to-Cache"
+  - "ExergyNet"
+  - "ExergyCode"
+  - "GEN0"
+  - "GEN1"
+  - "Verified Cognition Reuse"
+license: "Apache-2.0"
+references:
+  - type: conference-paper
+    title: "Cache-to-Cache: Direct Semantic Communication Between Large Language Models"
+    year: 2026
+    url: "https://arxiv.org/abs/2510.03215"

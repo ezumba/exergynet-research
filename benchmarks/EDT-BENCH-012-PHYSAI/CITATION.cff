@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Persistent Cognitive Infrastructure for Physical AI: A Controlled Evaluation of Governed Multimodal Cognition Using the Open Navigation Robotics Workload"
+message: "If you use this dataset or evaluation, please cite it using the Zenodo DOI."
+type: dataset
+authors:
+  - name: "Exergy Dynamic Technologies (EDT) Research"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25057968"
+url: "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-012-PHYSAI"
+license: Apache-2.0
+date-released: "2026-12-10"

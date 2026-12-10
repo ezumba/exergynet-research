@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-12-10T14:44:35Z",
+  "benchmark_id": "EDT-BENCH-012-PHYSAI",
+  "title": "Persistent Cognitive Infrastructure for Physical AI: A Controlled Evaluation of Governed Multimodal Cognition Using the Open Navigation Robotics Workload",
+  "upstream_reference": {
+    "repository": "https://github.com/open-navigation/opennav_robotics_workload_benchmark",
+    "pinned_commit": "f9cc1a51fc471f6c07e3241378ce3443227a87a1",
+    "license": "Apache-2.0",
+    "modified": false
+  },
+  "simulation_host_envelope": {
+    "environment": "Virtualized Linux (WSL2 Ubuntu, x86_64)",
+    "cpu": "Intel Core Ultra 9 288V (8 logical cores exposed)",
+    "ram_gib": 15.0,
+    "local_gpu_cuda_egl": false,
+    "gazebo_cpu_rtf": 0.31,
+    "electrical_energy_observable": false,
+    "electrical_energy_status": "ENERGY_NOT_OBSERVABLE"
+  },
+  "matched_models": {
+    "stage3_full_and_ros2": {
+      "model_id": "us.amazon.nova-lite-v1:0",
+      "temperature": 0.0,
+      "n_stage3_per_arm": 500
+    },
+    "stage2_pilot_and_tracks_d_e_f": {
+      "model_id": "gemma-4-31b-it",
+      "temperature": 0.0,
+      "n_stage2_per_arm": 30
+    },
+    "track_c_memory_qa": {
+      "model_id": "us.amazon.nova-pro-v1:0",
+      "temperature": 0.0
+    }
+  },
+  "non_claims": [
+    "Simulation-only; no physical robot or official Open Navigation hardware leaderboard qualification.",
+    "Experimental multimodal robotics adapter distinguished from production text-only GEN1 endpoints.",
+    "Electrical energy ENERGY_NOT_OBSERVABLE; token reductions are never converted to Joules."
+  ]
+}

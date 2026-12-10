@@ -5,7 +5,7 @@
 **Published By:** EDT INC (`ai@exergynet.org`)  
 **Release Date:** `2026-12-02`  
 **Disclosure Doctrine:** `WHAT-not-HOW`  
-**Zenodo DOI:** [`10.5281/zenodo.24763046`](https://doi.org/10.5281/zenodo.24763046) (Concept DOI: `10.5281/zenodo.24763045`; historical lineage preserved at `10.5281/zenodo.24544305`, `10.5281/zenodo.24685204`, `10.5281/zenodo.24021817`, `10.5281/zenodo.24728558`)
+**Zenodo DOI:** [`10.5281/zenodo.24763046`](https://doi.org/10.5281/zenodo.24763046) (Concept DOI: `10.5281/zenodo.24763045`; historical lineage preserved at `10.5281/zenodo.24544305`, `10.5281/zenodo.24685204`, `10.5281/zenodo.24021817`)
 
 ---
 
@@ -187,7 +187,6 @@ This publication strictly limits all claims to directly measured evidence:
 - **ExergyNet V5 White Paper:** DOI `10.5281/zenodo.24021817` (preserved independently)
 - **EDT-BENCH-001:** DOI `10.5281/zenodo.24544305` (preserved independently)
 - **EDT-BENCH-003-GBENCH:** DOI `10.5281/zenodo.24685204` (preserved independently)
-- **CDCP-2026 Preprint:** DOI `10.5281/zenodo.24728558` (preserved independently)
 - **Open Validator & Standard (`EPIES-001-v1.1-RC1`):** `https://github.com/ezumba/exergynet-research/tree/main/standards/EPIES-001`
 - **Installable Developer Distribution:** `pip install exergynet-gbench==0.2.1` (`exergynet-epies verify ...`)
 - **Hugging Face Dataset & Explorer:** `https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ` and `https://huggingface.co/spaces/exergynet/ExergyNet-Evidence-Explorer`

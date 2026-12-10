@@ -33,15 +33,6 @@ Four pre-registered GEN1 manuscripts and sanitized supporting bundles published 
 
 ---
 
-### CDCP-2026 (2026-12-01): The Computational Demand Control Plane — Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence
-
-*Author: Seven Ezumba ([ORCID: 0009-0008-4212-1739](https://orcid.org/0009-0008-4212-1739)) · ExergyNet Research / EDT INC · License: CC BY 4.0*
-
-Introduces the **Computational Demand Control Plane (CDCP)**, establishing computational demand as an independently governed multidimensional variable $\mathcal{N}_q = (\pi^*, \mathbf{W}^*)$ upstream of placement and hardware execution. Formalizes computational surplus $\Sigma_J(q, \pi) = J(\pi) - J^*(q) \geq 0$ with non-overlapping six-component lifecycle accounting, generalized baseline selection-cost admissibility, policy-conditioned context sufficiency frontiers ($\mathcal{K}_q$), rational metareasoning, and First/Second Law thermodynamic boundaries across Type-I dissipative and prospective Type-II substrates, grounded in published empirical records (`EDT-BENCH-003-GBENCH`, `EDT-BENCH-001`, and `ExergyNet V5`).
-
-- **Preprint, Figures & BibTeX:** [publications/CDCP-2026/README.md](publications/CDCP-2026/README.md) · [PDF](publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf) · [Zenodo Record 24728558](https://zenodo.org/records/24728558) (assigned DOI `10.5281/zenodo.24728558` / Concept `24728557`; external `doi.org` resolution pending Zenodo Support sync) · [ExergyNet](https://exergynet.org/research-cdcp.html)
-
----
 
 ## Featured Benchmarks & Evaluation Standards
 
@@ -124,7 +115,6 @@ The observed 1.8 percentage-point difference between xLMP (76.2%) and the Oracle
 | CICA-H200-2026 | Computational Integrity in GPU-Accelerated Cryptography: Lessons from ExergyNet's July 2026 H200 Investigation | Retrospective Report | 2026-12-07 | [10.5281/zenodo.24945304](https://doi.org/10.5281/zenodo.24945304) | [Report](publications/CICA-H200-2026/CICA_PUBLIC_RESEARCH_REPORT.md) · [Assurance Portal](https://exergynet.org/assurance) · [Web Report](https://exergynet.org/research-h200-computational-integrity-2026.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-CICA-H200-2026) |
 | EDT-BENCH-009 | Independent Comparative Evaluation of Amazon Ergo 1.0 with ExergyNet GEN0 and GEN1 Persistent Cognition | Benchmark Report | 2026-12-07 | [10.5281/zenodo.24944380](https://doi.org/10.5281/zenodo.24944380) | [Report](publications/ERGO-COMPARATIVE-009-2026/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-009-ergo.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-009-ERGO) |
 | EDT-BENCH-005-PIQ / EPIES-001-v1.1-RC1 | ExergyNet Persistent Intelligence: Competitive Memory Architecture Evaluation and EPIES-001 Candidate Standard | Benchmark & Standard | 2026-12-02 | [10.5281/zenodo.24763046](https://doi.org/10.5281/zenodo.24763046) | [Standard & Validator](standards/EPIES-001/README.md) · [Report](benchmarks/EDT-BENCH-005-PIQ/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-005-piq.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-EPIES-001-EDT-BENCH-005-PIQ) |
-| CDCP-2026 | The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence | Scientific Preprint | 2026-12-01 | [Zenodo 24728558](https://zenodo.org/records/24728558) (`10.5281/zenodo.24728558` pending `doi.org` sync) | [Preprint](publications/CDCP-2026/README.md) · [PDF](publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf) · [ExergyNet](https://exergynet.org/research-cdcp.html) |
 | EDT-BENCH-003 | ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench | Benchmark Report | 2026-11-29 | [10.5281/zenodo.24685204](https://doi.org/10.5281/zenodo.24685204) | [Report](benchmarks/EDT-BENCH-003/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-003.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-003-gBench) |
 | EDT-BENCH-001 | ExergyNet Achieves 76.2% Accuracy on LongMemEval-S | Benchmark Report | 2026-11-25 | [10.5281/zenodo.24544305](https://doi.org/10.5281/zenodo.24544305) | [Report](benchmarks/EDT-BENCH-001/README.md) · [ExergyNet](https://exergynet.org/research-edt-bench-001.html) · [Hugging Face](https://huggingface.co/datasets/exergynet/ExergyNet-LongMemEval-S-EDT-BENCH-001) |
 | EDT-BENCH-002 | Governed Multi-Agent Coordination & Single-Host LNES-22.R Qualification | Sanitized Overview | 2026-12-03 | Internal (no DOI) | [ExergyNet Overview](https://exergynet.org/research-edt-bench-002.html) |
@@ -146,7 +136,6 @@ exergynet-research/
 ├── LICENSE-STATUS.md                   Publication license terms
 ├── publication-index.json              Machine-readable publication index
 ├── publications/
-│   └── CDCP-2026/                      Computational Demand Control Plane preprint (CC BY 4.0)
 ├── standards/
 │   └── EPIES-001/                      EPIES-001-v1.1-RC1 standard, schema, validator, examples & runners
 ├── simulations/

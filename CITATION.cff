@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "To cite the foundational Computational Demand Control Plane preprint in this repository, use the preferred-citation below. Benchmark deposits EDT-BENCH-003 (doi: 10.5281/zenodo.24685204), EDT-BENCH-001 (doi: 10.5281/zenodo.24544305), and ExergyNet V5 (doi: 10.5281/zenodo.24021817) are preserved independently."
+message: "To cite the research artifacts in this repository, use the preferred-citation or references below."
 title: "ExergyNet Research"
 type: dataset
 date-released: "2026-12-02"
 url: "https://exergynet.org/research.html"
 repository-code: "https://github.com/ezumba/exergynet-research"
 abstract: >-
-  Official ExergyNet research publications, computational necessity formalisms,
-  computational efficiency evaluations, EPIES-001-v1.1-RC1 evaluation standard and validator,
-  benchmark results, and approved reproducibility materials. Published by ExergyNet Research /
-  EDT INC. Includes EDT-BENCH-005-PIQ & EPIES-001-v1.1-RC1 (doi: 10.5281/zenodo.24763046), CDCP-2026 (doi: 10.5281/zenodo.24728558),
+  Official ExergyNet research publications, computational efficiency evaluations,
+  EPIES-001-v1.1-RC1 evaluation standard and validator, benchmark results, and
+  approved reproducibility materials. Published by ExergyNet Research / EDT INC.
+  Includes EDT-BENCH-005-PIQ & EPIES-001-v1.1-RC1 (doi: 10.5281/zenodo.24763046),
   EDT-BENCH-003 (doi: 10.5281/zenodo.24685204), EDT-BENCH-001 (doi: 10.5281/zenodo.24544305),
   and ExergyNet V5 (doi: 10.5281/zenodo.24021817).
 authors:
@@ -17,35 +17,12 @@ authors:
     website: "https://exergynet.org"
     email: "ai@exergynet.org"
 keywords:
-  - Computational Demand Control Plane
-  - computational necessity
-  - computational surplus
+  - ExergyNet
   - persistent memory
   - context efficiency
   - LongMemEval
   - gBench
 license-url: "https://github.com/ezumba/exergynet-research/blob/main/LICENSE-STATUS.md"
-preferred-citation:
-  type: article
-  title: "The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence"
-  authors:
-    - family-names: "Ezumba"
-      given-names: "Seven"
-      affiliation: "ExergyNet Research / EDT INC"
-      orcid: "https://orcid.org/0009-0008-4212-1739"
-  year: 2026
-  version: "1.0.0"
-  license: "CC-BY-4.0"
-  doi: "10.5281/zenodo.24728558"
-  url: "https://exergynet.org/research-cdcp.html"
-  repository-code: "https://github.com/ezumba/exergynet-research/tree/main/publications/CDCP-2026"
-  identifiers:
-    - type: doi
-      value: "10.5281/zenodo.24728558"
-      description: "Zenodo Version 1.0.0 DOI for CDCP-2026"
-    - type: doi
-      value: "10.5281/zenodo.24728557"
-      description: "Zenodo Concept DOI for CDCP-2026"
 references:
   - type: report
     title: "ExergyNet: Controlled Evaluation of Model-Independent Context Delivery Through gBench (EDT-BENCH-003)"
@@ -72,8 +49,6 @@ references:
     year: 2026
     doi: "10.5281/zenodo.24021817"
     url: "https://exergynet.org/whitepaper.html"
-
-references:
   - type: article
     title: "Persistent Cognition Qualification (EDT-BENCH-007-PCQ)"
     doi: "10.5281/zenodo.24901526"

@@ -43,10 +43,3 @@ references:
         given-names: "Veena"
     year: 2026
     doi: "10.5281/zenodo.24021817"
-  - type: article
-    title: "The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence"
-    authors:
-      - family-names: "Ezumba"
-        given-names: "Seven"
-    year: 2026
-    doi: "10.5281/zenodo.24728558"

@@ -235,8 +235,7 @@
       "related_dois": [
         "10.5281/zenodo.24021817",
         "10.5281/zenodo.24544305",
-        "10.5281/zenodo.24685204",
-        "10.5281/zenodo.24728558"
+        "10.5281/zenodo.24685204"
       ],
       "key_results": {
         "benchmark": "LongMemEval-S",
@@ -260,43 +259,6 @@
       "doi_url": "https://doi.org/10.5281/zenodo.24763046",
       "zenodo_record_url": "https://zenodo.org/records/24763046",
       "e4_reproduction_invitation": "standards/EPIES-001/E4_INDEPENDENT_REPRODUCTION_INVITATION.md"
-    },
-    {
-      "id": "CDCP-2026",
-      "type": "scientific_preprint",
-      "title": "The Computational Demand Control Plane: Computational Necessity, Resource Conservation, and Substrate-Independent Intelligence",
-      "date": "2026-12-01",
-      "status": "PUBLISHED",
-      "authorization_date": "2026-12-01",
-      "license": "CC-BY-4.0",
-      "doi": "10.5281/zenodo.24728558",
-      "concept_doi": "10.5281/zenodo.24728557",
-      "doi_pending": true,
-      "doi_registrar": "Zenodo",
-      "doi_status_note": "Zenodo record https://zenodo.org/records/24728558 is published and live (HTTP 200, 7/7 files SHA-256 verified), but external doi.org and DataCite API resolution for 10.5281/zenodo.24728558 and Concept DOI 24728557 returns HTTP 404 pending Zenodo Support DataCite registration sync.",
-      "doi_url": "https://doi.org/10.5281/zenodo.24728558",
-      "zenodo_url": "https://zenodo.org/records/24728558",
-      "path": "publications/CDCP-2026/",
-      "pdf_file": "publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.pdf",
-      "pdf_sha256": "baee9b63644c87cce205c523d58525ccc94b72f2fca02614b50e5a05ed2f4268",
-      "markdown_file": "publications/CDCP-2026/CDCP_PUBLIC_PAPER_FINAL.md",
-      "bibtex_file": "publications/CDCP-2026/CDCP_PUBLIC_REFERENCES.bib",
-      "website_url": "https://exergynet.org/research-cdcp.html",
-      "related_dois": [
-        "10.5281/zenodo.24021817",
-        "10.5281/zenodo.24544305",
-        "10.5281/zenodo.24685204"
-      ],
-      "citation": {
-        "authors": [
-          "Seven Ezumba"
-        ],
-        "orcid": "0009-0008-4212-1739",
-        "year": 2026,
-        "venue": "ExergyNet Research / Zenodo Preprint",
-        "arxiv": null,
-        "bibtex_key": "ezumba2026cdcp"
-      }
     },
     {
       "id": "EDT-BENCH-003",
@@ -384,14 +346,6 @@
       "doi": "10.5281/zenodo.24957002",
       "path": "publications/NVDRIVER-T4-QUALIFICATION-010-2026",
       "status": "VERIFIED_WITH_LIMITATIONS"
-    },
-    {
-      "id": "EDT-CDCP-2026",
-      "title": "Compute & Data Center Physical Provenance Benchmark (CDCP-2026)",
-      "date": "2026-12-01",
-      "doi": "10.5281/zenodo.24728558",
-      "path": "benchmarks/CDCP-2026",
-      "status": "VERIFIED_WITH_LIMITATIONS (DataCite handle 404 pending)"
     }
   ],
   "cross_references": [

@@ -1,6 +1,6 @@
 # Computational Integrity in GPU-Accelerated Cryptography: Lessons from ExergyNet's July 2026 H200 Investigation
 
-**Author:** ExergyNet Research / EDT INC (Ezumba Dynasty Trust)  
+**Author:** ExergyNet Research / EDT INC  
 **Report ID:** `EDT-CICA-REPORT-2026-07-RETRO`  
 **Zenodo DOI:** [10.5281/zenodo.24945304](https://doi.org/10.5281/zenodo.24945304) (Concept DOI `10.5281/zenodo.24945303` · [Zenodo Record 24945304](https://zenodo.org/records/24945304))  
 **Date:** December 7, 2026 (Retrospective Technical Report on July–September 2026 Investigation)  

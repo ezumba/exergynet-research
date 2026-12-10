@@ -6,8 +6,8 @@ date-released: "2026-12-09"
 doi: "10.5281/zenodo.25028114"
 authors:
   - name: "Seven Ezumba"
-    affiliation: "Ezumba Dynasty Trust / ExergyNet"
-  - name: "Ezumba Dynasty Trust Engineering"
+    affiliation: "EDT INC / ExergyNet"
+  - name: "EDT INC Engineering"
     affiliation: "ExergyNet"
 keywords:
   - "Cache-to-Cache"

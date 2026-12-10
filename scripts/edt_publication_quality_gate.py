@@ -40,6 +40,7 @@ FORBIDDEN_DISCLOSURE_PATTERNS = [
     (r"127\.0\.0\.1:\d+|35\.245\.94\.102|34\.56\.246\.214|52\.44\.165\.199", "INTERNAL_ENDPOINT_IP"),
     (r"gen1_prod_sidecar|CognitiveJitRuntime|_build_equivalence_key|GovernedSemanticVerifier|attest_live_witness_quorum", "PROPRIETARY_SIDECAR_INTERNAL"),
     (r"VMN-DEFECT-\d+|exergynet_physai_adapter\.py|vmn_bridge\.mjs|biological_proxy", "INTERNAL_COMPONENT_OR_TICKET"),
+    (r"ezumba\s+dynasty\s+trust|dynasty\s+trust", "SHIELDED_TRUST_ENTITY_USE_EDT_INC"),
 ]
 
 

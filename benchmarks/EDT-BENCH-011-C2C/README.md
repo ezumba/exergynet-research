@@ -1,7 +1,7 @@
 # Governed Cognition Reuse Across Heterogeneous Model Communication: An ExergyNet GEN1 and Cache-to-Cache Integration Pilot
 
 **Benchmark Identifier:** `EDT-BENCH-011-C2C` (`QUALIFIED_PILOT`)  
-**Institution:** Ezumba Dynasty Trust / ExergyNet  
+**Institution:** EDT INC / ExergyNet  
 **Date:** December 9, 2026  
 **ExergyCode Runtime:** `1.0.0-exergycode.4-009e.18` (upgraded across `009e.12 -> 009e.14 -> 009e.15 -> 009e.18`)  
 **Competitor Baseline:** Official `thu-nics/C2C` (`5eac72b90faf7b3dc2638e874fe7cba1e74c8bcf`, Apache-2.0) + `nics-efc/C2C_Fuser` (`qwen3_0.6b+qwen2.5_0.5b_Fuser/final`)

@@ -1,0 +1,182 @@
+{
+  "benchmark_id": "EDT-BENCH-015",
+  "title": "EDT-BENCH-015: History-Independent Cognitive Scaling and Physical AI Qualification",
+  "publisher": "EDT INC",
+  "date_utc": "2026-12-11",
+  "disposition": "QUALIFIED_WITH_LIMITATIONS",
+  "failed_acceptance_criteria": [
+    {
+      "id": "AC-02",
+      "criterion": "GEN0 median retrieval latency growth H1 -> H4 <= 20.0%",
+      "measured": "Pre-remediation +2,327% (45.20 -> 1097.15 ms); Post-remediation +385.3% search (1.635 -> 7.934 ms R=3) and +47.4% top_k=1 search+recall (5.384 -> 7.938 ms)",
+      "status": "FAILED"
+    }
+  ],
+  "phase_a_historical_scaling": {
+    "tiers_tested": [
+      100,
+      1000,
+      4000,
+      10000,
+      100000,
+      1000000,
+      10000000
+    ],
+    "gen0_unrestricted_topk2_tokens": {
+      "1000": 137,
+      "1000000": 205,
+      "growth_pct": 49.6
+    },
+    "gen0_fixed_topk1_tokens": {
+      "1000": 137,
+      "1000000": 140,
+      "10000000": 141
+    },
+    "gen0_topk1_token_growth_h1_to_h4_pct": 2.19,
+    "gen0_topk1_token_growth_h1_to_h5_pct": 2.92,
+    "vmn_search_med_ms_r3": {
+      "100": 0.538,
+      "1000": 1.635,
+      "4000": 1.928,
+      "10000": 2.135,
+      "100000": 4.146,
+      "1000000": 7.934,
+      "10000000": 24.331
+    },
+    "linear_bm25_search_med_ms_r3": {
+      "100": 0.025,
+      "1000": 0.516,
+      "4000": 2.376,
+      "10000": 5.246,
+      "100000": 52.377,
+      "1000000": 371.59
+    },
+    "indexed_fts5_rag_arm_c2": {
+      "search_med_ms": {
+        "100": 0.044,
+        "1000": 0.068,
+        "10000": 0.392,
+        "100000": 0.562,
+        "1000000": 0.867,
+        "10000000": 1.341
+      },
+      "total_med_ms_with_llm": {
+        "100": 1002.23,
+        "1000": 989.25,
+        "10000": 823.85,
+        "100000": 836.86,
+        "1000000": 946.15,
+        "10000000": 1184.78
+      }
+    },
+    "gen1_mature_all_med_ms": {
+      "100": 21.02,
+      "1000": 13.81,
+      "10000": 11.98,
+      "100000": 23.77,
+      "1000000": 20.18,
+      "10000000": 20.93
+    },
+    "gen1_mature_reuse_only_med_ms": {
+      "100": 20.64,
+      "1000": 10.4,
+      "10000": 11.01,
+      "100000": 19.98,
+      "1000000": 16.55,
+      "10000000": 16.22
+    },
+    "gen1_mature_reuse_model_calls": 0,
+    "native_full_history_capacity_failure_threshold_H": 10000
+  },
+  "phase_b_closed_loop_gazebo_sim": {
+    "course_id": "EDT-NEW-134M-GAZEBO-V1",
+    "simulation_only": true,
+    "exact_drivingbench_reproduction": false,
+    "collisions": 0,
+    "gen1_mature_miss_rate_pct": {
+      "1Hz": 0.0,
+      "5Hz": 0.0,
+      "10Hz": 0.0,
+      "20Hz": 0.0,
+      "50Hz": 80.0
+    },
+    "native_miss_rate_pct": {
+      "1Hz": 50.0,
+      "5Hz": 100.0,
+      "10Hz": 100.0,
+      "20Hz": 100.0,
+      "50Hz": 100.0
+    },
+    "gen1_mature_10hz_med_ms": 16.23,
+    "native_10hz_med_ms": 859.79,
+    "matched_10hz_acceleration": 53.0
+  },
+  "phase_c_adversarial_invalidation": {
+    "core_and_stress_cases": 38,
+    "extended_sweep_cases": 3200,
+    "combined_invalidation_cases": 3233,
+    "critical_false_reuse": 0,
+    "clopper_pearson_95_upper_bound": 0.000926
+  },
+  "phase_d_recovery_concurrency": {
+    "total_classes": 10,
+    "passed": 10,
+    "duplicate_executions": 0,
+    "stale_contract_exposures": 0
+  },
+  "phase_e_cross_domain": {
+    "warehouse_robotics": {
+      "gen1_mature_acc": 1.0,
+      "gen1_mature_med_ms": 12.96,
+      "calls": "4/12",
+      "native_med_ms": 741.78,
+      "matched_speedup": 57.2
+    },
+    "industrial_process": {
+      "gen1_mature_acc": 1.0,
+      "gen1_mature_med_ms": 2.79,
+      "calls": "0/12",
+      "native_med_ms": 734.49,
+      "matched_speedup": 263.3
+    },
+    "sequential_agent": {
+      "gen1_mature_acc": 1.0,
+      "gen1_mature_med_ms": 2.75,
+      "calls": "0/9"
+    }
+  },
+  "economics_at_1m": {
+    "ingest_build_usd": 0.000729,
+    "storage_1hr_usd": 5.7e-05,
+    "gen0_marginal_usd": 0.0010008,
+    "gen1_cold_usd": 0.00100084,
+    "gen1_mature_marginal_usd": 4.48e-07,
+    "gen1_amortized_100_reuses_usd": 1.045e-05,
+    "crossover_encounters_N_star": 2
+  },
+  "independent_verification": {
+    "verifier_model": "gpt-6-astra",
+    "functional_checks_pass": true,
+    "vmn_1m_combined_median_ms": 1.856
+  },
+  "energy_joules_measured": null,
+  "energy_measurement_method": "ENERGY_NOT_OBSERVABLE",
+  "phase_b_full_lap": {
+    "course_id": "EDT-NEW-134M-GAZEBO-V1",
+    "arm": "ARM_G_EXERGYNET_GEN1_MATURE",
+    "target_distance_m": 134.0,
+    "odom_distance_traveled_m": 134.01,
+    "course_completed_134m": true,
+    "wall_clock_duration_s": 757.01,
+    "mean_speed_mps": 0.755,
+    "max_speed_mps": 1.5,
+    "min_obstacle_separation_m": 0.971,
+    "collisions": 0,
+    "cognitive_10hz_checks": 7153,
+    "cognitive_10hz_misses": 10,
+    "cognitive_10hz_miss_rate_pct": 0.14,
+    "cognitive_median_ms": 23.4,
+    "cognitive_p95_ms": 37.59,
+    "model_invocations": 0
+  }
+}

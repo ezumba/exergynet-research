@@ -3,8 +3,22 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-11",
   "publications": [
+    {
+      "id": "EDT-BENCH-015",
+      "title": "EDT-BENCH-015: History-Independent Cognitive Scaling and Physical AI Qualification",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-11",
+      "doi": "10.5281/zenodo.25108609",
+      "concept_doi": "10.5281/zenodo.25108608",
+      "doi_url": "https://doi.org/10.5281/zenodo.25108609",
+      "zenodo_url": "https://zenodo.org/records/25108609",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-015.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-015",
+      "github_path": "benchmarks/EDT-BENCH-015/TECHNICAL_REPORT_EDT_BENCH_015.md",
+      "status": "QUALIFIED_WITH_LIMITATIONS"
+    },
     {
       "id": "CDC-2026",
       "type": "public_empirical_report",

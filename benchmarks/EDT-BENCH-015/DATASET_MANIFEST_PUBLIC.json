@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "EDT-BENCH-015",
+  "created_utc": "2026-12-11",
+  "provenance_classes": {
+    "WAREHOUSE_RECORDED_FRAME": {
+      "description": "Recorded warehouse camera frames from unmodified upstream opennav_robotics_workload_benchmark",
+      "files": ["warehouse-2.jpg", "warehouse-3.jpg", "warehouse-9.jpg"],
+      "is_physical_driving_experience": false
+    },
+    "SIMULATOR_GAZEBO_CLOSED_LOOP": {
+      "description": "Closed-loop ROS 2 Jazzy + Gazebo + Nav2 warehouse AMR simulation along new 134.0m corridor configuration EDT-NEW-134M-GAZEBO-V1 (NOT DrivingBench exact reproduction)",
+      "course_id": "EDT-NEW-134M-GAZEBO-V1",
+      "is_physical_driving_experience": false
+    },
+    "SYNTHETIC_HISTORICAL_SCALING": {
+      "description": "Deterministically generated high-diversity non-duplicate historical event streams H0..H5 (100 to 10,000,000 events) with exact, spatial/relational, temporal, conflicting-update, and expired-contract queries",
+      "tiers": {"H0": 100, "H1": 1000, "H2": 10000, "H3": 100000, "H4": 1000000, "H5": 10000000},
+      "is_physical_driving_experience": false
+    },
+    "ADVERSARIAL_INVALIDATION": {
+      "description": "Deliberately altered observations (injected obstructions, pedestrian emergence, near-match perturbations, expired contracts, revoked authorizations, corrupted records)",
+      "is_physical_driving_experience": false
+    }
+  }
+}

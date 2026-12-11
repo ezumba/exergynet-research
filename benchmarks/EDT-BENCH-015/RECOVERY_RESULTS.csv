@@ -1,0 +1,11 @@
+recovery_class,passed,recovery_latency_ms,time_to_first_valid_decision_ms,duplicate_execution,stale_contract_exposure,detail
+D01_PROCESS_TERMINATION_SIGKILL,True,39.92,41.97,False,False,root_preserved=0e18742451fa
+D02_EXERGYCODE_RESTART_CONTINUE,True,30499.88,60999.76,False,False,"same_sid=True,ws_token_ok=True,ec_text_only_defect=EC-DEFECT-015-RESUME"
+D03_MEMORY_NODE_RESTART,True,46.18,48.23,False,False,cold_boot_ms=46.18
+D04_NETWORK_INTERRUPTION,True,0.34,0.34,False,False,FAIL_CLOSED_CONTROLLED:URLError
+D05_MODEL_PROVIDER_INTERRUPTION,True,0.7,0.7,False,False,HANDLED_HTTP_503
+D06_CONCURRENT_COGNITIVE_REQUESTS,True,76.51,3.19,False,False,24_parallel_ops_ok=24/24
+D07_CONCURRENT_HISTORICAL_UPDATES,True,109.29,27.32,False,False,4_procs_isolated_ok=4/4
+D08_INTERRUPTED_VERIFICATION,True,0.08,0.08,False,False,INVALIDATED_UNCOMMITTED_VERIFICATION
+D09_VERSION_CHANGES,True,0.08,0.08,False,False,INVALIDATED_SCHEMA_VERSION_CHANGE
+D10_AUTHORIZATION_REVOCATION,True,3.56,3.56,False,False,"cog_intact=True,exec_auth=DENY"

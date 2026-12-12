@@ -1,0 +1,76 @@
+{
+  "ledger_id": "EDT-SOA-2027-ANALYTICS-LEDGER",
+  "publication_id": "EDT-STATE-OF-AI-2027",
+  "doi": "10.5281/zenodo.25136205",
+  "baseline_captured_utc": "2026-12-12T22:05:00Z",
+  "zenodo_metrics": {
+    "record_id": 25136205,
+    "views": 0,
+    "unique_views": 0,
+    "downloads": 0,
+    "unique_downloads": 0
+  },
+  "discoverability_status": {
+    "zenodo_record": {
+      "status": "INDEXED_LIVE",
+      "http": 200,
+      "url": "https://zenodo.org/records/25136205"
+    },
+    "doi_handle": {
+      "status": "RESOLVED",
+      "http": 200,
+      "url": "https://doi.org/10.5281/zenodo.25136205"
+    },
+    "datacite": {
+      "status": "INDEXED_FINDABLE",
+      "http": 200,
+      "note": "Zenodo maps single-string creator name to DataCite nameType=Personal; schemaOrg=Report"
+    },
+    "openaire": {
+      "status": "INDEXED_LIVE",
+      "http": 200,
+      "total_records": 1
+    },
+    "openalex": {
+      "status": "PENDING_INITIAL_HARVEST",
+      "http": 404,
+      "note": "Expected DataCite harvest lag on same-day DOI"
+    },
+    "google_search": {
+      "status": "CRAWL_ELIGIBLE_SUBMITTABLE",
+      "sitemap_listed": true,
+      "robots_allowed": true,
+      "note": "Listed in exergynet.org/sitemap.xml; GSC crawl/indexing pending Googlebot cycle"
+    },
+    "google_scholar": {
+      "status": "HIGHWIRE_TAGS_EMBEDDED_ELIGIBILITY_DEPENDENT",
+      "note": "Complete Highwire citation_* tags + PDF link present; indexing governed by Google Scholar crawler/inclusion policy"
+    },
+    "nlm_dataset_catalog": {
+      "status": "NOT_ELIGIBLE_OUT_OF_BIOMEDICAL_SCOPE",
+      "note": "NLM Dataset Catalog indexes biomedical/clinical datasets; this general AI outlook makes zero claim of NIH/NLM indexing or endorsement"
+    },
+    "huggingface": {
+      "status": "LIVE_METADATA_REFINED",
+      "url": "https://huggingface.co/datasets/exergynet/ExergyNet-State-of-AI-2027"
+    },
+    "github_research": {
+      "status": "LIVE",
+      "url": "https://github.com/ezumba/exergynet-research/tree/main/publications/STATE-OF-AI-2027"
+    },
+    "exergynet_web": {
+      "status": "LIVE",
+      "http": 200,
+      "url": "https://exergynet.org/research/state-of-ai/2027/"
+    }
+  },
+  "citations_observed": 0,
+  "referral_sources_observed": [],
+  "periodic_check_history": [
+    {
+      "checked_utc": "2026-12-12T22:05:00Z",
+      "all_primary_channels_http_200": true,
+      "original_sha256sums_54_of_54_ok": true
+    }
+  ]
+}

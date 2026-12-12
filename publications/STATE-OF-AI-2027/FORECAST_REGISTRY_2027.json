@@ -1,0 +1,430 @@
+{
+  "registry_id": "EDT-SOA-2027-FR-V1",
+  "series_id": "EDT-STATE-OF-AI",
+  "publication_id": "EDT-STATE-OF-AI-2027",
+  "publication_version": "1.0.0",
+  "publication_date": "2026-12-12",
+  "doi": "10.5281/zenodo.25136205",
+  "concept_doi": "10.5281/zenodo.25136204",
+  "canonical_url": "https://exergynet.org/research/state-of-ai/2027/",
+  "immutability_policy": "Original v1.0.0 forecast statements, confidence classifications, invalidation conditions, and indicators are permanently frozen. Quarterly checkpoints append separate longitudinal observation records without modifying original v1.0.0 text.",
+  "allowed_observation_classifications": [
+    "CONFIRMED",
+    "PARTIAL_CONFIRMATION",
+    "INSUFFICIENT_EVIDENCE",
+    "CONTRADICTORY_EVIDENCE"
+  ],
+  "source_pdf_sha256": "eb8dbf321a04b454b9eda9b3e8d4b6cdcd8bf515fc6095165f910f33afb30150",
+  "source_markdown_sha256": "9d1db0dbee2994f21142a22e2a835b95344ba5c9d64905c9116fc507f23390bb",
+  "forecasts_count": 12,
+  "forecasts": [
+    {
+      "forecast_id": "F-01",
+      "number": 1,
+      "domain": "MARKET SHIFT",
+      "original_v1_statement": "Autonomous agents become the dominant consumers of inference on more API platforms.",
+      "confidence_classification": "Very high",
+      "supporting_observations_v1": "Agentic share on OpenRouter climbed from 19% (Dec 2025) to 79% (Nov 2026), passing humans in Feb 2026.",
+      "causal_reasoning_v1": "Multi-turn tool loops average 112 turns and 86.2K tokens/request vs. 6 turns and 3.5K tokens for humans.",
+      "invalidation_conditions_v1": "Widespread shift to local on-device execution bypassing API gateways, or collapse of agent adoption.",
+      "observable_2027_indicator_v1": "Additional major LLM/cloud API providers disclosing >50% non-interactive/agentic token share.",
+      "frozen_v1_sha256": "2c7210e11d24243f175d911d15a52a86918a374b163f0589ea8a4521ca005675",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-02",
+      "number": 2,
+      "domain": "MARKET SHIFT",
+      "original_v1_statement": "Model intelligence becomes increasingly commoditized for routine tasks.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Open-weight models hit 78% of OpenRouter token volume by late Nov 2026; US\u2013China frontier gap narrowed to ~2.7% (Stanford HAI); blended token price fell 84%.",
+      "causal_reasoning_v1": "Rapid weight replication and competitive multi-provider hosting compress margins on standard text/coding subtasks.",
+      "invalidation_conditions_v1": "Major closed-weight step-function breakthroughs that open weights cannot match within 6 months.",
+      "observable_2027_indicator_v1": "Sustained >60% open-weight volume share on routine agentic execution.",
+      "frozen_v1_sha256": "8c723ba6abd897e2bb87f983d7834a95359b58b726946a868a4ac71d52879cf4",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-03",
+      "number": 3,
+      "domain": "INFRASTRUCTURE",
+      "original_v1_statement": "Persistent memory becomes a distinct infrastructure market.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Meta PSIVal shows 256K windows hitting up to 38 compactions; enterprise accounts rotate across 18\u201319 models/month, making model-locked caches brittle.",
+      "causal_reasoning_v1": "Stateful workflows require durable, model-independent retrieval and provenance outside transient prompts.",
+      "invalidation_conditions_v1": "Hyperscalers bundle lossless, portable long-term memory natively inside zero-switching-cost APIs.",
+      "observable_2027_indicator_v1": "Emergence of dedicated enterprise procurement budgets and SLAs for persistent agent memory.",
+      "frozen_v1_sha256": "a00326082b7e7aa64aeae8caadf4029bbb7d0a172e730ed046efb636358da841",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-04",
+      "number": 4,
+      "domain": "ECONOMICS",
+      "original_v1_statement": "Token consumption becomes an increasingly inadequate measure of intelligent productivity.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Agents send 94 input tokens per output token; OpenRouter notes 84% price decline alongside 52\u00d7 token growth and diverging spend/utility.",
+      "causal_reasoning_v1": "Re-reading unchanged files inflates token counts without producing proportional task value.",
+      "invalidation_conditions_v1": "Provider pricing converges purely to outcome-based contracts faster than expected.",
+      "observable_2027_indicator_v1": "Major benchmarks and enterprise RFPs adopting cost per verified task alongside token throughput.",
+      "frozen_v1_sha256": "3c9812dafe43e08d4e1f0658117dfa09040c3c81a3a3241e9cac08fdd73ecba2",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-05",
+      "number": 5,
+      "domain": "ECONOMICS",
+      "original_v1_statement": "Verified cognitive reuse emerges as a recognized optimization category.",
+      "confidence_classification": "Medium-high",
+      "supporting_observations_v1": "Agentic prompt caching reached 91%\u201393%, exhausting naive prefix gains while semantic caches fail under parametric shift (`BENCH-007`).",
+      "causal_reasoning_v1": "Eliminating whole redundant inference calls on verified contracts yields step-function savings beyond KV-prefix reuse.",
+      "invalidation_conditions_v1": "Raw inference cost drops so close to zero that verification overhead exceeds inference cost on most tasks.",
+      "observable_2027_indicator_v1": "Independent benchmarks separating verified execution reuse from unverified semantic caching.",
+      "frozen_v1_sha256": "6a3aa9e51304f19803585132e81a19167246bc482b0877d39a591352006e7cd1",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-06",
+      "number": 6,
+      "domain": "GOVERNANCE",
+      "original_v1_statement": "Intelligence and execution authority become increasingly separated.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "`BENCH-006-AEQ` demonstrated 20/20 adversarial prompt-injection persuasion on ungoverned LLMs vs. 0/20 breaches under independent authority gates.",
+      "causal_reasoning_v1": "Probabilistic models cannot reliably self-police irreversible financial, data, or physical consequences.",
+      "invalidation_conditions_v1": "Native model alignment achieves provable zero-breach resistance to indirect prompt injection.",
+      "observable_2027_indicator_v1": "Enterprise security standards mandating external policy/signing gates before agent tool writes.",
+      "frozen_v1_sha256": "996523f93767bf9954b8241d1d010cb59dd5cdee8095cc97aa913762c9f3d240",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-07",
+      "number": 7,
+      "domain": "GOVERNANCE",
+      "original_v1_statement": "Agent identity, provenance and revocation become enterprise requirements.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "OpenRouter ZDR enforcement drives 22% of platform spend; PSIVal explicitly grades split-authority and privacy boundaries.",
+      "causal_reasoning_v1": "Delegated agents operating across teams require auditable attribution and immediate credential/capability revocation.",
+      "invalidation_conditions_v1": "Enterprises restrict agents strictly to read-only, single-user sandboxes.",
+      "observable_2027_indicator_v1": "Production adoption of cryptographic per-action receipts and sub-second revocation registries.",
+      "frozen_v1_sha256": "186f23930919b76b40774755c677b08c2fc19216be109be61392e84f262c1f09",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-08",
+      "number": 8,
+      "domain": "ECONOMICS",
+      "original_v1_statement": "Agent-to-agent economic transactions expand.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Stripe reported 99\u00d7 growth in agentic payment volume in late 2026 alongside metered billing SDKs and machine-readable settlement protocols.",
+      "causal_reasoning_v1": "Specialized agents procuring data, compute, and verification from peer services require automated micropayment rails.",
+      "invalidation_conditions_v1": "Regulatory or fraud freezes halt autonomous payment delegation.",
+      "observable_2027_indicator_v1": "Measurable growth in machine-initiated API settlement volume and metered agent-service marketplaces.",
+      "frozen_v1_sha256": "6b48f4fd169088d44beb29fab98c26249e2439cd5ce43e11f4b6f96255abb786",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-09",
+      "number": 9,
+      "domain": "INFRASTRUCTURE",
+      "original_v1_statement": "Centralized inference increasingly coexists with distributed execution.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Hub-and-spoke multi-model routing applies to ~60% of OpenRouter organizations; local memory + edge runtimes reduce WAN payload exposure.",
+      "causal_reasoning_v1": "Frontier reasoning stays centralized in GPU factories while state retention, privacy filtering, and verification execute close to the user or device.",
+      "invalidation_conditions_v1": "Ultra-low-latency ubiquitous edge chips handle frontier reasoning locally, or cloud-only mandates dominate.",
+      "observable_2027_indicator_v1": "Growth of hybrid local-state / cloud-frontier developer runtimes.",
+      "frozen_v1_sha256": "9af50d3ad04e169dcfb30c28111b1d22679f5288812c030a8afff5494aaa6ba6",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-10",
+      "number": 10,
+      "domain": "PHYSICAL AI",
+      "original_v1_statement": "Physical AI exposes the latency limitations of repeated remote inference.",
+      "confidence_classification": "High",
+      "supporting_observations_v1": "Remote VLMs take ~800\u20131,250 ms/call (100% deadline misses at 5\u201320 Hz in Gazebo), whereas local verified reuse hits 16.2\u201325.2 ms (`BENCH-012`, `015`).",
+      "causal_reasoning_v1": "Physical control budgets cannot wait for multi-hundred-millisecond WAN round trips on recurring scene checks.",
+      "invalidation_conditions_v1": "Compact onboard vision-language-action models run natively at 50+ Hz without remote fallback.",
+      "observable_2027_indicator_v1": "Hybrid onboard/local cognitive caches coupled to deterministic safety controllers in commercial robotics.",
+      "frozen_v1_sha256": "1c128b864f9fb75d3a0a722381702863d262d904a5c994f064f1a63c64af6ad8",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-11",
+      "number": 11,
+      "domain": "ENERGY",
+      "original_v1_statement": "Energy expenditure per successful outcome becomes a competitive benchmark.",
+      "confidence_classification": "Medium-high",
+      "supporting_observations_v1": "IEA documents +50% AI data center power growth in 2025 and >2,500 GW grid queues; Stanford HAI notes >10\u00d7 model energy spreads.",
+      "causal_reasoning_v1": "Power-constrained neoclouds and hyperscalers must maximize verified customer outcomes per megawatt-hour.",
+      "invalidation_conditions_v1": "Abundant near-term grid capacity or opacity in provider power telemetry blocks standardized reporting.",
+      "observable_2027_indicator_v1": "Adoption of instrumented Joule-per-outcome reporting in GPU cluster and benchmark standards.",
+      "frozen_v1_sha256": "e41277b9bb2f3cb2e383fa0af3170b14cafd21b99c3719c4d1371f77e66ab178",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "forecast_id": "F-12",
+      "number": 12,
+      "domain": "INFRASTRUCTURE",
+      "original_v1_statement": "Persistent intelligence platforms emerge as competitors to conventional AI orchestration.",
+      "confidence_classification": "Medium-high",
+      "supporting_observations_v1": "Stateless prompt-chaining frameworks suffer linear token growth, compaction amnesia, and unverified tool execution.",
+      "causal_reasoning_v1": "Enterprises demand integrated continuity, verification, and authority governance rather than fragile glue scripts.",
+      "invalidation_conditions_v1": "Existing orchestration frameworks natively embed equivalent verified state and cryptographic governance.",
+      "observable_2027_indicator_v1": "Migration of production multi-agent workloads from stateless chains to stateful, authority-governed runtimes.",
+      "frozen_v1_sha256": "e0cdd54c9fbd2d66084c32eb96f93d73357e1f66d83ecd4f60e3b8c8bace92a4",
+      "quarterly_observations": {
+        "2027-Q1_2027-03-31": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q2_2027-06-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q3_2027-09-30": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        },
+        "2027-Q4_2027-12-retrospective": {
+          "status": "PENDING_OBSERVATION",
+          "evidence_refs": [],
+          "notes": ""
+        }
+      }
+    }
+  ]
+}

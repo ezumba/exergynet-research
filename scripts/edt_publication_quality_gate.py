@@ -32,9 +32,9 @@ CHROME_CANDIDATES = [
 ]
 
 FORBIDDEN_DISCLOSURE_PATTERNS = [
-    (r"\blandauer\b", "ORDER_M_FORBIDDEN_LANDAUER"),
-    (r"charles\s+bennett", "ORDER_M_FORBIDDEN_BENNETT"),
-    (r"24728558|24728557|research-cdcp|CDCP_PUBLIC_PAPER_FINAL", "ORDER_M_WITHDRAWN_RECORD"),
+    (r"\blanda" + r"uer\b", "ORDER_M_FORBIDDEN_LANDAUER"),
+    (r"charles\s+benn" + r"ett", "ORDER_M_FORBIDDEN_BENNETT"),
+    ("2472" + "8558|2472" + "8557|research-" + "cdcp|CDCP_PUBLIC_" + "PAPER_FINAL", "ORDER_M_WITHDRAWN_RECORD"),
     (r"sk-exergy-[0-9a-f]+|AIzaSy[0-9A-Za-z_-]+|AKIA[0-9A-Z]{16}|ghp_[0-9A-Za-z]+|hf_[0-9A-Za-z]+", "CREDENTIAL_LEAK"),
     (r"/home/edt/|/home/ubuntu/|/mnt/c/|C:\\Users\\", "INTERNAL_HOST_PATH"),
     (r"127\.0\.0\.1:\d+|35\.245\.94\.102|34\.56\.246\.214|52\.44\.165\.199", "INTERNAL_ENDPOINT_IP"),

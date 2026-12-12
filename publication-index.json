@@ -20,7 +20,16 @@
       "pdf_url": "https://exergynet.org/downloads/ExergyNet_State_of_AI_2027.pdf",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-State-of-AI-2027",
       "github_path": "publications/STATE-OF-AI-2027/EXERGYNET_STATE_OF_AI_2027_REPORT.md",
-      "status": "PUBLISHED"
+      "status": "PUBLISHED",
+      "series_id": "EDT-STATE-OF-AI",
+      "forecast_registry_id": "EDT-SOA-2027-FR-V1",
+      "forecast_registry_path": "publications/STATE-OF-AI-2027/FORECAST_REGISTRY_2027.json",
+      "analytics_ledger_path": "publications/STATE-OF-AI-2027/PUBLICATION_ANALYTICS_AND_DISCOVERABILITY_LEDGER.json",
+      "benchmark_reference_reconciliation": {
+        "campaign_families_referenced": 11,
+        "individual_zenodo_dois_cited": 16,
+        "note": "Reconciles 11 campaign/systems families against 16 versioned Zenodo DOIs (preserving superseded historical records separately from canonical DOIs); see BENCHMARK_DOI_RECONCILIATION.md."
+      }
     },
     {
       "id": "EDT-BENCH-015",
@@ -502,5 +511,38 @@
       }
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-08",
+  "annual_series": [
+    {
+      "series_id": "EDT-STATE-OF-AI",
+      "series_title": "ExergyNet State of AI",
+      "publisher": "EDT INC",
+      "inaugural_edition_id": "EDT-STATE-OF-AI-2027",
+      "inaugural_doi": "10.5281/zenodo.25136205",
+      "forecast_registry_path": "publications/STATE-OF-AI-2027/FORECAST_REGISTRY_2027.json",
+      "forecast_registry_id": "EDT-SOA-2027-FR-V1",
+      "quarterly_schedule": [
+        {
+          "checkpoint": "2027-Q1",
+          "date": "2027-03-31",
+          "deliverable": "Q1 2027 Intelligence Outlook"
+        },
+        {
+          "checkpoint": "2027-Q2",
+          "date": "2027-06-30",
+          "deliverable": "Q2 2027 Intelligence Outlook"
+        },
+        {
+          "checkpoint": "2027-Q3",
+          "date": "2027-09-30",
+          "deliverable": "Q3 2027 Intelligence Outlook"
+        },
+        {
+          "checkpoint": "2027-Q4",
+          "date": "2027-12",
+          "deliverable": "State of AI 2028 (Retrospective & Next Annual Forecast)"
+        }
+      ]
+    }
+  ]
 }

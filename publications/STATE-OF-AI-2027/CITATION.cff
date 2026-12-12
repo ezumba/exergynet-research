@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you reference this annual outlook, please cite it using these metadata."
+type: report
+title: "ExergyNet State of AI 2027: The Emergence of Persistent Intelligence"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "EDT INC"
+    alias: "ExergyNet Research"
+    city: "Indianapolis"
+    region: "IN"
+    country: "US"
+    email: "ai@exergynet.org"
+license: "CC-BY-4.0"
+url: "https://exergynet.org/research/state-of-ai/2027"
+repository-code: "https://github.com/ezumba/exergynet-research/tree/main/publications/STATE-OF-AI-2027"
+doi: "10.5281/zenodo.25136205"
+keywords:
+  - "Persistent Intelligence"
+  - "State of AI 2027"
+  - "Autonomous Agents"
+  - "Computational Economics"
+  - "Execution Authority"
+  - "Physical AI"
+  - "ExergyNet"

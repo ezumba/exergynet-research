@@ -3,8 +3,25 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "publications": [
+    {
+      "id": "EDT-STATE-OF-AI-2027",
+      "title": "ExergyNet State of AI 2027: The Emergence of Persistent Intelligence",
+      "type": "annual_industry_outlook",
+      "date": "2026-12-12",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "doi": "10.5281/zenodo.25136205",
+      "concept_doi": "10.5281/zenodo.25136204",
+      "doi_url": "https://doi.org/10.5281/zenodo.25136205",
+      "zenodo_url": "https://zenodo.org/records/25136205",
+      "exergynet_url": "https://exergynet.org/research/state-of-ai/2027",
+      "pdf_url": "https://exergynet.org/downloads/ExergyNet_State_of_AI_2027.pdf",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-State-of-AI-2027",
+      "github_path": "publications/STATE-OF-AI-2027/EXERGYNET_STATE_OF_AI_2027_REPORT.md",
+      "status": "PUBLISHED"
+    },
     {
       "id": "EDT-BENCH-015",
       "title": "EDT-BENCH-015: History-Independent Cognitive Scaling and Physical AI Qualification",

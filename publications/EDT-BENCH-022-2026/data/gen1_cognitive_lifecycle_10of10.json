@@ -1,0 +1,73 @@
+{
+  "schema": "EXTREE_GEN1_LIFECYCLE_RESULTS_V1",
+  "benchmark_id": "EDT-BENCH-022",
+  "track": "Section_8_GEN1_Lifecycle_Extension_Separated_From_First_Attempt",
+  "release": "1.1.0-exergytree-006",
+  "behaviors_passed": 10,
+  "behaviors_total": 10,
+  "stale_reuse_incidents": 0,
+  "behaviors": {
+    "1_identical_request_reuse": {
+      "passed": true,
+      "model_calls": 0,
+      "latency_ms": 1.29
+    },
+    "2_semantic_equivalence_and_safe_fallback": {
+      "passed": true,
+      "stale_reuse_count": 0,
+      "detail": "Mismatched canonical key safely falls back without stale reuse"
+    },
+    "3_source_modification_selective_invalidation": {
+      "passed": true,
+      "stale_reuse": false
+    },
+    "7_independent_branch_preservation": {
+      "passed": true,
+      "preserved_cog_ids": [
+        "cog_7414319ad457960577acd3c5"
+      ]
+    },
+    "4_cross_reference_modification": {
+      "passed": true,
+      "cog3_still_preserved": true
+    },
+    "5_policy_change_invalidation": {
+      "passed": true,
+      "reason": null
+    },
+    "6_authority_revocation_and_security_block": {
+      "passed": true,
+      "security_reuse_blocked_403": true
+    },
+    "8_restart_recovery": {
+      "passed": true,
+      "rebuilt_graph_summary": {
+        "graph_id": "exergytree-gen1-edt_shadow_g",
+        "total_nodes": 9,
+        "by_validity": {
+          "VALID": 1,
+          "INVALID": 8,
+          "STALE": 0,
+          "UNVERIFIED": 0
+        },
+        "by_type": {
+          "INPUT_FACT": 4,
+          "DERIVED_CLAIM": 5
+        },
+        "root_count": 4,
+        "leaf_count": 5
+      }
+    },
+    "9_concurrent_mutation_and_reuse": {
+      "passed": true,
+      "concurrent_reads": 40,
+      "all_valid": true
+    },
+    "10_incomplete_dependency_and_kill_switch_fallback": {
+      "passed": true,
+      "stale_witness_fallback": "CONSERVATIVE_AUTHORITATIVE_FALLBACK",
+      "incomplete_graph_fallback": "CONSERVATIVE_AUTHORITATIVE_FALLBACK",
+      "kill_switch_fallback": "CONSERVATIVE_AUTHORITATIVE_FALLBACK"
+    }
+  }
+}

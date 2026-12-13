@@ -1,0 +1,97 @@
+{
+  "schema": "XLMP_VMN_220_VS_221RC2_HEAD_TO_HEAD_V1",
+  "tested_at_utc": "2026-12-13T20:35:07.207Z",
+  "v2_2_0": {
+    "200": {
+      "fresh_ingest_ms": 19.43,
+      "repeated_ingest_ms": 12.19,
+      "incremental_200_ms": 15.36,
+      "delete_100_ms": 32.14,
+      "rss_mb": 53.75
+    },
+    "1000": {
+      "fresh_ingest_ms": 148.99,
+      "repeated_ingest_ms": 259.61,
+      "incremental_200_ms": 47.92,
+      "delete_100_ms": 56.01,
+      "rss_mb": 61.74
+    },
+    "3000": {
+      "fresh_ingest_ms": 1091.77,
+      "repeated_ingest_ms": 2393.4,
+      "incremental_200_ms": 146.04,
+      "delete_100_ms": 103.77,
+      "rss_mb": 65.64
+    },
+    "6000": {
+      "fresh_ingest_ms": 4683.33,
+      "repeated_ingest_ms": 9588.32,
+      "incremental_200_ms": 287.68,
+      "delete_100_ms": 174.4,
+      "rss_mb": 75.08
+    }
+  },
+  "v2_2_1_rc_2": {
+    "200": {
+      "fresh_ingest_ms": 17.44,
+      "repeated_ingest_ms": 12.28,
+      "incremental_200_ms": 5.89,
+      "delete_100_ms": 27.21,
+      "rss_mb": 60.87
+    },
+    "1000": {
+      "fresh_ingest_ms": 46.31,
+      "repeated_ingest_ms": 63.64,
+      "incremental_200_ms": 5.81,
+      "delete_100_ms": 52.93,
+      "rss_mb": 69.74
+    },
+    "3000": {
+      "fresh_ingest_ms": 183.02,
+      "repeated_ingest_ms": 325.66,
+      "incremental_200_ms": 8.65,
+      "delete_100_ms": 42.34,
+      "rss_mb": 107.98
+    },
+    "6000": {
+      "fresh_ingest_ms": 322.61,
+      "repeated_ingest_ms": 1058.88,
+      "incremental_200_ms": 20.47,
+      "delete_100_ms": 22.49,
+      "rss_mb": 162.3
+    },
+    "20000": {
+      "fresh_ingest_ms": 2839.47,
+      "repeated_ingest_ms": 2936.1,
+      "incremental_200_ms": 61.46,
+      "delete_100_ms": 54.31,
+      "rss_mb": 291.06
+    }
+  },
+  "speedups_rc2_vs_220": {
+    "200": {
+      "fresh_x": 1.11,
+      "repeat_x": 0.99,
+      "incremental_200_x": 2.61,
+      "delete_100_x": 1.18
+    },
+    "1000": {
+      "fresh_x": 3.22,
+      "repeat_x": 4.08,
+      "incremental_200_x": 8.25,
+      "delete_100_x": 1.06
+    },
+    "3000": {
+      "fresh_x": 5.97,
+      "repeat_x": 7.35,
+      "incremental_200_x": 16.88,
+      "delete_100_x": 2.45
+    },
+    "6000": {
+      "fresh_x": 14.52,
+      "repeat_x": 9.06,
+      "incremental_200_x": 14.05,
+      "delete_100_x": 7.75
+    }
+  }
+}

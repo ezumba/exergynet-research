@@ -1,0 +1,140 @@
+{
+  "schema": "XLMP_VMN_EXPANDED_RETRIEVAL_EQUIVALENCE_V1",
+  "benchmark_id": "EDT-BENCH-022",
+  "tested_at_utc": "2026-12-13T20:27:16.753Z",
+  "baseline": "2.2.0",
+  "candidate": "2.2.1-rc.2",
+  "multi_segment_docs": 120,
+  "queries_tested": 25,
+  "queries_exact_root_and_bm25_parity": 25,
+  "retrieve_evidence_adaptive_parity": true,
+  "namespace_isolation_verified": true,
+  "all_passed": true,
+  "details": {
+    "Quarterly revenue operating margin||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Quarterly revenue operating margin||finance": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Quarterly revenue operating margin||ops": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Supply chain resilience latency kubernetes||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Supply chain resilience latency kubernetes||legal": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Stockholders equity debt covenant ratio||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Stockholders equity debt covenant ratio||finance": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "failover p95 millisecond||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Document_15 Header||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Document_88 Tail covenant||finance": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Middle clause 42||ops": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "compliance archival deterministic||legal": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "revenue covenant margin||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "kubernetes latency||ops": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "debt ratio||legal": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "hash verification||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "Document_0||ops": {
+      "v220_hits": 1,
+      "v222_hits": 1,
+      "exact_parity": true
+    },
+    "Document_119||legal": {
+      "v220_hits": 1,
+      "v222_hits": 1,
+      "exact_parity": true
+    },
+    "stockholders||ops": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "resilience||finance": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "archival block||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "covenant ratio||ALL": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "operating margin||legal": {
+      "v220_hits": 10,
+      "v222_hits": 10,
+      "exact_parity": true
+    },
+    "no_such_keyword_alpha_beta_999||ALL": {
+      "v220_hits": 0,
+      "v222_hits": 0,
+      "exact_parity": true
+    },
+    "covenant||nonexistent_ns": {
+      "v220_hits": 0,
+      "v222_hits": 0,
+      "exact_parity": true
+    }
+  }
+}

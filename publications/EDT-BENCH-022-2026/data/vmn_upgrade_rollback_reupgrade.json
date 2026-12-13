@@ -1,0 +1,64 @@
+{
+  "schema": "XLMP_VMN_UPGRADE_ROLLBACK_REUPGRADE_RESULTS_V1",
+  "benchmark_id": "EDT-BENCH-022",
+  "tested_at_utc": "2026-12-13T20:27:18.178Z",
+  "candidate_version": "2.2.1-rc.2",
+  "upgrade_220_to_221rc2": {
+    "schema_version": "2.2.1-rc.2",
+    "migration_state": "COMPLETE",
+    "fts_rows": 720,
+    "mapped_rows": 720,
+    "missing_mappings": 0,
+    "orphaned_mappings": 0,
+    "stale_mismatched_mappings": 0,
+    "consistent": true
+  },
+  "rollback_220_mutations": {
+    "deletedRoot": "0318ce00f5e7761c4a6f99c390b6f23b273cb7a4b527763df82f30f890e08915",
+    "delOk": true,
+    "newRoot": "b9048168a8d8e32f4645c9a6d6c1eafb63a749548e713b04c6592622a0d36f49"
+  },
+  "reupgrade_to_221rc2_post_rollback": {
+    "rep": {
+      "schema_version": "2.2.1-rc.2",
+      "migration_state": "COMPLETE",
+      "fts_rows": 716,
+      "mapped_rows": 716,
+      "missing_mappings": 0,
+      "orphaned_mappings": 0,
+      "stale_mismatched_mappings": 0,
+      "consistent": true
+    },
+    "foundNew": true
+  },
+  "adversarial_mapping_faults": {
+    "partialDetected": true,
+    "partialRepaired": true,
+    "repeatedMigrationIdempotent": true,
+    "staleMappingBlockedCrossRootDelete": true,
+    "postStaleRepaired": true,
+    "mixedVersionWriterRejected": true
+  },
+  "production_shaped_5000_multi_seg_roots_15000_segs": {
+    "roots": 5000,
+    "segments": 15000,
+    "elapsed_ms": 364.98,
+    "rss_mb": 133,
+    "consistent": true,
+    "mapped_rows": 15000
+  },
+  "simultaneous_migration_and_ingestion_4_procs": {
+    "all_workers_consistent": true,
+    "final_integrity": {
+      "schema_version": "2.2.1-rc.2",
+      "migration_state": "COMPLETE",
+      "fts_rows": 15400,
+      "mapped_rows": 15400,
+      "missing_mappings": 0,
+      "orphaned_mappings": 0,
+      "stale_mismatched_mappings": 0,
+      "consistent": true
+    }
+  },
+  "all_passed": true
+}

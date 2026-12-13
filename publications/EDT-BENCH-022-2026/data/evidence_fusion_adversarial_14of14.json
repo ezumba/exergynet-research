@@ -1,0 +1,52 @@
+{
+  "schema": "EXTREE_EVIDENCE_FUSION_CORRECTIVE_ACCEPTANCE_V1",
+  "benchmark_id": "EDT-BENCH-022",
+  "tested_at_utc": "2026-12-13T20:25:54Z",
+  "module_path": "evidence_fusion_hardened_candidate",
+  "all_14_adversarial_scenarios_passed": true,
+  "scenarios": {
+    "1_identical_across_docs": {
+      "passed": true,
+      "prov_count": 2
+    },
+    "2_identical_across_versions": {
+      "passed": true
+    },
+    "3_multiple_unique_on_one_page": {
+      "passed": true
+    },
+    "4_partial_interval_overlap": {
+      "passed": true
+    },
+    "5_conflicting_numerical_values": {
+      "passed": true
+    },
+    "6_cross_ref_dedup_and_truncation": {
+      "passed": true,
+      "cross_refs_truncated": 2
+    },
+    "7_oversized_first_block_hard_cap": {
+      "passed": true,
+      "rendered_chars": 488
+    },
+    "8_9_exact_capacity_metadata_no_displacement": {
+      "passed": true,
+      "exact_cap": 266,
+      "rendered": 266
+    },
+    "10_unicode_multibyte_accounting": {
+      "passed": true,
+      "chars": 88,
+      "utf8_bytes": 115
+    },
+    "11_12_missing_and_partial_retriever": {
+      "passed": true
+    },
+    "13_cross_tenant_fail_closed": {
+      "passed": true
+    },
+    "14_dependency_preservation_after_mutation": {
+      "passed": true
+    }
+  }
+}

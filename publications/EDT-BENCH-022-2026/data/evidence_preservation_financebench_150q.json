@@ -1,0 +1,42 @@
+{
+  "schema": "EXTREE_FINANCEBENCH_LIVE_CORRECTIVE_RESULTS_V1",
+  "benchmark_id": "EDT-BENCH-022",
+  "generated_at_utc": "2026-12-13T19:36:49Z",
+  "evaluated_model": "google/gemini-3.5-flash-lite",
+  "sealed_d1_live_results": {
+    "correct": 56,
+    "total": 150,
+    "accuracy_pct": 37.33,
+    "b_vmn_reference_correct": 79
+  },
+  "live_d2_d3_execution_status": "HELD_FAIL_CLOSED_GOOGLE_BYOK_CEILING_EXHAUSTED",
+  "reservation_budget_controller_enforcement": {
+    "ceiling_usd": 5.0,
+    "historical_committed_usd": 5.994065,
+    "preflight_result": "RESERVATION_DENIED: committed=$5.994065 + reserved=$0.000000 + req=$0.002000 > ceiling=$5.000000",
+    "estimated_d2_d3_150q_cost_usd": 0.3
+  },
+  "deterministic_retrieval_evidence_preservation": {
+    "D1_original_defective": {
+      "evidence_page_hits": 83,
+      "evidence_page_recall_pct": 55.33,
+      "mean_context_tokens_est": 4452.9,
+      "suppressed_vmn_pages_across_150q": 502
+    },
+    "D2_corrected_evidence_fusion": {
+      "evidence_page_hits": 83,
+      "evidence_page_recall_pct": 55.33,
+      "mean_context_tokens_est": 8470.2,
+      "suppressed_vmn_pages_across_150q": 0,
+      "vmn_pages_preserved_total": 938
+    },
+    "D3_corrected_fusion_plus_bounded_expansion": {
+      "evidence_page_hits": 85,
+      "evidence_page_recall_pct": 56.67,
+      "mean_context_tokens_est": 9896.9,
+      "suppressed_vmn_pages_across_150q": 0,
+      "expansions_triggered_across_150q": 87
+    }
+  },
+  "epistemic_boundary_note": "Deterministic evidence preservation (0 suppressed VMN pages in D2/D3 vs 502 in D1) is verified at $0.00; answer correctness uplift is NOT inferred without live D2/D3 LLM execution under separately authorized financial capacity."
+}

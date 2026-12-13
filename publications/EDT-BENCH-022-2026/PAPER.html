@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EDT-BENCH-022: Memory Indexing Acceleration, Cognitive Persistence, and Evidence Preservation</title>
+  <style>
+    :root { --navy: #0f2942; --teal: #0d9488; --slate: #475569; --bg: #f8fafc; --card: #ffffff; --border: #e2e8f0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1e293b; background: var(--bg); margin: 0; padding: 2rem 1rem; }
+    main { max-width: 980px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 2.5rem; box-shadow: 0 8px 24px rgba(15,41,66,0.06); }
+    h1 { color: var(--navy); font-size: 1.85rem; line-height: 1.25; margin-top: 0; }
+    h2 { color: var(--navy); border-bottom: 2px solid var(--border); padding-bottom: 0.4rem; margin-top: 2.2rem; }
+    .meta { color: var(--slate); font-size: 0.92rem; margin-bottom: 1.5rem; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+    .kpi { background: #f1f5f9; border-left: 4px solid var(--teal); padding: 1rem 1.1rem; border-radius: 8px; }
+    .kpi strong { display: block; font-size: 1.5rem; color: var(--navy); }
+    .kpi span { font-size: 0.88rem; color: var(--slate); }
+    figure { margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; }
+    figure img { width: 100%; height: auto; display: block; }
+    figcaption { font-size: 0.86rem; color: var(--slate); margin-top: 0.6rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { padding: 0.6rem 0.75rem; border: 1px solid var(--border); text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #f1f5f9; color: var(--navy); }
+    .note { background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #d97706; padding: 0.9rem 1.1rem; border-radius: 8px; font-size: 0.92rem; margin: 1.2rem 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Deterministic Memory Indexing Acceleration, Governed Cognitive Persistence, and Non-Destructive Evidence Preservation in ExergyNet</h1>
+  <div class="meta">
+    <strong>Issuing Entity:</strong> EDT INC (Ezumba Dynasty Trust) &nbsp;|&nbsp;
+    <strong>Author:</strong> Seven Ezumba (ORCID: 0009-0008-4212-1739) &nbsp;|&nbsp;
+    <strong>Reference:</strong> EDT-BENCH-022 &nbsp;|&nbsp;
+    <strong>License:</strong> CC BY 4.0
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi"><strong>14.52× / 9.06×</strong><span>Fresh / repeat root replacement speedup at N=6,000 (v2.2.1-rc.2 vs v2.2.0)</span></div>
+    <div class="kpi"><strong>25/25 (100%)</strong><span>Expanded multi-namespace query &amp; ranking equivalence vs v2.2.0</span></div>
+    <div class="kpi"><strong>10 / 10 PASS</strong><span>GEN1 governed cognitive persistence lifecycle (0 stale reuse)</span></div>
+    <div class="kpi"><strong>0 Suppressed</strong><span>Baseline passages preserved across 150 SEC + 100 multi-doc queries (14/14 adversarial PASS)</span></div>
+  </div>
+
+  <h2>1. VMN Indexing Acceleration (v2.2.1-rc.2 Isolated Candidate)</h2>
+  <p>In head-to-head isolated benchmarks against <code>@lnes/vanguard-memory-node@2.2.0</code>, candidate <code>2.2.1-rc.2</code> eliminated unindexed scan bottlenecks during root updates while preserving identical SHA-256 content addressing, <code>85/85</code> regression tests, and <code>25/25</code> multi-namespace query &amp; ranking parity.</p>
+  <figure>
+    <img src="figures/fig1_vmn_indexing_scaling.png" alt="VMN Indexing Scaling Chart" />
+    <figcaption>Figure 1: Head-to-head ingestion latency scaling (2.2.0 vs 2.2.1-rc.2) and N=6,000 speedup factors across fresh ingestion (14.52x), repeat replacement (9.06x), incremental +200 (14.05x), and 100-root deletion (7.75x).</figcaption>
+  </figure>
+  <table>
+    <thead><tr><th>Corpus Size (N)</th><th>2.2.0 Fresh (ms)</th><th>2.2.1-rc.2 Fresh (ms)</th><th>Fresh Speedup</th><th>2.2.0 Repeat (ms)</th><th>2.2.1-rc.2 Repeat (ms)</th><th>Repeat Speedup</th><th>2.2.1-rc.2 RSS (MB)</th></tr></thead>
+    <tbody>
+      <tr><td>200</td><td>19.43</td><td>17.44</td><td>1.11×</td><td>12.19</td><td>12.28</td><td>0.99×</td><td>60.87</td></tr>
+      <tr><td>1,000</td><td>148.99</td><td>46.31</td><td>3.22×</td><td>259.61</td><td>63.64</td><td>4.08×</td><td>69.74</td></tr>
+      <tr><td>3,000</td><td>1,091.77</td><td>183.02</td><td>5.97×</td><td>2,393.40</td><td>325.66</td><td>7.35×</td><td>107.98</td></tr>
+      <tr><td>6,000</td><td>4,683.33</td><td>322.61</td><td><strong>14.52×</strong></td><td>9,588.32</td><td>1,058.88</td><td><strong>9.06×</strong></td><td>162.30</td></tr>
+      <tr><td>20,000</td><td>—</td><td>2,839.47</td><td>—</td><td>—</td><td>2,936.10</td><td>—</td><td>291.06</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><strong>Qualification Envelope &amp; Trade-Off:</strong> Verified in isolated local test environments only (including 5,000 multi-segment roots / 15,000 segments in 364.98 ms at 133 MB RSS, upgrade/rollback/re-upgrade, and 4-process simultaneous migration/ingestion 15,400/15,400). Adds modest memory overhead (162 MB vs 75 MB at 6,000 roots); production v2.2.0 remains untouched.</div>
+
+  <h2>2. Governed GEN1 Cognitive Persistence (10 / 10 Lifecycle Behaviors)</h2>
+  <figure>
+    <img src="figures/fig2_gen1_cognitive_lifecycle.png" alt="GEN1 Cognitive Lifecycle Matrix" />
+    <figcaption>Figure 2: Verified 10/10 lifecycle qualification covering zero-call reuse (1.29 ms), selective invalidation under content/cross-ref/policy/authority changes, concurrent mutation (40/40 reads), restart recovery, and conservative fallback.</figcaption>
+  </figure>
+  <div class="note"><strong>Qualification Envelope &amp; Trade-Off:</strong> Selective reuse applies strictly to verified deterministic and source-grounded claims; unverified open-ended reasoning outputs are fail-closed barred from mature reuse.</div>
+
+  <h2>3. Non-Destructive Multi-Source Evidence Preservation</h2>
+  <figure>
+    <img src="figures/fig3_evidence_preservation_comparison.png" alt="Evidence Preservation Comparison" />
+    <figcaption>Figure 3: Deterministic preservation of baseline memory passages across 150 FinanceBench SEC queries (0 suppressed vs 502 in uncoordinated merging) and 100 AA-LCR multi-document queries (30.79/30.79 shards preserved, raising gold token coverage to 68.46%).</figcaption>
+  </figure>
+  <div class="note"><strong>Epistemic Boundary:</strong> Verified deterministically across 14/14 adversarial boundary scenarios and 250 retrieval queries ($0.00 inference). Downstream LLM reasoning accuracy uplift under corrected fusion remains unmeasured pending separately authorized capacity.</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+  <key>UTExportedTypeDeclarations</key>
+  <array>
+    <dict>
+      <key>UTTypeIdentifier</key>
+      <string>org.exergynet.exdf</string>
+      <key>UTTypeDescription</key>
+      <string>EXDF Portable Document</string>
+      <key>UTTypeConformsTo</key>
+      <array>
+        <string>public.zip-archive</string>
+        <string>public.data</string>
+      </array>
+      <key>UTTypeTagSpecification</key>
+      <dict>
+        <key>public.filename-extension</key>
+        <array><string>exdf</string></array>
+        <key>public.mime-type</key>
+        <array>
+          <string>application/vnd.exdf+zip</string>
+          <string>application/vnd.exergynet.xdf+zip</string>
+        </array>
+      </dict>
+    </dict>
+    <dict>
+      <key>UTTypeIdentifier</key>
+      <string>org.exergynet.exdf.encrypted</string>
+      <key>UTTypeDescription</key>
+      <string>Encrypted EXDF Portable Document</string>
+      <key>UTTypeConformsTo</key>
+      <array><string>public.data</string></array>
+      <key>UTTypeTagSpecification</key>
+      <dict>
+        <key>public.filename-extension</key>
+        <array><string>exdf</string></array>
+        <key>public.mime-type</key>
+        <array>
+          <string>application/vnd.exdf+enc</string>
+          <string>application/vnd.exergynet.xdf+enc</string>
+        </array>
+      </dict>
+    </dict>
+    <dict>
+      <key>UTTypeIdentifier</key>
+      <string>org.exergynet.exdfref</string>
+      <key>UTTypeDescription</key>
+      <string>EXDF Referenced Document Manifest</string>
+      <key>UTTypeConformsTo</key>
+      <array><string>public.json</string></array>
+      <key>UTTypeTagSpecification</key>
+      <dict>
+        <key>public.filename-extension</key>
+        <array><string>exdfref</string></array>
+        <key>public.mime-type</key>
+        <array>
+          <string>application/vnd.exdfref+json</string>
+          <string>application/vnd.exergynet.xdfref+json</string>
+        </array>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>

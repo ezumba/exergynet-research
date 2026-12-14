@@ -1,0 +1,7 @@
+{
+  "warning": "NON_PRODUCTION_CONFORMANCE_TEST_KEY_FIXTURE_ONLY",
+  "authority_ed25519_public_hex": "4941942c189c5d2f8c8167040a1d75270dc916e7159889d050d47ddb8b1ed68d",
+  "signer_ed25519_public_hex": "e0221f115206edb886e3f850452633c7b6714bc28cec27117c01d5ba025bc3c7",
+  "recipient_x25519_public_hex": "fe1ac2f04a5af46912aea21301e1f20cbb71c60878b838b79f316a96bbdf5169",
+  "recipient_x25519_test_private_hex": "50a7ed8275d26e515fd7bf82ee908617b0cd864d86d537641a873a5f8c44924b"
+}

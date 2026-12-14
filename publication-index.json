@@ -3,8 +3,41 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-14",
   "publications": [
+    {
+      "id": "EXDF-v1.0-RC1",
+      "family_identifiers": [
+        "EXDF-001",
+        "EXDF-002",
+        "EXDF-003",
+        "EXDF-004",
+        "EXDF-005"
+      ],
+      "title": "EXDF Candidate Standard v1.0-RC1: Portable Cryptographic and Cognitive Document Interoperability Specification",
+      "type": "candidate_interoperability_standard",
+      "date": "2026-12-13",
+      "version": "1.0.0-rc1",
+      "steward": "EDT INC",
+      "license": "CC-BY-4.0 (specifications/docs); BSD-3-Clause (schemas/validator/vectors); zero implied patent grant",
+      "status": "PUBLISHED",
+      "benchmarks_referenced": [
+        "EDT-BENCH-017",
+        "EDT-BENCH-018",
+        "EDT-BENCH-020"
+      ],
+      "github_path": "standards/EXDF-001/README.md",
+      "exergynet_url": "https://exergynet.org/standards-exdf.html",
+      "doi": "10.5281/zenodo.25173745",
+      "concept_doi": "10.5281/zenodo.25173744",
+      "doi_url": "https://doi.org/10.5281/zenodo.25173745",
+      "zenodo_url": "https://zenodo.org/records/25173745",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EXDF-v1.0-RC1-Conformance",
+      "pypi_url": "https://pypi.org/project/exdf-validator/1.0.0rc1/",
+      "public_sha256sums_sha256": "5dc77b5dd2014533620ed38ff2fc938ecf757672f44b745474a55b64dd8735d3",
+      "public_tar_gz_sha256": "325ac1be643f04b39c135dfb50478838d65f6165c6b856dca274b2d81d160aa5",
+      "public_zip_sha256": "e70f7b6543414b181b26d795326212065fd4c12c8813367ada559807b5fd430b"
+    },
     {
       "id": "EDT-STATE-OF-AI-2027",
       "title": "ExergyNet State of AI 2027: The Emergence of Persistent Intelligence",

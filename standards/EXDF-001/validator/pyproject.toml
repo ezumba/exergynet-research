@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exdf-validator"
+version = "1.0.0rc1"
+description = "Standalone, independent reference parser, builder, and conformance validator for EXDF Candidate Standard v1.0-RC1 (EXDF-001..005)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+authors = [{ name = "EDT INC", email = "ai@exergynet.org" }]
+dependencies = [
+  "cryptography>=42.0.0",
+  "jsonschema>=4.20.0",
+]
+
+[project.optional-dependencies]
+universal = [
+  "pypdf>=4.0.0",
+  "python-docx>=1.1.0",
+  "PyYAML>=6.0",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+exdf-validator = "exdf_ref.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["exdf_ref*"]

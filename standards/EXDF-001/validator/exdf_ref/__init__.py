@@ -1,0 +1,75 @@
+"""Standalone Reference Implementation & Conformance Validator for EXDF v1.0-RC1."""
+
+from .canonical import canonical_json_bytes, sha256_hex, sha256_json_hex
+from .container import (
+    EXDF_ENC_MAGIC,
+    LEGACY_ENC_MAGIC,
+    MEDIA_TYPES,
+    OFFLINE_REVOCATION_DISCLOSURE,
+    detect_foreign_xdf_conflict,
+    pack_portable,
+    pack_referenced,
+    unpack_portable,
+    verify_referenced,
+)
+from .crypto import (
+    ENC_SUITE_V1,
+    SIG_SUITE_V1,
+    TrustRegistry,
+    ed25519_sign_json,
+    ed25519_verify_json,
+    generate_ed25519_keypair,
+    generate_x25519_keypair,
+)
+from .document import (
+    EXDF_FORMAT_VERSION,
+    EXDF_SCHEMA_ID,
+    ExdfDocument,
+    ExdfError,
+    check_cognitive_disclosure,
+    create_new_version,
+    verify_document_digests,
+    verify_document_signatures,
+)
+from .universal import (
+    export_ai_markdown,
+    export_universal_docx,
+    export_universal_json,
+    export_universal_pdf,
+    inspect_artifact,
+)
+
+__all__ = [
+    "ENC_SUITE_V1",
+    "EXDF_ENC_MAGIC",
+    "EXDF_FORMAT_VERSION",
+    "EXDF_SCHEMA_ID",
+    "ExdfDocument",
+    "ExdfError",
+    "LEGACY_ENC_MAGIC",
+    "MEDIA_TYPES",
+    "OFFLINE_REVOCATION_DISCLOSURE",
+    "SIG_SUITE_V1",
+    "TrustRegistry",
+    "canonical_json_bytes",
+    "check_cognitive_disclosure",
+    "create_new_version",
+    "detect_foreign_xdf_conflict",
+    "ed25519_sign_json",
+    "ed25519_verify_json",
+    "export_ai_markdown",
+    "export_universal_docx",
+    "export_universal_json",
+    "export_universal_pdf",
+    "generate_ed25519_keypair",
+    "generate_x25519_keypair",
+    "inspect_artifact",
+    "pack_portable",
+    "pack_referenced",
+    "sha256_hex",
+    "sha256_json_hex",
+    "unpack_portable",
+    "verify_document_digests",
+    "verify_document_signatures",
+    "verify_referenced",
+]

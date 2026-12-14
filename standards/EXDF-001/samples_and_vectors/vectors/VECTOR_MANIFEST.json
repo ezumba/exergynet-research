@@ -1,0 +1,93 @@
+{
+  "standard": "EXDF-005-v1.0-RC1",
+  "vectors": [
+    {
+      "vector_id": "VEC-01",
+      "file": "vec_01_valid_clear.exdf",
+      "sha256": "befd1d92ceb090bd52d576d0974d5e908d4bc4087037ae1c71e2c1ebb3aa0e64",
+      "expected_valid": true,
+      "expected_verdict": "ORIGINAL_VERIFIED_NATIVE_EXDF",
+      "description": "Valid signed clear portable .exdf"
+    },
+    {
+      "vector_id": "VEC-02",
+      "file": "vec_02_valid_encrypted.exdf",
+      "sha256": "9fe817e1b3e163837466aee994e2969e870f57e8e2ebcb22e11843a48edf643d",
+      "expected_valid": true,
+      "expected_verdict": "ORIGINAL_VERIFIED_ENCRYPTED_EXDF",
+      "description": "Valid X25519+AES-256-GCM encrypted .exdf"
+    },
+    {
+      "vector_id": "VEC-03",
+      "file": "vec_03_valid_exdfref.exdfref",
+      "sha256": "c94ed63aae0f99bf4c8e57ea6412557ed853bee25fb7dd63c097cbeb5d37946e",
+      "expected_valid": true,
+      "expected_verdict": "REFERENCED_MANIFEST_VERIFIED",
+      "description": "Valid .exdfref manifest failing closed offline"
+    },
+    {
+      "vector_id": "VEC-04",
+      "file": "vec_04_tampered_content.exdf",
+      "sha256": "4bf661ce7906bc4c836808de60a8050b9d4e130386bf6502d9daf4ba9a75b759",
+      "expected_valid": false,
+      "expected_verdict": "TAMPERED_ARTIFACT",
+      "description": "Content mutation inside signed .exdf"
+    },
+    {
+      "vector_id": "VEC-05",
+      "file": "vec_05_unmanifested_entry.exdf",
+      "sha256": "fe8ef2cecfb169f1764be1545e92ec0914cf750f409146343378a34cebac878d",
+      "expected_valid": false,
+      "expected_verdict": "TAMPERED_ARTIFACT",
+      "description": "Unmanifested ZIP entry rejected"
+    },
+    {
+      "vector_id": "VEC-06",
+      "file": "vec_06_zip_slip.exdf",
+      "sha256": "cdd3a02475b12c7221ca2d0d59287a1173ee0c0da56f5736230d4aa5ac41f391",
+      "expected_valid": false,
+      "expected_verdict": "TAMPERED_ARTIFACT",
+      "description": "ZIP-slip path traversal rejected"
+    },
+    {
+      "vector_id": "VEC-07",
+      "file": "vec_07_foreign_sccn.xdf",
+      "sha256": "88c281c524cd6d280b0f1fddf4937f340edd0f0d1cf76a6ae1b272b957c1c0b8",
+      "expected_valid": false,
+      "expected_verdict": "FOREIGN_XDF_CONFLICT",
+      "description": "Foreign SCCN XDF binary rejected"
+    },
+    {
+      "vector_id": "VEC-08",
+      "file": "vec_08_foreign_xcap_diff.xdf",
+      "sha256": "81716e8d6b720f8f1f709ee2fb71a10ae689b130c0216400899a79dc3ea11753",
+      "expected_valid": false,
+      "expected_verdict": "FOREIGN_XDF_CONFLICT",
+      "description": "Foreign RFC 5874 XML rejected"
+    },
+    {
+      "vector_id": "VEC-09",
+      "file": "vec_09_universal.pdf",
+      "sha256": "646070135cbe3a4a1107ca15a528b734ac53dcd81620cbc36e2ba6fd2c4ffd5a",
+      "expected_valid": true,
+      "expected_verdict": "UNIVERSAL_PDF_VERIFIED",
+      "description": "Valid Universal PDF with embedded native .exdf"
+    },
+    {
+      "vector_id": "VEC-10",
+      "file": "vec_10_stripped_universal.docx",
+      "sha256": "60d30e9317564a7e59c3950d0d41d74cc05f67447a9ba4b241823047759c56cd",
+      "expected_valid": false,
+      "expected_verdict": "MODIFIED_EXTERNAL_DERIVATIVE",
+      "description": "Universal DOCX stripped of embedded native EXDF"
+    },
+    {
+      "vector_id": "VEC-11",
+      "file": "vec_11_v2_non_inherited.exdf",
+      "sha256": "ede81628efd2098a61c83c43858d020e6dab45ee838554477afa86b13fd9d855",
+      "expected_valid": true,
+      "expected_verdict": "ORIGINAL_VERIFIED_NATIVE_EXDF",
+      "description": "v2 package retaining v1 signature marked invalidated_by_new_version=1"
+    }
+  ]
+}

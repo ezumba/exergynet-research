@@ -1,0 +1,32 @@
+Windows Registry Editor Version 5.00
+
+; EXDF Candidate Standard v1.0-RC1 OS File Associations (User-Scoped HKCU)
+; Registers .exdf and .exdfref with proposed IANA media types and legacy transition aliases.
+
+[HKEY_CURRENT_USER\Software\Classes\.exdf]
+@="EXDF.Document.1"
+"Content Type"="application/vnd.exdf+zip"
+"PerceivedType"="document"
+
+[HKEY_CURRENT_USER\Software\Classes\.exdf\OpenWithProgids]
+"EXDF.Document.1"=""
+
+[HKEY_CURRENT_USER\Software\Classes\EXDF.Document.1]
+@="EXDF Portable Document (.exdf)"
+
+[HKEY_CURRENT_USER\Software\Classes\.exdfref]
+@="EXDF.Referenced.1"
+"Content Type"="application/vnd.exdfref+json"
+"PerceivedType"="document"
+
+[HKEY_CURRENT_USER\Software\Classes\EXDF.Referenced.1]
+@="EXDF Referenced Document (.exdfref)"
+
+[HKEY_CURRENT_USER\Software\Classes\MIME\Database\Content Type\application/vnd.exdf+zip]
+"Extension"=".exdf"
+
+[HKEY_CURRENT_USER\Software\Classes\MIME\Database\Content Type\application/vnd.exdf+enc]
+"Extension"=".exdf"
+
+[HKEY_CURRENT_USER\Software\Classes\MIME\Database\Content Type\application/vnd.exdfref+json]
+"Extension"=".exdfref"

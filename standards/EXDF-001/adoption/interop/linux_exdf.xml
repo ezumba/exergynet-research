@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.exdf+zip">
+    <comment>EXDF Portable Document</comment>
+    <sub-class-of type="application/zip"/>
+    <alias type="application/vnd.exergynet.xdf+zip"/>
+    <glob pattern="*.exdf"/>
+    <magic priority="60">
+      <match type="string" offset="0" value="PK\x03\x04">
+        <match type="string" offset="30:256" value="META-INF/exdf-manifest.json"/>
+      </match>
+    </magic>
+  </mime-type>
+  <mime-type type="application/vnd.exdf+enc">
+    <comment>Encrypted EXDF Portable Document</comment>
+    <alias type="application/vnd.exergynet.xdf+enc"/>
+    <glob pattern="*.exdf"/>
+    <magic priority="80">
+      <match type="string" offset="0" value="EXDFENC1\x00"/>
+      <match type="string" offset="0" value="XDFPKG1\x00"/>
+    </magic>
+  </mime-type>
+  <mime-type type="application/vnd.exdfref+json">
+    <comment>EXDF Referenced Document Manifest</comment>
+    <sub-class-of type="application/json"/>
+    <alias type="application/vnd.exergynet.xdfref+json"/>
+    <glob pattern="*.exdfref"/>
+  </mime-type>
+</mime-info>

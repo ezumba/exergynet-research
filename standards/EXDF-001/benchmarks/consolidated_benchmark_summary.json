@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "standard": "EXDF-v1.0-RC1",
+  "steward": "EDT INC",
+  "disclosure_policy": "WHAT-not-HOW",
+  "non_blending_invariant": true,
+  "benchmarks": {
+    "EDT-BENCH-017": {
+      "status": "QUALIFIED",
+      "corpus": { "pages": 33, "sections": 50, "plain_chars": 69855, "estimated_tokens": 17464 },
+      "artifacts": {
+        "portable_exdf_bytes": 9738,
+        "portable_exdf_pack_ms": 2.65,
+        "encrypted_exdf_bytes": 14156,
+        "encrypted_unpack_ms": 1.2,
+        "exdfref_bytes": 1414,
+        "exdfref_offline_recoverable": false
+      },
+      "live_probe_token_reduction_pct": 76.9104,
+      "live_probe_exact_cost_reduction_pct": 75.9103,
+      "security_vectors_passed": "11/11",
+      "audited_amendments": [
+        "Markdown re-import produced 52 sections (50 + YAML frontmatter + H1)",
+        "DOCX export vs re-import SHA-256 differed due to core.xml UTC timestamp",
+        "Exact nanoUSD reduction is 75.9103% vs 76.02% rounded 4-decimal"
+      ]
+    },
+    "EDT-BENCH-018": {
+      "status": "QUALIFIED",
+      "corpus": { "pages": 500, "sections": 500, "plain_chars": 1913937, "estimated_tokens": 478485 },
+      "export_p50_ms": { "exdf": 40.315, "exdfref": 19.844, "docx": 458.202, "markdown": 25.149, "html": 22.6 },
+      "matched_24q": { "bm25_top5_tokens": 112904, "gen0_top3_tokens": 68816, "gen1_tokens": 34408, "accuracy": "24/24" },
+      "live_500p_probe": { "token_reduction_pct": 29.1557, "exact_cost_reduction_pct": 28.6741 },
+      "audited_amendments": [
+        "Arm A 128K full-context baseline assumed 24/24 analytically without LLM execution",
+        "Arm B1/B2 latency included per-query chunk tokenization vs pre-indexed FTS5"
+      ]
+    },
+    "EDT-BENCH-020": {
+      "status": "QUALIFIED_WITH_LIMITATIONS",
+      "comparative_classes": 10,
+      "comparative_artifacts": 15,
+      "scaling_10000p": {
+        "canonical_json_bytes": 22375680,
+        "high_info_exdf_bytes": 7826152,
+        "high_info_ratio": 2.86,
+        "repetitive_exdf_bytes": 1047920,
+        "repetitive_ratio": 21.8,
+        "retrieval_p50_ms": 32.875,
+        "retrieval_p95_ms": 41.969
+      },
+      "cognitive_lifecycle_30q": {
+        "full_context_tokens": 642972,
+        "preindexed_bm25_tokens": 31274,
+        "gen0_top3_tokens": 14620,
+        "gen1_mature_tokens": 9944,
+        "gen1_token_reduction_vs_full_pct": 98.45,
+        "accuracy": "29/30",
+        "warm_repeat_model_calls": 0
+      },
+      "disclosed_limitations": [
+        "29/30 vs 30/30 on multi-section hyphenated token query",
+        "0% paraphrase reuse (exact canonical match prevents false positives)",
+        "MAX_TOTAL_BLOCKS=10000 and MAX_CANONICAL_JSON_BYTES=32MiB guardrails",
+        "ENERGY_NOT_OBSERVABLE on virtualized test host"
+      ]
+    }
+  }
+}

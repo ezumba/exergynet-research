@@ -3,7 +3,15 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
+  "publication_standard": {
+    "standard_id": "EDT-PUB-STD-001",
+    "version": "1.2",
+    "design_system": "EDT-DESIGN-SYS-001",
+    "quality_gate": "EDT-PUB-QUALITY-GATE-V2.0 (Authenticated ExergyCode + LNES-22)",
+    "schema_path": "standards/EDT-PUB-STD-001/EDT_PUBLICATION_METADATA_SCHEMA.json",
+    "spec_path": "standards/EDT-PUB-STD-001/README.md"
+  },
   "publications": [
     {
       "id": "EXDF-v1.0-RC1",
@@ -37,6 +45,48 @@
       "public_sha256sums_sha256": "5dc77b5dd2014533620ed38ff2fc938ecf757672f44b745474a55b64dd8735d3",
       "public_tar_gz_sha256": "325ac1be643f04b39c135dfb50478838d65f6165c6b856dca274b2d81d160aa5",
       "public_zip_sha256": "e70f7b6543414b181b26d795326212065fd4c12c8813367ada559807b5fd430b"
+    },
+    {
+      "id": "EDT-BENCH-022",
+      "title": "EDT-BENCH-022: Deterministic Memory Indexing Acceleration, Governed Cognitive Persistence, and Non-Destructive Evidence Preservation",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-13",
+      "doi": "10.5281/zenodo.25166300",
+      "concept_doi": "10.5281/zenodo.25166299",
+      "doi_url": "https://doi.org/10.5281/zenodo.25166300",
+      "zenodo_url": "https://zenodo.org/records/25166300",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-022.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-022",
+      "github_path": "publications/EDT-BENCH-022-2026/README.md",
+      "status": "PUBLISHED_STANDALONE"
+    },
+    {
+      "id": "EDT-BENCH-012-PHYSAI",
+      "title": "EDT-BENCH-012-PHYSAI: Persistent Cognitive Infrastructure for Physical AI",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-10",
+      "doi": "10.5281/zenodo.25057968",
+      "concept_doi": "10.5281/zenodo.25057967",
+      "doi_url": "https://doi.org/10.5281/zenodo.25057968",
+      "zenodo_url": "https://zenodo.org/records/25057968",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-012-physai.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-012-PHYSAI",
+      "github_path": "benchmarks/EDT-BENCH-012-PHYSAI/README.md",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "EDT-BENCH-011-C2C",
+      "title": "EDT-BENCH-011-C2C: Governed Cognition Reuse Across Heterogeneous Model Communication",
+      "type": "scientific_benchmark_report",
+      "date": "2026-12-10",
+      "doi": "10.5281/zenodo.25028114",
+      "concept_doi": "10.5281/zenodo.25028113",
+      "doi_url": "https://doi.org/10.5281/zenodo.25028114",
+      "zenodo_url": "https://zenodo.org/records/25028114",
+      "exergynet_url": "https://exergynet.org/research-edt-bench-011-c2c.html",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-011-C2C",
+      "github_path": "benchmarks/EDT-BENCH-011-C2C/README.md",
+      "status": "PUBLISHED"
     },
     {
       "id": "EDT-STATE-OF-AI-2027",
@@ -105,8 +155,9 @@
     },
     {
       "id": "EDT-BENCH-013-PROD-GEN1-R4",
-      "title": "EDT-BENCH-013 Canonical Requalification: Authenticated Production GEN1 Multi-Drone NatureSwarm & LNES-22 Authority",
-      "type": "scientific_benchmark_report",
+      "title": "Governed Multi-Agent Cognition in Autonomous Rescue: ExergyNet and NatureSwarm Qualification",
+      "scientific_author": "Ezumba, Seven (ORCID 0009-0008-4212-1739)",
+      "type": "benchmark_dataset",
       "date": "2026-12-08",
       "doi": "10.5281/zenodo.24988978",
       "concept_doi": "10.5281/zenodo.24961176",
@@ -117,10 +168,10 @@
         "10.5281/zenodo.24976448",
         "10.5281/zenodo.24961177"
       ],
-      "exergynet_url": "https://exergynet.org/research-edt-bench-013-natureswarm.html",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-013/",
       "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-EDT-BENCH-013-NATURESWARM",
       "github_path": "publications/NATURESWARM-SCALING-QUALIFICATION-013-R3-2026/requalification_004/EDT_BENCH_013_PRODUCTION_GEN1_REQUALIFICATION_REPORT.md",
-      "status": "CANONICAL_QUALIFIED_PUB_GATE_01_TO_08_PASS"
+      "status": "CANONICAL_QUALIFIED"
     },
     {
       "id": "EDT-BENCH-009-ERGO-R3-CANONICAL",
@@ -439,9 +490,12 @@
     },
     {
       "id": "EDT-BENCH-010-NVDRIVER-T4",
-      "title": "Open-Source Rust NVIDIA Driver (nvdriver) Tesla T4 Qualification & Native Baseline",
+      "title": "Independent Qualification of nvdriver: GPU Driver Build Validation and Tesla T4 Performance Baseline",
+      "scientific_author": "Ezumba, Seven (ORCID 0009-0008-4212-1739)",
       "date": "2026-12-07",
       "doi": "10.5281/zenodo.24957002",
+      "concept_doi": "10.5281/zenodo.24954707",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-010/",
       "path": "publications/NVDRIVER-T4-QUALIFICATION-010-2026",
       "status": "VERIFIED_WITH_LIMITATIONS"
     }
@@ -544,7 +598,7 @@
       }
     }
   ],
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "annual_series": [
     {
       "series_id": "EDT-STATE-OF-AI",

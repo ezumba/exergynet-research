@@ -1,6 +1,6 @@
 # Deterministic Memory Indexing Acceleration, Governed Cognitive Persistence, and Non-Destructive Evidence Preservation in ExergyNet
 
-- **Issuing Entity:** EDT INC (Ezumba Dynasty Trust)
+- **Issuing Entity:** EDT INC (EDT INC)
 - **Author:** Seven Ezumba (`ORCID: 0009-0008-4212-1739`)
 - **Reference Qualification:** `EDT-BENCH-022` (Isolated Engineering Verification Subset)
 - **Publication Governance:** Order M (`WHAT-not-HOW`) — reports demonstrated performance, explicit qualification envelopes, and material trade-offs; restricted architectural internals and unrelated experimental discovery records remain segregated internally.

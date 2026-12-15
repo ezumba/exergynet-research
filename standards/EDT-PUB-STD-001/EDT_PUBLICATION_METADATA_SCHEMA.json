@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://exergynet.org/schemas/edt-pub-std-001-v1.2.json",
+  "title": "EDT-PUB-STD-001 Publication Metadata Manifest Schema (v1.2)",
+  "description": "Canonical publication metadata schema reconciled under EDT-PUBLICATION-QUALITY-REMEDIATION-002 (Orders 3, 4, 8): preserves scientific authorship (Personal and/or Organizational), enforces technology discoverability, maintains resource-type distinctions, and segregates authorization/cryptographic review records into private_governance_manifest.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "benchmark_id",
+    "title",
+    "resource_type",
+    "publication_version",
+    "qualification_status",
+    "publication_date",
+    "attribution",
+    "scientific_abstract",
+    "keywords",
+    "license",
+    "identifiers",
+    "citation",
+    "research_objects",
+    "limitations",
+    "scientific_integrity",
+    "artifacts"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["EDT-PUB-STD-001-v1.1", "EDT-PUB-STD-001-v1.2"]
+    },
+    "benchmark_id": {
+      "type": "string",
+      "pattern": "^(EDT-BENCH-[0-9]{3}(?:-[A-Z0-9-]+)?|CICA-H200-2026|CDC-2026|EPIES-001(?:-TRACK-F)?|EXERGYNET-V5|EXDF-001|EDT-[A-Z0-9-]+)$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 12,
+      "maxLength": 250
+    },
+    "resource_type": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["edt_object_class", "zenodo_type", "datacite_general", "schema_org_type"],
+      "properties": {
+        "edt_object_class": {
+          "type": "string",
+          "enum": [
+            "scientific_abstract",
+            "research_report",
+            "benchmark_dataset",
+            "evaluation_methodology",
+            "statistical_validation",
+            "scientific_integrity_statement",
+            "machine_readable_metadata",
+            "citation_information",
+            "verification_tooling",
+            "candidate_standard"
+          ]
+        },
+        "zenodo_type": {
+          "type": "string",
+          "enum": ["dataset", "publication", "software", "other"]
+        },
+        "zenodo_subtype": {
+          "type": ["string", "null"],
+          "enum": ["report", "article", "technicalnote", "deliverable", "preprint", "workingpaper", "other", null]
+        },
+        "datacite_general": {
+          "type": "string",
+          "enum": ["Dataset", "Report", "Standard", "Software", "Text", "Preprint", "Other"]
+        },
+        "schema_org_type": {
+          "type": "string",
+          "enum": ["Dataset", "ScholarlyArticle", "SoftwareSourceCode", "TechArticle"]
+        }
+      }
+    },
+    "publication_version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z._-]+$"
+    },
+    "qualification_status": {
+      "type": "string",
+      "enum": [
+        "CANONICAL_QUALIFIED",
+        "QUALIFIED_WITH_LIMITATIONS",
+        "CANDIDATE_STANDARD",
+        "PUBLISHED_HISTORICAL",
+        "SUPERSEDED_HISTORICAL_PRESERVED",
+        "ERRATUM",
+        "STAGED_UNPUBLISHED"
+      ]
+    },
+    "publication_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["creators", "publisher", "research_brand", "external_engagement_entity", "contact_email"],
+      "properties": {
+        "creators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "name_type"],
+            "properties": {
+              "name": { "type": "string", "minLength": 2, "maxLength": 140 },
+              "name_type": { "type": "string", "enum": ["Personal", "Organizational"] },
+              "affiliation": { "type": ["string", "null"] },
+              "orcid": { "type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$" },
+              "ror": { "type": ["string", "null"] },
+              "role": { "type": ["string", "null"], "enum": ["ScientificAuthor", "InstitutionalCreator", "CoAuthor", null] }
+            }
+          }
+        },
+        "institutional_affiliation": { "type": "string", "minLength": 2 },
+        "publisher": { "type": "string", "minLength": 2 },
+        "research_brand": { "type": "string", "const": "ExergyNet Research" },
+        "external_engagement_entity": { "type": "string", "const": "EDT INC" },
+        "contact_email": { "type": "string", "const": "ai@exergynet.org" }
+      }
+    },
+    "scientific_abstract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["paragraphs", "plain_text", "html", "word_count", "justified_length_exception"],
+      "properties": {
+        "paragraphs": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 12,
+          "items": { "type": "string", "minLength": 20 }
+        },
+        "plain_text": { "type": "string", "minLength": 150 },
+        "html": { "type": "string", "minLength": 150 },
+        "word_count": { "type": "integer", "minimum": 40, "maximum": 600 },
+        "justified_length_exception": { "type": "boolean" },
+        "length_exception_reason": { "type": ["string", "null"] }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 14,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 2, "maxLength": 64 }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary_spdx", "commercial_eligible", "third_party_attributions"],
+      "properties": {
+        "primary_spdx": { "type": ["string", "null"] },
+        "preserved_historical_unspecified": { "type": "boolean" },
+        "commercial_eligible": { "type": "boolean" },
+        "third_party_attributions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "license", "commercial_eligible", "segregated"],
+            "properties": {
+              "name": { "type": "string" },
+              "license": { "type": "string" },
+              "commercial_eligible": { "type": "boolean" },
+              "segregated": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zenodo_id", "doi", "concept_doi", "related_identifiers"],
+      "properties": {
+        "zenodo_id": { "type": ["string", "null"] },
+        "doi": { "type": ["string", "null"], "pattern": "^10\\.[0-9]+/.+$" },
+        "concept_doi": { "type": ["string", "null"], "pattern": "^10\\.[0-9]+/.+$" },
+        "nlm_dataset_id": { "type": ["string", "null"] },
+        "canonical_url": { "type": ["string", "null"] },
+        "github_url": { "type": ["string", "null"] },
+        "huggingface_url": { "type": ["string", "null"] },
+        "related_identifiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["identifier", "scheme", "relation_type", "resource_type_general"],
+            "properties": {
+              "identifier": { "type": "string" },
+              "scheme": { "type": "string", "enum": ["doi", "url", "arxiv"] },
+              "relation_type": {
+                "type": "string",
+                "enum": [
+                  "IsSupplementTo",
+                  "IsSupplementedBy",
+                  "References",
+                  "IsReferencedBy",
+                  "IsDocumentedBy",
+                  "Documents",
+                  "IsDerivedFrom",
+                  "IsVersionOf",
+                  "HasVersion",
+                  "IsPartOf",
+                  "HasPart",
+                  "Obsoletes",
+                  "IsObsoletedBy",
+                  "IsIdenticalTo",
+                  "IsSourceOf",
+                  "Cites"
+                ]
+              },
+              "resource_type_general": {
+                "type": "string",
+                "enum": ["Dataset", "Report", "Software", "Preprint", "Standard", "Text", "Other"]
+              }
+            }
+          }
+        }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["preferred_citation", "bibtex_key"],
+      "properties": {
+        "preferred_citation": { "type": "string", "minLength": 20 },
+        "bibtex_key": { "type": "string", "minLength": 4 }
+      }
+    },
+    "research_objects": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "scientific_abstract",
+          "research_report",
+          "benchmark_dataset",
+          "evaluation_methodology",
+          "statistical_validation",
+          "scientific_integrity_statement",
+          "machine_readable_metadata",
+          "citation_information",
+          "verification_tooling",
+          "visual_evidence"
+        ]
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 15 }
+    },
+    "scientific_integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "universal_claim",
+        "negative_findings_preserved",
+        "supersedes_dois"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["CANONICAL_CURRENT", "PUBLISHED_HISTORICAL", "SUPERSEDED_PRESERVED", "ERRATUM", "STAGED"]
+        },
+        "universal_claim": { "type": "boolean", "const": false },
+        "negative_findings_preserved": { "type": "boolean", "const": true },
+        "superseded_by_doi": { "type": ["string", "null"] },
+        "supersedes_dois": { "type": "array", "items": { "type": "string" } },
+        "erratum_note": { "type": ["string", "null"] }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["filename", "sha256", "size_bytes", "object_class"],
+        "properties": {
+          "filename": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "size_bytes": { "type": "integer", "minimum": 1 },
+          "object_class": { "type": "string" }
+        }
+      }
+    }
+  }
+}

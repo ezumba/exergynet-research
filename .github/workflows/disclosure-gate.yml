@@ -1,4 +1,4 @@
-name: EDT Prepublication Disclosure Gate (Order M)
+name: EDT Prepublication Disclosure & Quality Gate (Order M + EDT-PUB-STD-001)
 
 on:
   push:
@@ -7,12 +7,16 @@ on:
     branches: [ main ]
 
 jobs:
-  disclosure-gate:
+  publication-quality-gate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run Fail-Closed Disclosure Gate
+      - name: Install Gate Dependencies
+        run: python3 -m pip install --upgrade pip && pip install jsonschema cryptography pytest
+      - name: Run Fail-Closed Disclosure Gate (Order M)
         run: python3 scripts/disclosure_gate_check.py
+      - name: Run Authenticated Publication Quality Gate Tests
+        run: pytest -v tests/test_pub_governance.py

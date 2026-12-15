@@ -9,6 +9,7 @@ FORBIDDEN_PATTERNS = [
     ("withdrawn_research_cdcp", re.compile(r"research-cdcp\.html|CDCP_PUBLIC_PAPER_FINAL", re.I)),
     ("prohibited_landauer", re.compile(r"\blandauer\b", re.I)),
     ("prohibited_charles_bennett", re.compile(r"\bcharles\s+(?:h\.\s*)?bennett\b|\bbennett\s*\(2003\)", re.I)),
+    ("shielded_trust_entity", re.compile(r"ezumba\s+dynasty\s+trust|dynasty\s+trust", re.I)),
     ("restricted_cdcp_formalism", re.compile(r"\\Sigma_J|J_\\mathrm\{select\}|J_\\mathrm\{verify\}|\\mathcal\{K\}_q|U_\\mathrm\{net\}")),
 ]
 TEXT_EXTS = {".md", ".html", ".htm", ".txt", ".json", ".cff", ".bib", ".xml", ".js", ".py", ".yml", ".yaml", ".svg", ".csv"}

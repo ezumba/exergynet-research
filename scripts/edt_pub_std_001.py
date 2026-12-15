@@ -150,6 +150,8 @@ def to_zenodo_metadata(manifest: dict[str, Any]) -> dict[str, Any]:
     lic_slug = _zenodo_license_slug(manifest["license"].get("primary_spdx"))
     if lic_slug:
         meta["license"] = lic_slug
+    elif manifest["license"].get("preserved_historical_unspecified"):
+        meta["license"] = "notspecified"
     if rt["zenodo_type"] == "publication" and rt.get("zenodo_subtype"):
         meta["publication_type"] = rt["zenodo_subtype"]
     return {"metadata": meta}

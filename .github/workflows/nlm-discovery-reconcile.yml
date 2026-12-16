@@ -1,0 +1,25 @@
+name: NIH/NLM Dataset Catalog Weekly Reconciliation
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+jobs:
+  nlm-reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify tracked NLM registry against live NIH/NLM Catalog
+        run: python3 scripts/reconcile_nlm_discovery.py --check
+      - name: Run deterministic NLM discovery sweep (read-only audit)
+        run: python3 scripts/reconcile_nlm_discovery.py --discover > nlm_discovery_audit.json
+      - name: Upload reconciliation snapshot artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nlm-discovery-audit
+          path: nlm_discovery_audit.json
+          retention-days: 30

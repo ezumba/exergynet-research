@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "To cite the research artifacts in this repository, use the preferred-citation or references below."
 title: "ExergyNet Research"
 type: dataset
-date-released: "2026-12-02"
+date-released: "2026-12-17"
 url: "https://exergynet.org/research.html"
 repository-code: "https://github.com/ezumba/exergynet-research"
 abstract: >-
@@ -61,3 +61,8 @@ references:
   - type: report
     title: "EPIES-001 Track F Proposed Extension Specification"
     doi: "10.5281/zenodo.24901534"
+
+  - type: report
+    title: "Synthetic GPU Capacity: Empirical Qualification of Effective Accelerator Capacity Through Verified Computational Productivity (EDT-BENCH-008-SGE)"
+    doi: "10.5281/zenodo.25339289"
+    url: "https://exergynet.org/benchmarks/edt-bench-008-sge/"

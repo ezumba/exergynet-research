@@ -1,0 +1,115 @@
+{
+  "schema_version": "EDT_SGE_002_CANONICAL_EVIDENCE_SUMMARY_V1",
+  "benchmark_id": "EDT-BENCH-008-SGE",
+  "parent_benchmark_id": "EDT-BENCH-008",
+  "supplement_to_doi": "10.5281/zenodo.24901532",
+  "publication_date": "2026-12-17",
+  "ratified_metrics": {
+    "hardware": "1 NVIDIA Tesla T4 (15,360 MiB, ACQ-L1 GPU-board NVML)",
+    "conventional_fc_bundles_per_min": 9.855,
+    "exergynet_fc_bundles_per_min": 32.217,
+    "unrounded_multiplier": 3.26914596,
+    "workload_specific_sge": 2.26914596,
+    "paired_t_95ci_df1": [
+      1.8654,
+      2.6737
+    ],
+    "frozen_30_accuracy_pct": 96.67,
+    "unseen_24_accuracy_pct": 100.0,
+    "secondary_retention_pct": 76.35,
+    "secondary_relative_gain_pct": 143.72,
+    "gpu_j_per_fc_bundle_reduction_pct": 65.54,
+    "thresholds_passed": "13/13",
+    "oom_failures": 0,
+    "ed25519_witnesses_verified": "432/432"
+  },
+  "unrounded_recalculations": {
+    "cond_b_run_rates_per_min": [
+      9.981146722856826,
+      9.728677980758837
+    ],
+    "cond_b_mean_of_rates_per_min": 9.854912351807831,
+    "cond_b_pooled_rate_per_min": 9.853295379899278,
+    "cond_d_run_rates_per_min": [
+      32.316442605997935,
+      32.11785110164229
+    ],
+    "cond_d_mean_of_rates_per_min": 32.21714685382011,
+    "cond_d_pooled_rate_per_min": 32.216840816589524,
+    "multiplier_ratio_of_means": 3.26914596,
+    "sge_from_ratio_of_means": 2.26914596,
+    "multiplier_pooled": 3.26965138,
+    "sge_pooled": 2.26965138,
+    "paired_run_sges": [
+      2.23774848,
+      2.30135823
+    ],
+    "paired_mean_sge": 2.26955335,
+    "paired_sd": 0.04497889,
+    "paired_t_95ci_df1": [
+      1.8654,
+      2.6737
+    ],
+    "small_replication_disclosure": "R=2 counterbalanced runs (df=1, t_0.975=12.7062) yields wide uncertainty bounds [1.8655, 2.6736]; short 45.0s fixed-concurrency=2 windows are distinct from long-horizon steady-state production arrival throughput."
+  },
+  "constituent_bundle_counts": {
+    "r1_COND_S_SOLO_B": {
+      "attempted": 1026,
+      "completed": 1026,
+      "fully_correct": 1026,
+      "incorrect": 0,
+      "incomplete": 0,
+      "wall_time_s": 45.087
+    },
+    "r2_COND_S_SOLO_B": {
+      "attempted": 1026,
+      "completed": 1026,
+      "fully_correct": 1026,
+      "incorrect": 0,
+      "incomplete": 0,
+      "wall_time_s": 45.091
+    },
+    "r1_COND_B_CONV_PLUS_B": {
+      "attempted": 10,
+      "completed": 10,
+      "fully_correct": 9,
+      "incorrect": 1,
+      "incomplete": 0,
+      "wall_time_s": 54.102,
+      "missed_op": "b0000 SGE-DEL-01 ('2' vs 3)"
+    },
+    "r2_COND_B_CONV_PLUS_B": {
+      "attempted": 10,
+      "completed": 10,
+      "fully_correct": 9,
+      "incorrect": 1,
+      "incomplete": 0,
+      "wall_time_s": 55.506,
+      "missed_op": "b0000 SGE-DEL-01 ('2' vs 3)"
+    },
+    "r1_COND_D_HYBRID_RC5_PLUS_B": {
+      "attempted": 28,
+      "completed": 28,
+      "fully_correct": 25,
+      "incorrect": 3,
+      "incomplete": 0,
+      "wall_time_s": 46.416,
+      "missed_ops": "b0004/b0012/b0020 SGE-OPEN-05 ('2 out of 3' vs frozen oracle '2 of 3')"
+    },
+    "r2_COND_D_HYBRID_RC5_PLUS_B": {
+      "attempted": 28,
+      "completed": 28,
+      "fully_correct": 25,
+      "incorrect": 3,
+      "incomplete": 0,
+      "wall_time_s": 46.703,
+      "missed_ops": "b0004/b0012/b0020 SGE-OPEN-05 ('2 out of 3' vs frozen oracle '2 of 3')"
+    }
+  },
+  "scientific_integrity": {
+    "universal_claim": false,
+    "physical_silicon_created": false,
+    "fleet_generalization_established": false,
+    "frozen_oracle_preserved_unmodified": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "EDT_BENCH_023_DEL_06_RESOURCE_ACCOUNTING_V1",
+  "directive": "EDT-BENCH-023-SUPPLEMENTAL-EXECUTION-06",
+  "order": "ORDER 9: COMPLETE RESOURCE ACCOUNTING",
+  "cohort_size": 715,
+  "execution_breakdown": {
+    "deterministic_cpu_del": {
+      "samples": 165,
+      "model_invocations": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "gpu_energy_j": 0.0,
+      "total_ingest_ms": 421470.9,
+      "total_del_query_ms": 72982.36,
+      "note": "Zero model calls does not imply zero total computation; CPU ingestion, FTS5/DEL indexing, and graph/top_k traversal are fully accounted."
+    },
+    "gen0_retrieval_plus_t4_gpu_inference": {
+      "samples": 550,
+      "model_invocations": 550,
+      "prompt_tokens": 2231464,
+      "completion_tokens": 22838,
+      "total_ingest_ms": 1316646.62,
+      "total_retrieval_ms": 131666.08,
+      "total_gpu_inference_wall_s": 631.23,
+      "total_gpu_board_energy_j": 41129.22,
+      "energy_method": "PYNVML_50MS_TRAPEZOIDAL",
+      "gpu_inference_cost_usd": 0.0922
+    },
+    "gen1_reuse_in_confirmatory_run": {
+      "samples": 0,
+      "note": "Profile A evaluated fresh single-pass production DEL + GEN0_RETRIEVAL; GEN1 Cold/Mature (35 snapshots) preserved separately."
+    }
+  },
+  "storage_accounting": {
+    "cumulative_canonical_source_bytes": 1990933706,
+    "cumulative_temporary_storage_bytes": 61259575534,
+    "cumulative_temporary_storage_gib": 57.052,
+    "peak_simultaneous_disk_utilization_bytes": 6424778466,
+    "peak_simultaneous_disk_utilization_gib": 5.984,
+    "distinction_note": "Cumulative temporary storage sums 715 isolated ephemeral vaults created and deleted sequentially across 4 workers; peak simultaneous disk utilization measures the maximum concurrent bytes on disk at any 250ms sample."
+  },
+  "azure_expenditure_compliance": {
+    "schema": "EDT_BENCH_023_DEL_06_EXPENDITURE_V1",
+    "vm_name": "cloud-t4-vm",
+    "resource_group": "CLOUD_T4_RG",
+    "vm_size": "Standard_NC4as_T4_v3",
+    "hourly_rate_usd": 0.526,
+    "start_utc": "2026-12-15T20:15:27Z",
+    "end_utc": "2026-12-15T20:33:47Z",
+    "elapsed_s": 1100,
+    "incremental_vm_cost_usd": 0.1607,
+    "incremental_watchdog_cap_usd": 0.35,
+    "within_incremental_cap": true,
+    "prior_cumulative_usd": 2.6602,
+    "new_cumulative_usd": 2.8209,
+    "ceiling_usd": 5.0,
+    "remaining_allocation_usd": 2.1791,
+    "final_power_state": "VM deallocated",
+    "final_public_ips": ""
+  }
+}

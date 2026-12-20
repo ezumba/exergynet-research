@@ -1,0 +1,331 @@
+{
+  "benchmark_id": "EDT-BENCH-020",
+  "component": "ORDER_6_COGNITIVE_DOCUMENT_LIFECYCLE",
+  "timestamp_utc": "2026-12-12T17:20:11Z",
+  "corpus_100sec": {
+    "doc_id": "doc_cog_100",
+    "sections": 100,
+    "plain_text_chars": 85669,
+    "estimated_tokens": 21418,
+    "version_root_v1": "0909917b62662243fc882d88b9ca3a6f6cb972aa538b98b5af7ba3a1cd2a3c02",
+    "version_root_v2": "3ae9c39ba505c49ff3ff8c2cb2f1b5ac638a5224ed0ec28df2686e7f7f42d7c5"
+  },
+  "arms_summary_30q": {
+    "arm_a_full_context": {
+      "calls": 30,
+      "input_tokens": 642972,
+      "output_tokens": 490,
+      "correct": 30,
+      "attr_correct": 30,
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.025,
+        "p50_ms": 0.047,
+        "mean_ms": 0.054,
+        "p95_ms": 0.093,
+        "max_ms": 0.16
+      }
+    },
+    "arm_b1_bm25_top5": {
+      "index_build_ms": 1.808,
+      "calls": 30,
+      "input_tokens": 31274,
+      "output_tokens": 490,
+      "correct": 30,
+      "attr_correct": 30,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.056,
+        "p50_ms": 0.086,
+        "mean_ms": 0.214,
+        "p95_ms": 0.308,
+        "max_ms": 3.639
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.065,
+        "p50_ms": 0.097,
+        "mean_ms": 0.226,
+        "p95_ms": 0.333,
+        "max_ms": 3.688
+      }
+    },
+    "arm_b2_tfidf_top5": {
+      "index_build_ms": 2.535,
+      "calls": 30,
+      "input_tokens": 31373,
+      "output_tokens": 490,
+      "correct": 30,
+      "attr_correct": 30,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.061,
+        "p50_ms": 0.082,
+        "mean_ms": 0.105,
+        "p95_ms": 0.305,
+        "max_ms": 0.442
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.069,
+        "p50_ms": 0.093,
+        "mean_ms": 0.116,
+        "p95_ms": 0.329,
+        "max_ms": 0.458
+      }
+    },
+    "arm_c_xdf_gen0_top3": {
+      "calls": 30,
+      "input_tokens": 14620,
+      "output_tokens": 477,
+      "correct": 29,
+      "attr_correct": 29,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.335,
+        "p50_ms": 0.424,
+        "mean_ms": 0.49,
+        "p95_ms": 1.03,
+        "max_ms": 1.398
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.345,
+        "p50_ms": 0.435,
+        "mean_ms": 0.5,
+        "p95_ms": 1.044,
+        "max_ms": 1.407
+      }
+    },
+    "arm_c2_xdf_gen0_top5_matched_k": {
+      "calls": 30,
+      "input_tokens": 18728,
+      "output_tokens": 477,
+      "correct": 29,
+      "attr_correct": 29,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.296,
+        "p50_ms": 0.395,
+        "mean_ms": 0.543,
+        "p95_ms": 1.842,
+        "max_ms": 2.663
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.304,
+        "p50_ms": 0.405,
+        "mean_ms": 0.552,
+        "p95_ms": 1.85,
+        "max_ms": 2.678
+      }
+    },
+    "arm_d_xdf_gen1_cold": {
+      "calls": 30,
+      "input_tokens": 14620,
+      "output_tokens": 477,
+      "correct": 29,
+      "attr_correct": 29,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.236,
+        "p50_ms": 0.305,
+        "mean_ms": 0.358,
+        "p95_ms": 0.624,
+        "max_ms": 0.659
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 1.275,
+        "p50_ms": 1.587,
+        "mean_ms": 3.292,
+        "p95_ms": 20.959,
+        "max_ms": 27.579
+      }
+    },
+    "arm_e_xdf_gen1_mature_seq": {
+      "calls": 20,
+      "reuses": 10,
+      "input_tokens": 9944,
+      "output_tokens": 317,
+      "correct": 29,
+      "attr_correct": 29,
+      "ret_dist": {
+        "n": 30,
+        "min_ms": 0.336,
+        "p50_ms": 0.41,
+        "mean_ms": 0.556,
+        "p95_ms": 1.476,
+        "max_ms": 1.485
+      },
+      "e2e_dist": {
+        "n": 30,
+        "min_ms": 0.49,
+        "p50_ms": 1.607,
+        "mean_ms": 1.662,
+        "p95_ms": 4.051,
+        "max_ms": 6.155
+      }
+    },
+    "arm_e_pure_warm_reuse_10q": {
+      "model_calls": 0,
+      "input_tokens": 0,
+      "correct": 10,
+      "zero_model_calls_observed": true,
+      "nonzero_local_verification_ms": {
+        "n": 10,
+        "min_ms": 0.1,
+        "p50_ms": 0.104,
+        "mean_ms": 0.114,
+        "p95_ms": 0.18,
+        "max_ms": 0.18
+      }
+    }
+  },
+  "lifecycle_and_adversarial": {
+    "process_restart_persistence": {
+      "passed": true,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "model_invoked": false,
+      "local_verify_ms": 0.112
+    },
+    "concurrent_authorized_users": {
+      "total": 16,
+      "passed_count": 16,
+      "passed": true
+    },
+    "unverified_state_rejection": {
+      "first_decision": "UNVERIFIED_INFERENCE_OUTPUT",
+      "second_model_invoked": true,
+      "passed": true
+    },
+    "contradictory_revision_invalidation": {
+      "v1_root": "0909917b62662243fc882d88b9ca3a6f6cb972aa538b98b5af7ba3a1cd2a3c02",
+      "v2_root": "3ae9c39ba505c49ff3ff8c2cb2f1b5ac638a5224ed0ec28df2686e7f7f42d7c5",
+      "v2_decision": "ADMIT_VERIFIED_COGNITION",
+      "v2_model_invoked": true,
+      "v2_answer": "LBL-086 revised cap is $5,000,000 USD per incident",
+      "stale_state_rejected": true
+    },
+    "revoked_access_enforcement": {
+      "passed": true
+    },
+    "cross_document_isolation": {
+      "doc2_model_invoked": true,
+      "no_doc1_lease_leak": true
+    },
+    "cross_tenant_isolation": {
+      "passed": true
+    }
+  },
+  "live_vanguard_pro_probes": {
+    "full_100sec_context_firewall": {
+      "returncode": 1,
+      "wall_ms": 17000.42,
+      "architecture": "gen0",
+      "session_id": null,
+      "response": "",
+      "usage": {},
+      "monetary": {},
+      "stderr_summary": " xLMP context firewall blocked outbound request before HTTP transmission (stage=local_context_firewall, outboundHttpAttempted=false, policy=standard, taskProfile=recon, estimated=25866 > ceiling=8192; breakdown: immutableSys=258, protocol=36, optionalSys=0, framing=12, toolSchemas=197 [2/47], workflow=234, vmn=0, activeTurn=23897, safetyMargin=1232). (traceId: 43f2d238-c16d-4036-b309-0782d56b46dd)"
+    },
+    "conventional_bm25_top5_gen0": {
+      "returncode": 0,
+      "wall_ms": 21055.41,
+      "architecture": "gen0",
+      "session_id": "sess_91606f8b-69fc-42ac-8c43-f22a8a3bce4c",
+      "response": "The per-incident liability cap under indemnity endorsement LBL-086 is $2,500,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 3999,
+        "outputTokens": 30,
+        "totalTokens": 4029,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 16476000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0165 (managed)",
+        "currentTurnCostNanoUsd": 16476000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 16476000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "stderr_summary": ""
+    },
+    "xdf_xlmp_section_context_gen0": {
+      "returncode": 0,
+      "wall_ms": 20579.18,
+      "architecture": "gen0",
+      "session_id": "sess_592be428-2777-4164-9421-60470735bec5",
+      "response": "The per-incident liability cap under indemnity endorsement LBL-086 is $5,000,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 3442,
+        "outputTokens": 30,
+        "totalTokens": 3472,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 14248000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0142 (managed)",
+        "currentTurnCostNanoUsd": 14248000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 14248000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "stderr_summary": ""
+    },
+    "xdf_xlmp_section_context_gen1": {
+      "returncode": 0,
+      "wall_ms": 19743.45,
+      "architecture": "gen1",
+      "session_id": "sess_ab1aef4c-c5b4-4023-937f-bee285191c90",
+      "response": "The per-incident liability cap under indemnity endorsement LBL-086 is $5,000,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 3442,
+        "outputTokens": 30,
+        "totalTokens": 3472,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 14248000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0142 (managed)",
+        "currentTurnCostNanoUsd": 14248000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 14248000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "stderr_summary": ""
+    }
+  },
+  "live_promo_spend_usd": 0.044972,
+  "live_customer_cash_usd": 0.0
+}

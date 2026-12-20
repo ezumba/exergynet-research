@@ -3,7 +3,7 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-20",
   "publication_standard": {
     "standard_id": "EDT-PUB-STD-001",
     "version": "1.2",
@@ -13,6 +13,62 @@
     "spec_path": "standards/EDT-PUB-STD-001/README.md"
   },
   "publications": [
+    {
+      "id": "EDT-BENCH-023",
+      "title": "Matched SGF vs. ExergyNet (xLMP GEN0 & DEL) Competitive Qualification on RULER (4K-4M)",
+      "type": "scientific_benchmark_dataset",
+      "date": "2026-12-20",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25440973",
+      "concept_doi": "10.5281/zenodo.25440972",
+      "doi_url": "https://doi.org/10.5281/zenodo.25440973",
+      "zenodo_url": "https://zenodo.org/records/25440973",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-023/",
+      "github_path": "benchmarks/EDT-BENCH-023/EDT_BENCH_023_PUBLIC_MANUSCRIPT.md",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "EDT-BENCH-017",
+      "title": "ExergyNet XDF Core Qualification: Portable Cryptographic Containers and Bounded Context Delivery (33-Page Agreement)",
+      "type": "scientific_benchmark_dataset",
+      "date": "2026-12-20",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25440975",
+      "concept_doi": "10.5281/zenodo.25440974",
+      "doi_url": "https://doi.org/10.5281/zenodo.25440975",
+      "zenodo_url": "https://zenodo.org/records/25440975",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-017/",
+      "github_path": "benchmarks/EDT-BENCH-017/EDT_BENCH_017_PUBLIC_MANUSCRIPT.md",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "EDT-BENCH-018",
+      "title": "ExergyNet XDF Extended Multi-Document Qualification (500-Page Corpus, Heterogeneous Classes, and Latency Distributions)",
+      "type": "scientific_benchmark_dataset",
+      "date": "2026-12-20",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25440977",
+      "concept_doi": "10.5281/zenodo.25440976",
+      "doi_url": "https://doi.org/10.5281/zenodo.25440977",
+      "zenodo_url": "https://zenodo.org/records/25440977",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-018/",
+      "github_path": "benchmarks/EDT-BENCH-018/EDT_BENCH_018_PUBLIC_MANUSCRIPT.md",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "EDT-BENCH-020",
+      "title": "ExergyNet XDF Consolidated Scaling (1-10,000 Pages), Cognitive Lifecycle, and Interoperability Qualification",
+      "type": "scientific_benchmark_dataset",
+      "date": "2026-12-20",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25440979",
+      "concept_doi": "10.5281/zenodo.25440978",
+      "doi_url": "https://doi.org/10.5281/zenodo.25440979",
+      "zenodo_url": "https://zenodo.org/records/25440979",
+      "exergynet_url": "https://exergynet.org/benchmarks/edt-bench-020/",
+      "github_path": "benchmarks/EDT-BENCH-020/EDT_BENCH_020_PUBLIC_MANUSCRIPT.md",
+      "status": "PUBLISHED"
+    },
     {
       "id": "EDT-BENCH-008-SGE",
       "parent_benchmark_id": "EDT-BENCH-008",

@@ -1,0 +1,206 @@
+{
+  "benchmark_id": "EDT-BENCH-018",
+  "timestamp_utc": "2026-12-12T12:28:54Z",
+  "corpus_500p": {
+    "sections": 500,
+    "plain_text_chars": 1913937,
+    "estimated_full_tokens": 478485,
+    "chunks_1800_count": 501,
+    "reportlab_pdf_pages": 500,
+    "reportlab_pdf_bytes": 739391,
+    "reportlab_pdf_ms": 717.26
+  },
+  "export_distributions_500p_5runs": {
+    "markdown": {
+      "n": 5,
+      "min_ms": 20.022,
+      "p50_ms": 25.149,
+      "mean_ms": 33.615,
+      "p95_ms": 57.608,
+      "max_ms": 57.608,
+      "size_bytes": 1916828
+    },
+    "html": {
+      "n": 5,
+      "min_ms": 21.205,
+      "p50_ms": 22.6,
+      "mean_ms": 23.367,
+      "p95_ms": 25.578,
+      "max_ms": 25.578,
+      "size_bytes": 2000141
+    },
+    "docx": {
+      "n": 5,
+      "min_ms": 408.847,
+      "p50_ms": 458.202,
+      "mean_ms": 460.228,
+      "p95_ms": 507.147,
+      "max_ms": 507.147,
+      "size_bytes": 74066
+    },
+    "exdf": {
+      "n": 5,
+      "min_ms": 36.906,
+      "p50_ms": 40.315,
+      "mean_ms": 39.614,
+      "p95_ms": 42.081,
+      "max_ms": 42.081,
+      "size_bytes": 83641
+    },
+    "exdfref": {
+      "n": 5,
+      "min_ms": 18.214,
+      "p50_ms": 19.844,
+      "mean_ms": 22.636,
+      "p95_ms": 35.323,
+      "max_ms": 35.323,
+      "size_bytes": 1453
+    }
+  },
+  "special_document_classes": {
+    "scanned_pdf": {
+      "pages": 2,
+      "scanned_suspect_pages": [
+        1,
+        2
+      ],
+      "original_preserved": true
+    },
+    "image_heavy_10_pngs": {
+      "raw_blobs_bytes": 251547,
+      "exdf_bytes": 255482,
+      "docx_bytes": 288836,
+      "pdf_bytes": 266880
+    },
+    "multilingual": {
+      "ja_top_hit": "sec_ja",
+      "fr_top_hit": "sec_fr"
+    }
+  },
+  "matched_24q_500p_harness": {
+    "arm_a_conventional_full_doc_capped_128k": {
+      "model_calls": 24,
+      "prompt_tokens": 3072000,
+      "correct": 24
+    },
+    "arm_b1_conventional_bm25_top5": {
+      "model_calls": 24,
+      "prompt_tokens": 112904,
+      "correct": 24,
+      "retrieval_latency": {
+        "n": 24,
+        "min_ms": 33.749,
+        "p50_ms": 41.426,
+        "mean_ms": 40.565,
+        "p95_ms": 47.673,
+        "max_ms": 49.28
+      }
+    },
+    "arm_b2_conventional_tfidf_cosine_top5": {
+      "model_calls": 24,
+      "prompt_tokens": 112180,
+      "correct": 24,
+      "retrieval_latency": {
+        "n": 24,
+        "min_ms": 43.764,
+        "p50_ms": 48.945,
+        "mean_ms": 49.971,
+        "p95_ms": 57.31,
+        "max_ms": 74.828
+      }
+    },
+    "arm_c_xdf_xlmp_gen0_top3": {
+      "model_calls": 24,
+      "prompt_tokens": 68816,
+      "correct": 24,
+      "retrieval_latency": {
+        "n": 24,
+        "min_ms": 1.669,
+        "p50_ms": 2.359,
+        "mean_ms": 3.699,
+        "p95_ms": 3.275,
+        "max_ms": 34.273
+      }
+    },
+    "arm_d_xdf_xlmp_gen1": {
+      "model_calls": 12,
+      "verified_reuses": 12,
+      "prompt_tokens": 34408,
+      "correct": 24,
+      "total_latency": {
+        "n": 24,
+        "min_ms": 2.932,
+        "p50_ms": 5.003,
+        "mean_ms": 6.575,
+        "p95_ms": 11.769,
+        "max_ms": 18.038
+      },
+      "provider_substitution_reuse": "VERIFIED_LEASE_REUSE",
+      "version_invalidation_decision": "ADMIT_VERIFIED_COGNITION",
+      "version_invalidation_answer": "$18,000,000 USD revised escrow",
+      "cross_tenant_blocked": true
+    }
+  },
+  "live_vanguard_pro_500p_probes": {
+    "conventional_bm25_top5": {
+      "returncode": 0,
+      "wall_ms": 22574.71,
+      "session_id": "sess_8b98d7fe-b02c-4355-939b-46fca29a5698",
+      "response": "The supplemental escrow amount for LBL-496 is $12,400,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 6431,
+        "outputTokens": 27,
+        "totalTokens": 6458,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 26156000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0262 (managed)",
+        "currentTurnCostNanoUsd": 26156000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 26156000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      }
+    },
+    "xdf_xlmp_section_context": {
+      "returncode": 0,
+      "wall_ms": 21467.97,
+      "session_id": "sess_9a55fa32-8874-43f7-af98-8fa0f765e93d",
+      "response": "The supplemental escrow amount for LBL-496 is $12,400,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 4556,
+        "outputTokens": 27,
+        "totalTokens": 4583,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 18656000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0187 (managed)",
+        "currentTurnCostNanoUsd": 18656000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 18656000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      }
+    }
+  }
+}

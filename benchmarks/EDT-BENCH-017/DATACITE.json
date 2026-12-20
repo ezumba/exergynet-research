@@ -1,0 +1,106 @@
+{
+  "data": {
+    "type": "dois",
+    "attributes": {
+      "doi": "10.5281/zenodo.25440975",
+      "prefix": "10.5281",
+      "suffix": "zenodo.25440975",
+      "identifiers": [
+        {
+          "identifier": "EDT-BENCH-017",
+          "identifierType": "EDT_BENCHMARK_ID"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Ezumba, Seven",
+          "nameType": "Personal",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://orcid.org/0009-0008-4212-1739",
+              "nameIdentifierScheme": "ORCID",
+              "schemeUri": "https://orcid.org"
+            }
+          ]
+        },
+        {
+          "name": "EDT INC",
+          "nameType": "Organizational",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "ExergyNet XDF Core Qualification: Portable Cryptographic Containers and Bounded Context Delivery (33-Page Agreement)"
+        }
+      ],
+      "publisher": "ExergyNet Research",
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "ExergyNet"
+        },
+        {
+          "subject": "XDF"
+        },
+        {
+          "subject": "EXDF"
+        },
+        {
+          "subject": "cryptographic documents"
+        },
+        {
+          "subject": "bounded context"
+        },
+        {
+          "subject": "GEN1"
+        },
+        {
+          "subject": "EDT-BENCH-017"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "dateType": "Issued"
+        }
+      ],
+      "language": "en",
+      "types": {
+        "resourceTypeGeneral": "Dataset",
+        "resourceType": "benchmark_dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relatedIdentifier": "10.5281/zenodo.25173745",
+          "relatedIdentifierType": "DOI",
+          "relationType": "References",
+          "resourceTypeGeneral": "Standard"
+        }
+      ],
+      "version": "1.0.0",
+      "descriptions": [
+        {
+          "description": "We report standalone empirical qualification results for EDT-BENCH-017 evaluating the Exergy Document Format (XDF) across portable cryptographic containers, bidirectional format interoperability, security verification, and bounded cognitive context delivery on a 33-page, 50-section engineering agreement (69,855 characters, 17,464 estimated tokens).\n\nPortable .exdf packaging reduced container size by 7.17x versus plain text (9,738 bytes in 2.65 ms) while binding canonical version roots across exports and passing 9/9 unit and security checks (11/11 tamper vectors). In a matched 10-query harness, XDF reduced prompt tokens by 97.04% (GEN0) and 98.19% (GEN1, 40.0% fewer model calls) with zero stale reuse upon section modification. In live Vanguard Pro probes, unchunked 50-section ingestion exceeded the 8,192-token firewall (21,255 tokens), whereas on a matched 15-section subset XDF reduced input tokens by 76.91% (1,402 vs 6,072) and exact nanoUSD cost by 75.9103% (USD 0.005928 vs USD 0.024608).\n\nAudited amendments and bounds are preserved: Markdown re-import yielded 52 sections, HTML/PDF re-imports are structurally lossy, DOCX render timestamps alter re-export digests, local 10-query accuracy used deterministic extraction, and physical energy telemetry was not observable (ENERGY_NOT_OBSERVABLE).",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "CC-BY-4.0",
+          "rightsIdentifier": "CC-BY-4.0"
+        }
+      ]
+    }
+  }
+}

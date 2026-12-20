@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this publication or artifact, please cite it using the metadata below."
+title: "ExergyNet XDF Consolidated Scaling (1-10,000 Pages), Cognitive Lifecycle, and Interoperability Qualification"
+authors:
+  - family-names: "Ezumba"
+    given-names: "Seven"
+    orcid: "https://orcid.org/0009-0008-4212-1739"
+  - name: "EDT INC"
+version: "1.0.0"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25440979"
+license: "CC-BY-4.0"
+url: "https://exergynet.org/benchmarks/edt-bench-020/"

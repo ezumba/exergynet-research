@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "ExergyNet XDF Core Qualification: Portable Cryptographic Containers and Bounded Context Delivery (33-Page Agreement)",
+  "description": "We report standalone empirical qualification results for EDT-BENCH-017 evaluating the Exergy Document Format (XDF) across portable cryptographic containers, bidirectional format interoperability, security verification, and bounded cognitive context delivery on a 33-page, 50-section engineering agreement (69,855 characters, 17,464 estimated tokens).\n\nPortable .exdf packaging reduced container size by 7.17x versus plain text (9,738 bytes in 2.65 ms) while binding canonical version roots across exports and passing 9/9 unit and security checks (11/11 tamper vectors). In a matched 10-query harness, XDF reduced prompt tokens by 97.04% (GEN0) and 98.19% (GEN1, 40.0% fewer model calls) with zero stale reuse upon section modification. In live Vanguard Pro probes, unchunked 50-section ingestion exceeded the 8,192-token firewall (21,255 tokens), whereas on a matched 15-section subset XDF reduced input tokens by 76.91% (1,402 vs 6,072) and exact nanoUSD cost by 75.9103% (USD 0.005928 vs USD 0.024608).\n\nAudited amendments and bounds are preserved: Markdown re-import yielded 52 sections, HTML/PDF re-imports are structurally lossy, DOCX render timestamps alter re-export digests, local 10-query accuracy used deterministic extraction, and physical energy telemetry was not observable (ENERGY_NOT_OBSERVABLE).",
+  "datePublished": "2026-12-20",
+  "version": "1.0.0",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Ezumba, Seven",
+      "sameAs": "https://orcid.org/0009-0008-4212-1739",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "EDT INC",
+      "url": "https://exergynet.org"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "ExergyNet Research",
+    "url": "https://exergynet.org"
+  },
+  "keywords": [
+    "ExergyNet",
+    "XDF",
+    "EXDF",
+    "cryptographic documents",
+    "bounded context",
+    "GEN1",
+    "EDT-BENCH-017"
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25440975",
+  "sameAs": "https://doi.org/10.5281/zenodo.25440975",
+  "url": "https://exergynet.org/benchmarks/edt-bench-017/",
+  "license": "CC-BY-4.0"
+}

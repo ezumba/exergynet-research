@@ -1,0 +1,1597 @@
+[
+  {
+    "qid": "q01_init",
+    "category": "initial",
+    "query": "What pressure opens cryogenic relief valve CRV-007?",
+    "gold_sections": [
+      "sec_007"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21430
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 987,
+      "ret_ms": 0.131
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1069,
+      "ret_ms": 0.129
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 629,
+      "ret_ms": 1.03,
+      "e2e_ms": 1.044
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1037,
+      "ret_ms": 0.709,
+      "e2e_ms": 0.72
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 629,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.076
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 629,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.949
+    }
+  },
+  {
+    "qid": "q02_init",
+    "category": "initial",
+    "query": "What is the max radial shaft runout of turbopump bearing TBR-019?",
+    "gold_sections": [
+      "sec_019"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21434
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1075,
+      "ret_ms": 0.092
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1075,
+      "ret_ms": 0.096
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "ret_ms": 0.503,
+      "e2e_ms": 0.512
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "ret_ms": 0.4,
+      "e2e_ms": 0.408
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 20.959
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 4.051
+    }
+  },
+  {
+    "qid": "q03_init",
+    "category": "initial",
+    "query": "What radiative heat flux limit applies to foil shield SHD-028?",
+    "gold_sections": [
+      "sec_028"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1073,
+      "ret_ms": 0.095
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1073,
+      "ret_ms": 0.442
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "ret_ms": 0.866,
+      "e2e_ms": 0.879
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1039,
+      "ret_ms": 0.951,
+      "e2e_ms": 0.963
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 27.579
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.725
+    }
+  },
+  {
+    "qid": "q04_init",
+    "category": "initial",
+    "query": "How fast does safety watchdog WDG-034 trip emergency closure?",
+    "gold_sections": [
+      "sec_034"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.11
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.094
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.484,
+      "e2e_ms": 0.493
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.472,
+      "e2e_ms": 0.482
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.798
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.449
+    }
+  },
+  {
+    "qid": "q05_init",
+    "category": "initial",
+    "query": "What bitrate does optical bus BUS-042 operate at?",
+    "gold_sections": [
+      "sec_042"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21430
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 990,
+      "ret_ms": 0.103
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 990,
+      "ret_ms": 0.097
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 626,
+      "ret_ms": 0.496,
+      "e2e_ms": 0.506
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1040,
+      "ret_ms": 0.457,
+      "e2e_ms": 0.468
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 626,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.672
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 626,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.589
+    }
+  },
+  {
+    "qid": "q06_init",
+    "category": "initial",
+    "query": "Which filler alloy is specified for girth weld WLD-053?",
+    "gold_sections": [
+      "sec_053"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21431
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1071,
+      "ret_ms": 3.639
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.104
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.491,
+      "e2e_ms": 0.501
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.328,
+      "e2e_ms": 0.337
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.17
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.447
+    }
+  },
+  {
+    "qid": "q07_init",
+    "category": "initial",
+    "query": "How long does emergency battery bank BAT-061 sustain instrumentation?",
+    "gold_sections": [
+      "sec_061"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21435
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1054,
+      "ret_ms": 0.086
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1054,
+      "ret_ms": 0.076
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "ret_ms": 0.368,
+      "e2e_ms": 0.378
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "ret_ms": 0.322,
+      "e2e_ms": 0.331
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.392
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.477
+    }
+  },
+  {
+    "qid": "q08_init",
+    "category": "initial",
+    "query": "How much resonance attenuation does acoustic dampener ACP-075 provide?",
+    "gold_sections": [
+      "sec_075"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21435
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1074,
+      "ret_ms": 0.076
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1074,
+      "ret_ms": 0.061
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "ret_ms": 0.437,
+      "e2e_ms": 0.448
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "ret_ms": 0.339,
+      "e2e_ms": 0.348
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.572
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.631
+    }
+  },
+  {
+    "qid": "q09_init",
+    "category": "initial",
+    "query": "What is the per-incident liability cap under indemnity endorsement LBL-086?",
+    "gold_sections": [
+      "sec_086"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21436
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1037,
+      "ret_ms": 0.067
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1019,
+      "ret_ms": 0.078
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 637,
+      "ret_ms": 0.402,
+      "e2e_ms": 0.414
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 843,
+      "ret_ms": 0.415,
+      "e2e_ms": 0.427
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 637,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.587
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 637,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.701
+    }
+  },
+  {
+    "qid": "q10_init",
+    "category": "initial",
+    "query": "How many years must signed manifests under ARC-094 be retained?",
+    "gold_sections": [
+      "sec_094"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.09
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.079
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.416,
+      "e2e_ms": 0.427
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.361,
+      "e2e_ms": 0.371
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.329
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.788
+    }
+  },
+  {
+    "qid": "q11_rep",
+    "category": "repeated",
+    "query": "What pressure opens cryogenic relief valve CRV-007?",
+    "gold_sections": [
+      "sec_007"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21430
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 987,
+      "ret_ms": 0.129
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1069,
+      "ret_ms": 0.08
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 629,
+      "ret_ms": 0.501,
+      "e2e_ms": 0.51
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1037,
+      "ret_ms": 0.574,
+      "e2e_ms": 0.584
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 629,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.808
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.786
+    }
+  },
+  {
+    "qid": "q12_rep",
+    "category": "repeated",
+    "query": "What is the max radial shaft runout of turbopump bearing TBR-019?",
+    "gold_sections": [
+      "sec_019"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21434
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1075,
+      "ret_ms": 0.095
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1075,
+      "ret_ms": 0.085
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "ret_ms": 0.508,
+      "e2e_ms": 0.526
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "ret_ms": 0.434,
+      "e2e_ms": 0.442
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 224,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 4.011
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.61
+    }
+  },
+  {
+    "qid": "q13_rep",
+    "category": "repeated",
+    "query": "What radiative heat flux limit applies to foil shield SHD-028?",
+    "gold_sections": [
+      "sec_028"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1073,
+      "ret_ms": 0.079
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1073,
+      "ret_ms": 0.092
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "ret_ms": 0.536,
+      "e2e_ms": 0.546
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1039,
+      "ret_ms": 2.663,
+      "e2e_ms": 2.678
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.652
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.796
+    }
+  },
+  {
+    "qid": "q14_rep",
+    "category": "repeated",
+    "query": "How fast does safety watchdog WDG-034 trip emergency closure?",
+    "gold_sections": [
+      "sec_034"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.105
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.108
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.395,
+      "e2e_ms": 0.405
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.329,
+      "e2e_ms": 0.338
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.12
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.54
+    }
+  },
+  {
+    "qid": "q15_rep",
+    "category": "repeated",
+    "query": "What bitrate does optical bus BUS-042 operate at?",
+    "gold_sections": [
+      "sec_042"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21430
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 990,
+      "ret_ms": 0.107
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 990,
+      "ret_ms": 0.097
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 626,
+      "ret_ms": 0.441,
+      "e2e_ms": 0.452
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1040,
+      "ret_ms": 0.395,
+      "e2e_ms": 0.405
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 626,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.428
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.541
+    }
+  },
+  {
+    "qid": "q16_rep",
+    "category": "repeated",
+    "query": "Which filler alloy is specified for girth weld WLD-053?",
+    "gold_sections": [
+      "sec_053"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21431
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1071,
+      "ret_ms": 0.086
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.088
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.362,
+      "e2e_ms": 0.372
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.311,
+      "e2e_ms": 0.319
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.545
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.515
+    }
+  },
+  {
+    "qid": "q17_rep",
+    "category": "repeated",
+    "query": "How long does emergency battery bank BAT-061 sustain instrumentation?",
+    "gold_sections": [
+      "sec_061"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21435
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1054,
+      "ret_ms": 0.069
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1054,
+      "ret_ms": 0.066
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "ret_ms": 0.368,
+      "e2e_ms": 0.378
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "ret_ms": 0.352,
+      "e2e_ms": 0.361
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 428,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.756
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.503
+    }
+  },
+  {
+    "qid": "q18_rep",
+    "category": "repeated",
+    "query": "How much resonance attenuation does acoustic dampener ACP-075 provide?",
+    "gold_sections": [
+      "sec_075"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21435
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1074,
+      "ret_ms": 0.084
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1074,
+      "ret_ms": 0.065
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "ret_ms": 0.335,
+      "e2e_ms": 0.345
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "ret_ms": 0.324,
+      "e2e_ms": 0.333
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 223,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.275
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.49
+    }
+  },
+  {
+    "qid": "q19_rep",
+    "category": "repeated",
+    "query": "What is the per-incident liability cap under indemnity endorsement LBL-086?",
+    "gold_sections": [
+      "sec_086"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21436
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1037,
+      "ret_ms": 0.066
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1019,
+      "ret_ms": 0.082
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 637,
+      "ret_ms": 0.424,
+      "e2e_ms": 0.435
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 843,
+      "ret_ms": 0.4,
+      "e2e_ms": 0.411
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 637,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.642
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 1.607
+    }
+  },
+  {
+    "qid": "q20_rep",
+    "category": "repeated",
+    "query": "How many years must signed manifests under ARC-094 be retained?",
+    "gold_sections": [
+      "sec_094"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.098
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.082
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.431,
+      "e2e_ms": 0.443
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.364,
+      "e2e_ms": 0.375
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.382
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 0,
+      "model_invoked": false,
+      "decision": "VERIFIED_LEASE_REUSE",
+      "e2e_ms": 0.508
+    }
+  },
+  {
+    "qid": "q21_para",
+    "category": "paraphrased",
+    "query": "At what MPa setting does CRV-007 open?",
+    "gold_sections": [
+      "sec_007"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21427
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 985,
+      "ret_ms": 0.056
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 985,
+      "ret_ms": 0.074
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 623,
+      "ret_ms": 0.387,
+      "e2e_ms": 0.396
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1035,
+      "ret_ms": 0.443,
+      "e2e_ms": 0.454
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 623,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.021
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 623,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.047
+    }
+  },
+  {
+    "qid": "q22_para",
+    "category": "paraphrased",
+    "query": "Specify the trip latency for WDG-034 emergency closure.",
+    "gold_sections": [
+      "sec_034"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21431
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1050,
+      "ret_ms": 0.084
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1050,
+      "ret_ms": 0.088
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.358,
+      "e2e_ms": 0.367
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.296,
+      "e2e_ms": 0.304
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.121
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.741
+    }
+  },
+  {
+    "qid": "q23_para",
+    "category": "paraphrased",
+    "query": "State the runtime endurance of UPS bank BAT-061 at -20 C.",
+    "gold_sections": [
+      "sec_061"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21432
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 992,
+      "ret_ms": 0.105
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 992,
+      "ret_ms": 0.084
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 628,
+      "ret_ms": 0.441,
+      "e2e_ms": 0.452
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1042,
+      "ret_ms": 0.477,
+      "e2e_ms": 0.488
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 628,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.476
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 628,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.732
+    }
+  },
+  {
+    "qid": "q24_para",
+    "category": "paraphrased",
+    "query": "What is the incident indemnity limit in LBL-086?",
+    "gold_sections": [
+      "sec_086"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21430
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1069,
+      "ret_ms": 0.073
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1032,
+      "ret_ms": 0.074
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "ret_ms": 0.346,
+      "e2e_ms": 0.356
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "ret_ms": 0.299,
+      "e2e_ms": 0.308
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.348
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 631,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.631
+    }
+  },
+  {
+    "qid": "q25_para",
+    "category": "paraphrased",
+    "query": "What retention period is mandated by ARC-094?",
+    "gold_sections": [
+      "sec_094"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21429
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1047,
+      "ret_ms": 0.058
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1029,
+      "ret_ms": 0.073
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 630,
+      "ret_ms": 0.355,
+      "e2e_ms": 0.365
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 630,
+      "ret_ms": 0.32,
+      "e2e_ms": 0.33
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 630,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.38
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 630,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.444
+    }
+  },
+  {
+    "qid": "q26_multi",
+    "category": "multi_section",
+    "query": "Compare CRV-007 opening pressure and WDG-034 trip latency.",
+    "gold_sections": [
+      "sec_007",
+      "sec_034"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21432
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 989,
+      "ret_ms": 0.077
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1051,
+      "ret_ms": 0.079
+    },
+    "arm_c": {
+      "ok": false,
+      "attr_ok": false,
+      "tokens": 628,
+      "ret_ms": 0.473,
+      "e2e_ms": 0.48
+    },
+    "arm_c2_top5": {
+      "ok": false,
+      "attr_ok": false,
+      "tokens": 1038,
+      "ret_ms": 0.499,
+      "e2e_ms": 0.506
+    },
+    "arm_d_cold": {
+      "ok": false,
+      "attr_ok": false,
+      "tokens": 628,
+      "decision": "UNVERIFIED_INFERENCE_OUTPUT",
+      "e2e_ms": 1.362
+    },
+    "arm_e_mature": {
+      "ok": false,
+      "attr_ok": false,
+      "tokens": 628,
+      "model_invoked": true,
+      "decision": "UNVERIFIED_INFERENCE_OUTPUT",
+      "e2e_ms": 0.62
+    }
+  },
+  {
+    "qid": "q27_multi",
+    "category": "multi_section",
+    "query": "State TBR-019 max shaft runout and optical bus BUS-042 bitrate.",
+    "gold_sections": [
+      "sec_019",
+      "sec_042"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21433
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.094
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.081
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.386,
+      "e2e_ms": 0.393
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "ret_ms": 0.367,
+      "e2e_ms": 0.373
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.52
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 426,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.467
+    }
+  },
+  {
+    "qid": "q28_multi",
+    "category": "multi_section",
+    "query": "Give SHD-028 heat flux limit and BAT-061 battery duration.",
+    "gold_sections": [
+      "sec_028",
+      "sec_061"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21432
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.064
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.078
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.379,
+      "e2e_ms": 0.385
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.321,
+      "e2e_ms": 0.327
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.297
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.667
+    }
+  },
+  {
+    "qid": "q29_multi",
+    "category": "multi_section",
+    "query": "List WLD-053 weld filler alloy and ACP-075 dB attenuation.",
+    "gold_sections": [
+      "sec_053",
+      "sec_075"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21432
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.083
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1052,
+      "ret_ms": 0.124
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.387,
+      "e2e_ms": 0.394
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "ret_ms": 0.515,
+      "e2e_ms": 0.523
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 2.981
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 425,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 6.155
+    }
+  },
+  {
+    "qid": "q30_multi",
+    "category": "multi_section",
+    "query": "Combine LBL-086 indemnity cap and ARC-094 archive retention years.",
+    "gold_sections": [
+      "sec_086",
+      "sec_094"
+    ],
+    "arm_a": {
+      "ok": true,
+      "tokens": 21434
+    },
+    "arm_b1": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.308
+    },
+    "arm_b2": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 1053,
+      "ret_ms": 0.305
+    },
+    "arm_c": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 427,
+      "ret_ms": 1.398,
+      "e2e_ms": 1.407
+    },
+    "arm_c2_top5": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 427,
+      "ret_ms": 1.842,
+      "e2e_ms": 1.85
+    },
+    "arm_d_cold": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 427,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.501
+    },
+    "arm_e_mature": {
+      "ok": true,
+      "attr_ok": true,
+      "tokens": 427,
+      "model_invoked": true,
+      "decision": "ADMIT_VERIFIED_COGNITION",
+      "e2e_ms": 1.651
+    }
+  }
+]

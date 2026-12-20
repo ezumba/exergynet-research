@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_id": "EDT-BENCH-023",
+  "parent_anchor": "SEI-OMEGA-SGF-MARKET-VALIDATION",
+  "generated_utc": "2026-12-15T00:45:00Z",
+  "ruler_input_parity": {
+    "total_samples": 715,
+    "exact_sha256_matches": 259,
+    "exact_reference_matches": 397
+  },
+  "vmn_ingestion_and_retrieval_totals": {
+    "total_corpus_gb": 1.9911,
+    "total_ingest_s": 1576.15,
+    "object_persistence_s": 508.15,
+    "index_ingestion_s": 1018.39,
+    "total_retrieval_s": 107.35,
+    "total_persistent_storage_mb": 5891.3,
+    "sqlite_integrity_consistent": "715/715"
+  },
+  "arms": {
+    "sgf_reference_4k_4m": {
+      "samples": 715,
+      "macro_avg_pct": 85.34,
+      "eight_niah_pct": 99.26,
+      "fwe_pct": 75.15,
+      "cwe_pct": 64.18,
+      "total_prompt_tokens": 542967570,
+      "total_wall_s": 699555.5
+    },
+    "full_kv_t4_4k_128k": {
+      "samples_attempted": 348,
+      "samples_ok": 337,
+      "macro_avg_pct": 78.57,
+      "total_prompt_tokens": 9634923,
+      "total_wall_s": 14981.05,
+      "total_gpu_energy_j": 559623.5,
+      "energy_j_per_correct": 1948.324,
+      "gpu_cost_usd": 2.1889,
+      "cost_usd_per_correct": 0.007621
+    },
+    "gen0_xlmp_t4_4k_4m": {
+      "samples": 715,
+      "samples_ok": 715,
+      "macro_avg_pct": 80.14,
+      "eight_niah_pct": 100.0,
+      "fwe_pct": 95.15,
+      "cwe_pct": 5.27,
+      "total_prompt_tokens": 514366,
+      "token_reduction_vs_sgf": 1055.6,
+      "total_gpu_wall_s": 624.09,
+      "total_gpu_energy_j": 40016.07,
+      "energy_j_per_correct": 69.832,
+      "gpu_cost_usd": 0.0912,
+      "cost_usd_per_correct": 0.000159
+    },
+    "gen1_cold": {
+      "samples": 35,
+      "accuracy_pct": 93.71,
+      "median_e2e_ms": 2018.09,
+      "cost_usd": 0.122676,
+      "cost_usd_per_correct": 0.00374
+    },
+    "gen1_mature": {
+      "samples": 35,
+      "accuracy_pct": 93.71,
+      "median_e2e_ms": 14.56,
+      "model_calls": 0,
+      "cost_usd": 0.0,
+      "invalidation_pass_rate_pct": 100.0
+    }
+  },
+  "azure_expenditure_reconciliation": {
+    "cumulative_usd": 2.5613,
+    "budget_ceiling_usd": 5.0,
+    "within_budget": true,
+    "cloud_t4_vm_power_state": "VM deallocated"
+  }
+}

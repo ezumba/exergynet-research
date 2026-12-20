@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Matched SGF vs. ExergyNet (xLMP GEN0 & DEL) Competitive Qualification on RULER (4K-4M)",
+  "description": "We evaluate ExergyNet bounded external memory (xLMP GEN0) and deterministic native routing (DEL) against matched Tesla T4 Full-KV and published Semantic Gravity Fields (SGF) baselines across all 715 NVIDIA/RULER samples spanning 4,096 to 4,194,304 tokens using identical Gemma 4 E2B Q8_0 weights and greedy decoding.\n\nIn fresh end-to-end confirmatory execution across 715 samples, Native DEL plus xLMP achieved 93.71% macro accuracy (95% CI [92.31, 95.10]) versus 80.14% historical GEN0 and 85.34% vendor-reported SGF, resolving 165/165 deterministic tasks (cwe, fwe, vt) with zero model calls and 440/440 8-NIAH samples at 100.00% accuracy while reducing total prompt tokens by 243.3x versus SGF. On 337 completed within-hardware Tesla T4 samples (4K-128K), DEL plus xLMP scored 94.96% versus 85.23% Full-KV with 20.01x lower GPU energy.\n\nKey limitations are preserved: open-ended QA trailed SGF (qa_1 70.91% vs 81.82%; qa_2 47.27% vs 52.73%), 259/715 samples matched SGF input hashes byte-for-byte, SGF ran on an RTX 5070 Ti rather than a T4, and separate 35-snapshot GEN1 reuse results (93.71%, 14.56 ms) exclude open-ended RULER bypasses.",
+  "datePublished": "2026-12-20",
+  "version": "1.0.0",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Ezumba, Seven",
+      "sameAs": "https://orcid.org/0009-0008-4212-1739",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "EDT INC",
+      "url": "https://exergynet.org"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "ExergyNet Research",
+    "url": "https://exergynet.org"
+  },
+  "keywords": [
+    "ExergyNet",
+    "xLMP",
+    "RULER",
+    "long-context",
+    "deterministic routing",
+    "energy efficiency",
+    "EDT-BENCH-023"
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25440973",
+  "sameAs": "https://doi.org/10.5281/zenodo.25440973",
+  "url": "https://exergynet.org/benchmarks/edt-bench-023/",
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": "EDT-PUB-STD-001-v1.2",
+  "benchmark_id": "EDT-BENCH-020",
+  "title": "ExergyNet XDF Consolidated Scaling (1-10,000 Pages), Cognitive Lifecycle, and Interoperability Qualification",
+  "resource_type": {
+    "edt_object_class": "benchmark_dataset",
+    "zenodo_type": "dataset",
+    "zenodo_subtype": null,
+    "datacite_general": "Dataset",
+    "schema_org_type": "Dataset"
+  },
+  "publication_version": "1.0.0",
+  "qualification_status": "QUALIFIED_WITH_LIMITATIONS",
+  "publication_date": "2026-12-20",
+  "attribution": {
+    "creators": [
+      {
+        "name": "Ezumba, Seven",
+        "name_type": "Personal",
+        "affiliation": "ExergyNet Research, EDT INC, Indianapolis, IN, USA",
+        "orcid": "0009-0008-4212-1739",
+        "role": "ScientificAuthor"
+      },
+      {
+        "name": "EDT INC",
+        "name_type": "Organizational",
+        "affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+        "role": "InstitutionalCreator"
+      }
+    ],
+    "institutional_affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+    "publisher": "ExergyNet Research",
+    "research_brand": "ExergyNet Research",
+    "external_engagement_entity": "EDT INC",
+    "contact_email": "ai@exergynet.org"
+  },
+  "scientific_abstract": {
+    "paragraphs": [
+      "We report standalone empirical qualification results for EDT-BENCH-020 evaluating ExergyNet XDF across 15 document representations, dual-regime scaling from 1 to 10,000 actual PDF pages, a 30-query 5-arm cognitive lifecycle against pre-indexed BM25 and TF-IDF baselines, and external AI interoperability.",
+      "On a high-information-content 10,000-page corpus (22.38 MB canonical payload), portable .exdf packaging achieves a 2.86x size ratio (7,826,152 bytes, avoiding 21.80x boilerplate inflation) with 32.875 ms median section retrieval (p95 41.969 ms). Across a 30-query lifecycle on a 100-section manual (85,669 chars), XDF reduces model input tokens by 97.73% (GEN0) and 98.45% (GEN1 sequential) versus full-context ingestion (642,972 to 9,944 tokens; -68.20% vs pre-indexed BM25 Top-5) with 0 model calls on verified repeats. Universal PDF, DOCX, Markdown, and JSON wrappers pass external AI extraction (HTTP 200) while blocking confidential plaintext leakage.",
+      "Negative findings are preserved: XDF scored 29/30 (96.67%) vs 30/30 BM25/TF-IDF on q26_multi due to hyphenated-token query splitting, exhibited 0% paraphrase reuse, enforces MAX_TOTAL_BLOCKS=10,000 and 32 MiB JSON caps, and physical energy telemetry was ENERGY_NOT_OBSERVABLE."
+    ],
+    "html": "<p>We report standalone empirical qualification results for EDT-BENCH-020 evaluating ExergyNet XDF across 15 document representations, dual-regime scaling from 1 to 10,000 actual PDF pages, a 30-query 5-arm cognitive lifecycle against pre-indexed BM25 and TF-IDF baselines, and external AI interoperability.</p>\n\n<p>On a high-information-content 10,000-page corpus (22.38 MB canonical payload), portable .exdf packaging achieves a 2.86x size ratio (7,826,152 bytes, avoiding 21.80x boilerplate inflation) with 32.875 ms median section retrieval (p95 41.969 ms). Across a 30-query lifecycle on a 100-section manual (85,669 chars), XDF reduces model input tokens by 97.73% (GEN0) and 98.45% (GEN1 sequential) versus full-context ingestion (642,972 to 9,944 tokens; -68.20% vs pre-indexed BM25 Top-5) with 0 model calls on verified repeats. Universal PDF, DOCX, Markdown, and JSON wrappers pass external AI extraction (HTTP 200) while blocking confidential plaintext leakage.</p>\n\n<p>Negative findings are preserved: XDF scored 29/30 (96.67%) vs 30/30 BM25/TF-IDF on q26_multi due to hyphenated-token query splitting, exhibited 0% paraphrase reuse, enforces MAX_TOTAL_BLOCKS=10,000 and 32 MiB JSON caps, and physical energy telemetry was ENERGY_NOT_OBSERVABLE.</p>",
+    "plain_text": "We report standalone empirical qualification results for EDT-BENCH-020 evaluating ExergyNet XDF across 15 document representations, dual-regime scaling from 1 to 10,000 actual PDF pages, a 30-query 5-arm cognitive lifecycle against pre-indexed BM25 and TF-IDF baselines, and external AI interoperability.\n\nOn a high-information-content 10,000-page corpus (22.38 MB canonical payload), portable .exdf packaging achieves a 2.86x size ratio (7,826,152 bytes, avoiding 21.80x boilerplate inflation) with 32.875 ms median section retrieval (p95 41.969 ms). Across a 30-query lifecycle on a 100-section manual (85,669 chars), XDF reduces model input tokens by 97.73% (GEN0) and 98.45% (GEN1 sequential) versus full-context ingestion (642,972 to 9,944 tokens; -68.20% vs pre-indexed BM25 Top-5) with 0 model calls on verified repeats. Universal PDF, DOCX, Markdown, and JSON wrappers pass external AI extraction (HTTP 200) while blocking confidential plaintext leakage.\n\nNegative findings are preserved: XDF scored 29/30 (96.67%) vs 30/30 BM25/TF-IDF on q26_multi due to hyphenated-token query splitting, exhibited 0% paraphrase reuse, enforces MAX_TOTAL_BLOCKS=10,000 and 32 MiB JSON caps, and physical energy telemetry was ENERGY_NOT_OBSERVABLE.",
+    "word_count": 165,
+    "justified_length_exception": false
+  },
+  "keywords": [
+    "ExergyNet",
+    "XDF",
+    "document scaling",
+    "10000 pages",
+    "persistent cognition",
+    "interoperability",
+    "EDT-BENCH-020"
+  ],
+  "license": {
+    "primary_spdx": "CC-BY-4.0",
+    "commercial_eligible": true,
+    "third_party_attributions": []
+  },
+  "identifiers": {
+    "zenodo_id": "25440979",
+    "doi": "10.5281/zenodo.25440979",
+    "concept_doi": "10.5281/zenodo.25440978",
+    "nlm_dataset_id": null,
+    "canonical_url": "https://exergynet.org/benchmarks/edt-bench-020/",
+    "github_url": "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-020",
+    "huggingface_url": null,
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.25173745",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Standard"
+      }
+    ]
+  },
+  "citation": {
+    "preferred_citation": "Ezumba, Seven, & EDT INC (2026). ExergyNet XDF Consolidated Scaling (1-10,000 Pages), Cognitive Lifecycle, and Interoperability Qualification. ExergyNet Research / EDT INC. DOI: 10.5281/zenodo.25440979.",
+    "bibtex_key": "edt_25440979"
+  },
+  "research_objects": [
+    "scientific_abstract",
+    "research_report",
+    "benchmark_dataset",
+    "evaluation_methodology",
+    "machine_readable_metadata",
+    "citation_information"
+  ],
+  "limitations": [
+    "Multi-section query q26_multi scored 29/30 (96.67%) in XDF vs 30/30 in pre-indexed BM25/TF-IDF due to hyphenated-token query splitting.",
+    "Exact-query canonical cognitive keys produce 0/5 paraphrase reuse (safe cold fallback, 0% false reuse).",
+    "Empirical upper bounds MAX_TOTAL_BLOCKS=10,000 and MAX_CANONICAL_JSON_BYTES=32 MiB reject denser payloads fail-closed.",
+    "At N=100 sections, SQLite WAL retrieval (0.424 ms) is slower than in-memory Python BM25 (0.086 ms); physical energy is ENERGY_NOT_OBSERVABLE."
+  ],
+  "scientific_integrity": {
+    "status": "CANONICAL_CURRENT",
+    "universal_claim": false,
+    "negative_findings_preserved": true,
+    "supersedes_dois": []
+  },
+  "artifacts": [
+    {
+      "filename": "EDT_BENCH_020_PUBLIC_MANUSCRIPT.md",
+      "sha256": "54ccb04eb3615f3f5c27ec696f09fa16a411a3d683989d5a2b8f93aabadc76dd",
+      "size_bytes": 2032,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "54ccb04eb3615f3f5c27ec696f09fa16a411a3d683989d5a2b8f93aabadc76dd",
+      "size_bytes": 2032,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "order4_comparative_results.json",
+      "sha256": "5b50fbe912926564b3d2c636fe7a4c418aec6e1e7db081911b279c8d85fdd578",
+      "size_bytes": 12885,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "order5_scaling_results.json",
+      "sha256": "c03460612b03c3a80746d7b993943662e90307b819a8ab11c10b14be9a601aac",
+      "size_bytes": 50751,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "order6_cognitive_results.json",
+      "sha256": "be7dbb085953ffb42472f99d78bea81f89bfca1f40dafc25c3126619520ecc0d",
+      "size_bytes": 9454,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "order6_per_question.json",
+      "sha256": "b1fab5a298f9b9b64f1513e46e52b8f547ebd88f58e1bc1373f498c7323ab169",
+      "size_bytes": 32111,
+      "object_class": "benchmark_dataset"
+    }
+  ]
+}

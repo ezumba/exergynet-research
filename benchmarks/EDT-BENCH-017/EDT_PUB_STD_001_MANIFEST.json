@@ -1,0 +1,130 @@
+{
+  "schema_version": "EDT-PUB-STD-001-v1.2",
+  "benchmark_id": "EDT-BENCH-017",
+  "title": "ExergyNet XDF Core Qualification: Portable Cryptographic Containers and Bounded Context Delivery (33-Page Agreement)",
+  "resource_type": {
+    "edt_object_class": "benchmark_dataset",
+    "zenodo_type": "dataset",
+    "zenodo_subtype": null,
+    "datacite_general": "Dataset",
+    "schema_org_type": "Dataset"
+  },
+  "publication_version": "1.0.0",
+  "qualification_status": "QUALIFIED_WITH_LIMITATIONS",
+  "publication_date": "2026-12-20",
+  "attribution": {
+    "creators": [
+      {
+        "name": "Ezumba, Seven",
+        "name_type": "Personal",
+        "affiliation": "ExergyNet Research, EDT INC, Indianapolis, IN, USA",
+        "orcid": "0009-0008-4212-1739",
+        "role": "ScientificAuthor"
+      },
+      {
+        "name": "EDT INC",
+        "name_type": "Organizational",
+        "affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+        "role": "InstitutionalCreator"
+      }
+    ],
+    "institutional_affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+    "publisher": "ExergyNet Research",
+    "research_brand": "ExergyNet Research",
+    "external_engagement_entity": "EDT INC",
+    "contact_email": "ai@exergynet.org"
+  },
+  "scientific_abstract": {
+    "paragraphs": [
+      "We report standalone empirical qualification results for EDT-BENCH-017 evaluating the Exergy Document Format (XDF) across portable cryptographic containers, bidirectional format interoperability, security verification, and bounded cognitive context delivery on a 33-page, 50-section engineering agreement (69,855 characters, 17,464 estimated tokens).",
+      "Portable .exdf packaging reduced container size by 7.17x versus plain text (9,738 bytes in 2.65 ms) while binding canonical version roots across exports and passing 9/9 unit and security checks (11/11 tamper vectors). In a matched 10-query harness, XDF reduced prompt tokens by 97.04% (GEN0) and 98.19% (GEN1, 40.0% fewer model calls) with zero stale reuse upon section modification. In live Vanguard Pro probes, unchunked 50-section ingestion exceeded the 8,192-token firewall (21,255 tokens), whereas on a matched 15-section subset XDF reduced input tokens by 76.91% (1,402 vs 6,072) and exact nanoUSD cost by 75.9103% (USD 0.005928 vs USD 0.024608).",
+      "Audited amendments and bounds are preserved: Markdown re-import yielded 52 sections, HTML/PDF re-imports are structurally lossy, DOCX render timestamps alter re-export digests, local 10-query accuracy used deterministic extraction, and physical energy telemetry was not observable (ENERGY_NOT_OBSERVABLE)."
+    ],
+    "html": "<p>We report standalone empirical qualification results for EDT-BENCH-017 evaluating the Exergy Document Format (XDF) across portable cryptographic containers, bidirectional format interoperability, security verification, and bounded cognitive context delivery on a 33-page, 50-section engineering agreement (69,855 characters, 17,464 estimated tokens).</p>\n\n<p>Portable .exdf packaging reduced container size by 7.17x versus plain text (9,738 bytes in 2.65 ms) while binding canonical version roots across exports and passing 9/9 unit and security checks (11/11 tamper vectors). In a matched 10-query harness, XDF reduced prompt tokens by 97.04% (GEN0) and 98.19% (GEN1, 40.0% fewer model calls) with zero stale reuse upon section modification. In live Vanguard Pro probes, unchunked 50-section ingestion exceeded the 8,192-token firewall (21,255 tokens), whereas on a matched 15-section subset XDF reduced input tokens by 76.91% (1,402 vs 6,072) and exact nanoUSD cost by 75.9103% (USD 0.005928 vs USD 0.024608).</p>\n\n<p>Audited amendments and bounds are preserved: Markdown re-import yielded 52 sections, HTML/PDF re-imports are structurally lossy, DOCX render timestamps alter re-export digests, local 10-query accuracy used deterministic extraction, and physical energy telemetry was not observable (ENERGY_NOT_OBSERVABLE).</p>",
+    "plain_text": "We report standalone empirical qualification results for EDT-BENCH-017 evaluating the Exergy Document Format (XDF) across portable cryptographic containers, bidirectional format interoperability, security verification, and bounded cognitive context delivery on a 33-page, 50-section engineering agreement (69,855 characters, 17,464 estimated tokens).\n\nPortable .exdf packaging reduced container size by 7.17x versus plain text (9,738 bytes in 2.65 ms) while binding canonical version roots across exports and passing 9/9 unit and security checks (11/11 tamper vectors). In a matched 10-query harness, XDF reduced prompt tokens by 97.04% (GEN0) and 98.19% (GEN1, 40.0% fewer model calls) with zero stale reuse upon section modification. In live Vanguard Pro probes, unchunked 50-section ingestion exceeded the 8,192-token firewall (21,255 tokens), whereas on a matched 15-section subset XDF reduced input tokens by 76.91% (1,402 vs 6,072) and exact nanoUSD cost by 75.9103% (USD 0.005928 vs USD 0.024608).\n\nAudited amendments and bounds are preserved: Markdown re-import yielded 52 sections, HTML/PDF re-imports are structurally lossy, DOCX render timestamps alter re-export digests, local 10-query accuracy used deterministic extraction, and physical energy telemetry was not observable (ENERGY_NOT_OBSERVABLE).",
+    "word_count": 174,
+    "justified_length_exception": false
+  },
+  "keywords": [
+    "ExergyNet",
+    "XDF",
+    "EXDF",
+    "cryptographic documents",
+    "bounded context",
+    "GEN1",
+    "EDT-BENCH-017"
+  ],
+  "license": {
+    "primary_spdx": "CC-BY-4.0",
+    "commercial_eligible": true,
+    "third_party_attributions": []
+  },
+  "identifiers": {
+    "zenodo_id": "25440975",
+    "doi": "10.5281/zenodo.25440975",
+    "concept_doi": "10.5281/zenodo.25440974",
+    "nlm_dataset_id": null,
+    "canonical_url": "https://exergynet.org/benchmarks/edt-bench-017/",
+    "github_url": "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-017",
+    "huggingface_url": null,
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.25173745",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Standard"
+      }
+    ]
+  },
+  "citation": {
+    "preferred_citation": "Ezumba, Seven, & EDT INC (2026). ExergyNet XDF Core Qualification: Portable Cryptographic Containers and Bounded Context Delivery (33-Page Agreement). ExergyNet Research / EDT INC. DOI: 10.5281/zenodo.25440975.",
+    "bibtex_key": "edt_25440975"
+  },
+  "research_objects": [
+    "scientific_abstract",
+    "research_report",
+    "benchmark_dataset",
+    "evaluation_methodology",
+    "machine_readable_metadata",
+    "citation_information"
+  ],
+  "limitations": [
+    "Audited Amendment #1: Markdown re-import yields 52 sections (50 + YAML frontmatter + H1); HTML and PDF imports are structurally lossy.",
+    "Audited Amendment #2: DOCX export vs re-import SHA-256 differs due to core.xml UTC render timestamps.",
+    "Audited Amendment #3: Exact nanoUSD live cost reduction is 75.9103% (USD 0.005928 vs USD 0.024608) rather than 76.02% from 4-decimal rounding.",
+    "Local 10-query harness evaluated deterministic grounded extraction; full 50-section raw prompt (21,255 tokens) blocked pre-HTTP by 8,192-token firewall.",
+    "Physical energy telemetry is ENERGY_NOT_OBSERVABLE; summarized in EXDF-v1.0-RC1 (10.5281/zenodo.25173745) without blending metrics."
+  ],
+  "scientific_integrity": {
+    "status": "CANONICAL_CURRENT",
+    "universal_claim": false,
+    "negative_findings_preserved": true,
+    "supersedes_dois": []
+  },
+  "artifacts": [
+    {
+      "filename": "EDT_BENCH_017_INDEPENDENT_AUDIT.md",
+      "sha256": "ac576703e1a2ba30b1ea499f2926c2d2a432f34d58ea27c11ec5d8975a2eb442",
+      "size_bytes": 524,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "EDT_BENCH_017_PUBLIC_MANUSCRIPT.md",
+      "sha256": "73e5ce49666610070966fb2d8bc859496b7c9dd54df1f0f6cb7f2d9a4d1f81d7",
+      "size_bytes": 1123,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "EDT_BENCH_017_RESULTS.json",
+      "sha256": "3dc2ef7280cc1a3b8caa4f3ee15009a6e58673e64ff8d1fe279b4660b3ddef5d",
+      "size_bytes": 8025,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "73e5ce49666610070966fb2d8bc859496b7c9dd54df1f0f6cb7f2d9a4d1f81d7",
+      "size_bytes": 1123,
+      "object_class": "research_report"
+    }
+  ]
+}

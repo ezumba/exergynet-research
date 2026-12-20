@@ -1,0 +1,173 @@
+{
+  "schema": "EDT_BENCH_023_DEL_06_EXACT_MATCHED_COHORT_METRICS_V1",
+  "directive": "EDT-BENCH-023-SUPPLEMENTAL-EXECUTION-06",
+  "exact_input_sha256_matched_cohort": {
+    "cohort_label": "Exact Byte-for-Byte input_sha256 Match vs SGF",
+    "matched_samples": 259,
+    "fresh_del_06_mean_pct": 82.63,
+    "historical_gen0_mean_pct": 71.87,
+    "sgf_reference_mean_pct": 78.3,
+    "delta_del06_vs_gen0_pp": 10.76,
+    "delta_del06_vs_sgf_pp": 4.33,
+    "fresh_del_06_prompt_tokens": 568288,
+    "historical_gen0_prompt_tokens": 223947,
+    "sgf_reference_prompt_tokens": 147806814,
+    "token_reduction_vs_sgf_ratio": 260.09,
+    "by_task": {
+      "cwe": {
+        "samples": 27,
+        "del_06_pct": 100.0,
+        "gen0_pct": 10.37,
+        "sgf_pct": 73.33
+      },
+      "fwe": {
+        "samples": 50,
+        "del_06_pct": 100.0,
+        "gen0_pct": 94.67,
+        "sgf_pct": 74.0
+      },
+      "niah_multikey_2": {
+        "samples": 2,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_multikey_3": {
+        "samples": 15,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_single_1": {
+        "samples": 55,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "qa_1": {
+        "samples": 55,
+        "del_06_pct": 70.91,
+        "gen0_pct": 67.27,
+        "sgf_pct": 81.82
+      },
+      "qa_2": {
+        "samples": 55,
+        "del_06_pct": 47.27,
+        "gen0_pct": 49.09,
+        "sgf_pct": 52.73
+      }
+    }
+  },
+  "exact_reference_answer_matched_cohort": {
+    "cohort_label": "Exact Reference Answer Match vs SGF",
+    "matched_samples": 397,
+    "fresh_del_06_mean_pct": 88.66,
+    "historical_gen0_mean_pct": 74.32,
+    "sgf_reference_mean_pct": 80.39,
+    "delta_del06_vs_gen0_pp": 14.34,
+    "delta_del06_vs_sgf_pp": 8.27,
+    "fresh_del_06_prompt_tokens": 923440,
+    "historical_gen0_prompt_tokens": 325723,
+    "sgf_reference_prompt_tokens": 260824078,
+    "token_reduction_vs_sgf_ratio": 282.45,
+    "by_task": {
+      "cwe": {
+        "samples": 35,
+        "del_06_pct": 100.0,
+        "gen0_pct": 8.29,
+        "sgf_pct": 73.14
+      },
+      "fwe": {
+        "samples": 50,
+        "del_06_pct": 100.0,
+        "gen0_pct": 94.67,
+        "sgf_pct": 74.0
+      },
+      "niah_multikey_1": {
+        "samples": 8,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_multikey_2": {
+        "samples": 2,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_multikey_3": {
+        "samples": 15,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_multiquery": {
+        "samples": 5,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 95.0
+      },
+      "niah_multivalue": {
+        "samples": 52,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 98.08
+      },
+      "niah_single_1": {
+        "samples": 55,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_single_2": {
+        "samples": 10,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "niah_single_3": {
+        "samples": 26,
+        "del_06_pct": 100.0,
+        "gen0_pct": 100.0,
+        "sgf_pct": 100.0
+      },
+      "qa_1": {
+        "samples": 55,
+        "del_06_pct": 70.91,
+        "gen0_pct": 67.27,
+        "sgf_pct": 81.82
+      },
+      "qa_2": {
+        "samples": 55,
+        "del_06_pct": 47.27,
+        "gen0_pct": 49.09,
+        "sgf_pct": 52.73
+      },
+      "vt": {
+        "samples": 29,
+        "del_06_pct": 100.0,
+        "gen0_pct": 26.9,
+        "sgf_pct": 37.24
+      }
+    }
+  },
+  "matched_t4_full_kv_cohort": {
+    "cohort_label": "Matched Azure Tesla T4 Full KV Completed Subset (4K-128K)",
+    "completed_matched_samples": 337,
+    "attempted_samples": 348,
+    "fresh_del_06_mean_pct": 94.96,
+    "historical_gen0_mean_pct": 82.14,
+    "full_kv_t4_mean_pct": 85.23,
+    "fresh_del_06_prompt_tokens": 983044,
+    "full_kv_t4_prompt_tokens": 9634923,
+    "fresh_del_06_gpu_energy_j": 18692.39,
+    "full_kv_t4_gpu_energy_j": 374009.2,
+    "note": "Full KV hit 11/23 600s timeouts at 128K and OOM >=256K; DEL-enabled xLMP completed 390/390 at 4K-128K and 715/715 at 4K-4M."
+  },
+  "comparison_boundaries": {
+    "universal_superiority_claimed": false,
+    "sgf_hardware": "RTX 5070 Ti 16 GB (-np 1)",
+    "edt_hardware": "Azure Tesla T4 16 GB (Standard_NC4as_T4_v3)",
+    "gen1_workload_status": "Evaluated separately on 35 snapshots (not blended into 715 macro)"
+  }
+}

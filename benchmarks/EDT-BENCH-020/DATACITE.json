@@ -1,0 +1,106 @@
+{
+  "data": {
+    "type": "dois",
+    "attributes": {
+      "doi": "10.5281/zenodo.25440979",
+      "prefix": "10.5281",
+      "suffix": "zenodo.25440979",
+      "identifiers": [
+        {
+          "identifier": "EDT-BENCH-020",
+          "identifierType": "EDT_BENCHMARK_ID"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Ezumba, Seven",
+          "nameType": "Personal",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://orcid.org/0009-0008-4212-1739",
+              "nameIdentifierScheme": "ORCID",
+              "schemeUri": "https://orcid.org"
+            }
+          ]
+        },
+        {
+          "name": "EDT INC",
+          "nameType": "Organizational",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "ExergyNet XDF Consolidated Scaling (1-10,000 Pages), Cognitive Lifecycle, and Interoperability Qualification"
+        }
+      ],
+      "publisher": "ExergyNet Research",
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "ExergyNet"
+        },
+        {
+          "subject": "XDF"
+        },
+        {
+          "subject": "document scaling"
+        },
+        {
+          "subject": "10000 pages"
+        },
+        {
+          "subject": "persistent cognition"
+        },
+        {
+          "subject": "interoperability"
+        },
+        {
+          "subject": "EDT-BENCH-020"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "dateType": "Issued"
+        }
+      ],
+      "language": "en",
+      "types": {
+        "resourceTypeGeneral": "Dataset",
+        "resourceType": "benchmark_dataset"
+      },
+      "relatedIdentifiers": [
+        {
+          "relatedIdentifier": "10.5281/zenodo.25173745",
+          "relatedIdentifierType": "DOI",
+          "relationType": "References",
+          "resourceTypeGeneral": "Standard"
+        }
+      ],
+      "version": "1.0.0",
+      "descriptions": [
+        {
+          "description": "We report standalone empirical qualification results for EDT-BENCH-020 evaluating ExergyNet XDF across 15 document representations, dual-regime scaling from 1 to 10,000 actual PDF pages, a 30-query 5-arm cognitive lifecycle against pre-indexed BM25 and TF-IDF baselines, and external AI interoperability.\n\nOn a high-information-content 10,000-page corpus (22.38 MB canonical payload), portable .exdf packaging achieves a 2.86x size ratio (7,826,152 bytes, avoiding 21.80x boilerplate inflation) with 32.875 ms median section retrieval (p95 41.969 ms). Across a 30-query lifecycle on a 100-section manual (85,669 chars), XDF reduces model input tokens by 97.73% (GEN0) and 98.45% (GEN1 sequential) versus full-context ingestion (642,972 to 9,944 tokens; -68.20% vs pre-indexed BM25 Top-5) with 0 model calls on verified repeats. Universal PDF, DOCX, Markdown, and JSON wrappers pass external AI extraction (HTTP 200) while blocking confidential plaintext leakage.\n\nNegative findings are preserved: XDF scored 29/30 (96.67%) vs 30/30 BM25/TF-IDF on q26_multi due to hyphenated-token query splitting, exhibited 0% paraphrase reuse, enforces MAX_TOTAL_BLOCKS=10,000 and 32 MiB JSON caps, and physical energy telemetry was ENERGY_NOT_OBSERVABLE.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "CC-BY-4.0",
+          "rightsIdentifier": "CC-BY-4.0"
+        }
+      ]
+    }
+  }
+}

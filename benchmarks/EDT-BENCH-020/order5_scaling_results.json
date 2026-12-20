@@ -1,0 +1,1739 @@
+{
+  "benchmark_id": "EDT-BENCH-020",
+  "component": "ORDER_5_EXTENDED_DOCUMENT_SCALING",
+  "timestamp_utc": "2026-12-12T17:17:20Z",
+  "sampling_methodology": {
+    "retrieval_trials": "n=25 queries (1..1,000p), n=10 queries (5,000..10,000p); cold query #1 separated from warm distribution",
+    "pack_unpack_trials": "n=10 (1..1,000p), n=3 (5,000..10,000p)",
+    "pdf_export_trials": "n=3 (1..1,000p), n=1 (5,000..10,000p) via ReportLab engine",
+    "markdown_html_trials": "n=5 (1..1,000p), n=2 (5,000..10,000p)"
+  },
+  "high_information_content_scaling": [
+    {
+      "target_pages": 1,
+      "actual_pdf_pages": 1,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 4086,
+        "plain_text_bytes": 1277,
+        "extracted_pdf_text_bytes": 1420,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 7.44,
+        "character_count": 1277,
+        "token_count_chars_div4": 320,
+        "token_count_whitespace": 210,
+        "embedded_image_bytes": 0,
+        "document_objects_count": 2,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 2874,
+        "markdown": 1622,
+        "html": 4317,
+        "portable_exdf": 3115,
+        "exdfref": 1386,
+        "exdf_compression_ratio_vs_canonical": 1.312,
+        "exdf_compression_ratio_vs_plaintext": 0.41
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 10.362,
+        "revise_v1_to_v2_ms": 6.752,
+        "warm_reindex_ms": 1.781,
+        "cold_retrieval_ms": 0.502,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.216,
+          "p50_ms": 0.25,
+          "mean_ms": 0.255,
+          "p95_ms": 0.309,
+          "p99_ms": 0.328,
+          "max_ms": 0.328
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.285,
+          "p50_ms": 0.334,
+          "mean_ms": 0.392,
+          "p95_ms": 0.622,
+          "p99_ms": 0.622,
+          "max_ms": 0.622
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.269,
+          "p50_ms": 0.306,
+          "mean_ms": 0.874,
+          "p95_ms": 5.405,
+          "p99_ms": 5.405,
+          "max_ms": 5.405
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.076,
+          "p50_ms": 0.083,
+          "mean_ms": 0.091,
+          "p95_ms": 0.13,
+          "p99_ms": 0.13,
+          "max_ms": 0.13
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 3.388,
+          "p50_ms": 3.54,
+          "mean_ms": 3.647,
+          "p95_ms": 4.014,
+          "p99_ms": 4.014,
+          "max_ms": 4.014
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.006,
+          "p50_ms": 0.008,
+          "mean_ms": 0.014,
+          "p95_ms": 0.038,
+          "p99_ms": 0.038,
+          "max_ms": 0.038
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.013,
+          "p50_ms": 0.018,
+          "mean_ms": 0.021,
+          "p95_ms": 0.036,
+          "p99_ms": 0.036,
+          "max_ms": 0.036
+        },
+        "create_cpu_user_ms": 5.116,
+        "create_cpu_sys_ms": 0.224,
+        "peak_traced_python_mb": 0.021,
+        "process_max_rss_mb": 87.039
+      }
+    },
+    {
+      "target_pages": 10,
+      "actual_pdf_pages": 11,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 24672,
+        "plain_text_bytes": 19119,
+        "extracted_pdf_text_bytes": 19700,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 35.849,
+        "character_count": 19119,
+        "token_count_chars_div4": 4780,
+        "token_count_whitespace": 3167,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 22,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 19294,
+        "markdown": 20043,
+        "html": 33149,
+        "portable_exdf": 16455,
+        "exdfref": 1453,
+        "exdf_compression_ratio_vs_canonical": 1.499,
+        "exdf_compression_ratio_vs_plaintext": 1.162
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 13.088,
+        "revise_v1_to_v2_ms": 7.67,
+        "warm_reindex_ms": 3.092,
+        "cold_retrieval_ms": 0.49,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.321,
+          "p50_ms": 0.375,
+          "mean_ms": 0.493,
+          "p95_ms": 0.514,
+          "p99_ms": 3.079,
+          "max_ms": 3.079
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 1.034,
+          "p50_ms": 1.104,
+          "mean_ms": 1.527,
+          "p95_ms": 2.997,
+          "p99_ms": 2.997,
+          "max_ms": 2.997
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.574,
+          "p50_ms": 0.706,
+          "mean_ms": 0.953,
+          "p95_ms": 2.88,
+          "p99_ms": 2.88,
+          "max_ms": 2.88
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.074,
+          "p50_ms": 0.084,
+          "mean_ms": 0.095,
+          "p95_ms": 0.176,
+          "p99_ms": 0.176,
+          "max_ms": 0.176
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 28.311,
+          "p50_ms": 32.511,
+          "mean_ms": 31.328,
+          "p95_ms": 33.161,
+          "p99_ms": 33.161,
+          "max_ms": 33.161
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.056,
+          "p50_ms": 0.059,
+          "mean_ms": 0.064,
+          "p95_ms": 0.088,
+          "p99_ms": 0.088,
+          "max_ms": 0.088
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.098,
+          "p50_ms": 0.122,
+          "mean_ms": 0.12,
+          "p95_ms": 0.14,
+          "p99_ms": 0.14,
+          "max_ms": 0.14
+        },
+        "create_cpu_user_ms": 8.761,
+        "create_cpu_sys_ms": 0.0,
+        "peak_traced_python_mb": 0.078,
+        "process_max_rss_mb": 87.539
+      }
+    },
+    {
+      "target_pages": 33,
+      "actual_pdf_pages": 34,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 74697,
+        "plain_text_bytes": 62980,
+        "extracted_pdf_text_bytes": 64688,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 101.289,
+        "character_count": 62980,
+        "token_count_chars_div4": 15745,
+        "token_count_whitespace": 10435,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 68,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 59055,
+        "markdown": 65146,
+        "html": 84715,
+        "portable_exdf": 34446,
+        "exdfref": 1453,
+        "exdf_compression_ratio_vs_canonical": 2.169,
+        "exdf_compression_ratio_vs_plaintext": 1.828
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 21.17,
+        "revise_v1_to_v2_ms": 15.928,
+        "warm_reindex_ms": 8.837,
+        "cold_retrieval_ms": 0.552,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.328,
+          "p50_ms": 0.387,
+          "mean_ms": 0.432,
+          "p95_ms": 0.739,
+          "p99_ms": 0.766,
+          "max_ms": 0.766
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 2.519,
+          "p50_ms": 2.583,
+          "mean_ms": 3.3,
+          "p95_ms": 7.129,
+          "p99_ms": 7.129,
+          "max_ms": 7.129
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 1.046,
+          "p50_ms": 1.635,
+          "mean_ms": 2.745,
+          "p95_ms": 14.374,
+          "p99_ms": 14.374,
+          "max_ms": 14.374
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.076,
+          "p50_ms": 0.078,
+          "mean_ms": 0.084,
+          "p95_ms": 0.117,
+          "p99_ms": 0.117,
+          "max_ms": 0.117
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 98.443,
+          "p50_ms": 100.102,
+          "mean_ms": 100.788,
+          "p95_ms": 103.819,
+          "p99_ms": 103.819,
+          "max_ms": 103.819
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.144,
+          "p50_ms": 0.174,
+          "mean_ms": 0.177,
+          "p95_ms": 0.212,
+          "p99_ms": 0.212,
+          "max_ms": 0.212
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.264,
+          "p50_ms": 0.305,
+          "mean_ms": 0.315,
+          "p95_ms": 0.424,
+          "p99_ms": 0.424,
+          "max_ms": 0.424
+        },
+        "create_cpu_user_ms": 17.109,
+        "create_cpu_sys_ms": 0.108,
+        "peak_traced_python_mb": 0.214,
+        "process_max_rss_mb": 91.664
+      }
+    },
+    {
+      "target_pages": 100,
+      "actual_pdf_pages": 101,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 220458,
+        "plain_text_bytes": 190782,
+        "extracted_pdf_text_bytes": 195774,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 380.956,
+        "character_count": 190782,
+        "token_count_chars_div4": 47696,
+        "token_count_whitespace": 31607,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 202,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 175183,
+        "markdown": 196567,
+        "html": 234966,
+        "portable_exdf": 85973,
+        "exdfref": 1454,
+        "exdf_compression_ratio_vs_canonical": 2.564,
+        "exdf_compression_ratio_vs_plaintext": 2.219
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 68.451,
+        "revise_v1_to_v2_ms": 34.383,
+        "warm_reindex_ms": 18.323,
+        "cold_retrieval_ms": 0.813,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.564,
+          "p50_ms": 0.8,
+          "mean_ms": 0.806,
+          "p95_ms": 1.102,
+          "p99_ms": 1.194,
+          "max_ms": 1.194
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 7.664,
+          "p50_ms": 8.098,
+          "mean_ms": 9.891,
+          "p95_ms": 16.926,
+          "p99_ms": 16.926,
+          "max_ms": 16.926
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 2.798,
+          "p50_ms": 3.007,
+          "mean_ms": 4.251,
+          "p95_ms": 10.197,
+          "p99_ms": 10.197,
+          "max_ms": 10.197
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.08,
+          "p50_ms": 0.088,
+          "mean_ms": 1.04,
+          "p95_ms": 9.485,
+          "p99_ms": 9.485,
+          "max_ms": 9.485
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 305.899,
+          "p50_ms": 317.762,
+          "mean_ms": 319.347,
+          "p95_ms": 334.38,
+          "p99_ms": 334.38,
+          "max_ms": 334.38
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.467,
+          "p50_ms": 0.591,
+          "mean_ms": 0.598,
+          "p95_ms": 0.784,
+          "p99_ms": 0.784,
+          "max_ms": 0.784
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.84,
+          "p50_ms": 0.989,
+          "mean_ms": 0.944,
+          "p95_ms": 1.016,
+          "p99_ms": 1.016,
+          "max_ms": 1.016
+        },
+        "create_cpu_user_ms": 50.872,
+        "create_cpu_sys_ms": 0.077,
+        "peak_traced_python_mb": 0.608,
+        "process_max_rss_mb": 107.039
+      }
+    },
+    {
+      "target_pages": 500,
+      "actual_pdf_pages": 501,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 1091119,
+        "plain_text_bytes": 954242,
+        "extracted_pdf_text_bytes": 978834,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 1506.082,
+        "character_count": 954242,
+        "token_count_chars_div4": 238561,
+        "token_count_whitespace": 158007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 1002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 3,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 869271,
+        "markdown": 981627,
+        "html": 1132426,
+        "portable_exdf": 390578,
+        "exdfref": 1454,
+        "exdf_compression_ratio_vs_canonical": 2.794,
+        "exdf_compression_ratio_vs_plaintext": 2.443
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 300.897,
+        "revise_v1_to_v2_ms": 118.911,
+        "warm_reindex_ms": 104.619,
+        "cold_retrieval_ms": 2.551,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 2.204,
+          "p50_ms": 2.951,
+          "mean_ms": 3.415,
+          "p95_ms": 5.182,
+          "p99_ms": 11.314,
+          "max_ms": 11.314
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 43.409,
+          "p50_ms": 53.861,
+          "mean_ms": 53.197,
+          "p95_ms": 66.103,
+          "p99_ms": 66.103,
+          "max_ms": 66.103
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 13.477,
+          "p50_ms": 14.577,
+          "mean_ms": 16.002,
+          "p95_ms": 22.45,
+          "p99_ms": 22.45,
+          "max_ms": 22.45
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.084,
+          "p50_ms": 0.087,
+          "mean_ms": 0.1,
+          "p95_ms": 0.194,
+          "p99_ms": 0.194,
+          "max_ms": 0.194
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 1491.362,
+          "p50_ms": 1513.126,
+          "mean_ms": 1531.435,
+          "p95_ms": 1589.818,
+          "p99_ms": 1589.818,
+          "max_ms": 1589.818
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 2.373,
+          "p50_ms": 2.558,
+          "mean_ms": 2.582,
+          "p95_ms": 2.88,
+          "p99_ms": 2.88,
+          "max_ms": 2.88
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 3.884,
+          "p50_ms": 3.952,
+          "mean_ms": 3.993,
+          "p95_ms": 4.183,
+          "p99_ms": 4.183,
+          "max_ms": 4.183
+        },
+        "create_cpu_user_ms": 250.763,
+        "create_cpu_sys_ms": 16.624,
+        "peak_traced_python_mb": 2.965,
+        "process_max_rss_mb": 161.254
+      }
+    },
+    {
+      "target_pages": 1000,
+      "actual_pdf_pages": 1001,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 2179413,
+        "plain_text_bytes": 1908534,
+        "extracted_pdf_text_bytes": 1873348,
+        "pdf_extract_scope": "stratified_every_50th_page (21/1001)",
+        "pdf_extract_ms": 123.578,
+        "character_count": 1908534,
+        "token_count_chars_div4": 477134,
+        "token_count_whitespace": 316007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 2002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 5,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 1740064,
+        "markdown": 1962920,
+        "html": 2254222,
+        "portable_exdf": 771323,
+        "exdfref": 1455,
+        "exdf_compression_ratio_vs_canonical": 2.826,
+        "exdf_compression_ratio_vs_plaintext": 2.474
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 508.622,
+        "revise_v1_to_v2_ms": 204.207,
+        "warm_reindex_ms": 135.795,
+        "cold_retrieval_ms": 4.198,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 3.322,
+          "p50_ms": 3.72,
+          "mean_ms": 4.277,
+          "p95_ms": 8.048,
+          "p99_ms": 11.371,
+          "max_ms": 11.371
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 75.034,
+          "p50_ms": 77.477,
+          "mean_ms": 79.309,
+          "p95_ms": 88.954,
+          "p99_ms": 88.954,
+          "max_ms": 88.954
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 23.796,
+          "p50_ms": 26.312,
+          "mean_ms": 32.377,
+          "p95_ms": 71.886,
+          "p99_ms": 71.886,
+          "max_ms": 71.886
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.074,
+          "p50_ms": 0.077,
+          "mean_ms": 0.1,
+          "p95_ms": 0.252,
+          "p99_ms": 0.252,
+          "max_ms": 0.252
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 2979.508,
+          "p50_ms": 2997.634,
+          "mean_ms": 3037.221,
+          "p95_ms": 3134.521,
+          "p99_ms": 3134.521,
+          "max_ms": 3134.521
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 4.647,
+          "p50_ms": 5.97,
+          "mean_ms": 6.229,
+          "p95_ms": 8.918,
+          "p99_ms": 8.918,
+          "max_ms": 8.918
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 8.098,
+          "p50_ms": 8.306,
+          "mean_ms": 8.83,
+          "p95_ms": 11.056,
+          "p99_ms": 11.056,
+          "max_ms": 11.056
+        },
+        "create_cpu_user_ms": 451.062,
+        "create_cpu_sys_ms": 16.162,
+        "peak_traced_python_mb": 5.911,
+        "process_max_rss_mb": 183.562
+      }
+    },
+    {
+      "target_pages": 5000,
+      "actual_pdf_pages": 5001,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 11189875,
+        "plain_text_bytes": 9846994,
+        "extracted_pdf_text_bytes": 10102317,
+        "pdf_extract_scope": "stratified_every_50th_page (101/5001)",
+        "pdf_extract_ms": 756.754,
+        "character_count": 9846994,
+        "token_count_chars_div4": 2461749,
+        "token_count_whitespace": 1630007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 10002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 22,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 8832607,
+        "markdown": 10127380,
+        "html": 11562682,
+        "portable_exdf": 3919047,
+        "exdfref": 1455,
+        "exdf_compression_ratio_vs_canonical": 2.855,
+        "exdf_compression_ratio_vs_plaintext": 2.513
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 2628.858,
+        "revise_v1_to_v2_ms": 1175.734,
+        "warm_reindex_ms": 774.762,
+        "cold_retrieval_ms": 16.32,
+        "warm_retrieval": {
+          "n": 10,
+          "min_ms": 15.512,
+          "p50_ms": 16.676,
+          "mean_ms": 20.494,
+          "p95_ms": 33.431,
+          "p99_ms": 33.431,
+          "max_ms": 33.431
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 3,
+          "min_ms": 406.068,
+          "p50_ms": 454.283,
+          "mean_ms": 443.985,
+          "p95_ms": 471.603,
+          "p99_ms": 471.603,
+          "max_ms": 471.603
+        },
+        "unpack_portable_exdf": {
+          "n": 3,
+          "min_ms": 171.017,
+          "p50_ms": 176.769,
+          "mean_ms": 181.836,
+          "p95_ms": 197.723,
+          "p99_ms": 197.723,
+          "max_ms": 197.723
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 3,
+          "min_ms": 0.083,
+          "p50_ms": 0.093,
+          "mean_ms": 0.134,
+          "p95_ms": 0.227,
+          "p99_ms": 0.227,
+          "max_ms": 0.227
+        },
+        "export_pdf_reportlab": {
+          "n": 1,
+          "min_ms": 17552.456,
+          "p50_ms": 17552.456,
+          "mean_ms": 17552.456,
+          "p95_ms": 17552.456,
+          "p99_ms": 17552.456,
+          "max_ms": 17552.456
+        },
+        "export_markdown": {
+          "n": 2,
+          "min_ms": 29.111,
+          "p50_ms": 29.111,
+          "mean_ms": 30.55,
+          "p95_ms": 31.989,
+          "p99_ms": 31.989,
+          "max_ms": 31.989
+        },
+        "export_html": {
+          "n": 2,
+          "min_ms": 50.287,
+          "p50_ms": 50.287,
+          "mean_ms": 56.475,
+          "p95_ms": 62.664,
+          "p99_ms": 62.664,
+          "max_ms": 62.664
+        },
+        "create_cpu_user_ms": 2441.389,
+        "create_cpu_sys_ms": 131.713,
+        "peak_traced_python_mb": 29.815,
+        "process_max_rss_mb": 339.727
+      }
+    },
+    {
+      "target_pages": 10000,
+      "actual_pdf_pages": 10000,
+      "content_regime": "high_information_content",
+      "document_metrics": {
+        "original_canonical_json_bytes": 22375680,
+        "plain_text_bytes": 19693065,
+        "extracted_pdf_text_bytes": 20200250,
+        "pdf_extract_scope": "stratified_every_50th_page (200/10000)",
+        "pdf_extract_ms": 1871.411,
+        "character_count": 19693065,
+        "token_count_chars_div4": 4923267,
+        "token_count_whitespace": 3259681,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 20000,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 43,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 17693258,
+        "markdown": 20253396,
+        "html": 23113416,
+        "portable_exdf": 7826152,
+        "exdfref": 1456,
+        "exdf_compression_ratio_vs_canonical": 2.859,
+        "exdf_compression_ratio_vs_plaintext": 2.516
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 5281.983,
+        "revise_v1_to_v2_ms": 2438.952,
+        "warm_reindex_ms": 1866.265,
+        "cold_retrieval_ms": 32.027,
+        "warm_retrieval": {
+          "n": 10,
+          "min_ms": 30.894,
+          "p50_ms": 32.875,
+          "mean_ms": 34.114,
+          "p95_ms": 41.969,
+          "p99_ms": 41.969,
+          "max_ms": 41.969
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 3,
+          "min_ms": 795.501,
+          "p50_ms": 839.928,
+          "mean_ms": 829.296,
+          "p95_ms": 852.461,
+          "p99_ms": 852.461,
+          "max_ms": 852.461
+        },
+        "unpack_portable_exdf": {
+          "n": 3,
+          "min_ms": 316.168,
+          "p50_ms": 341.027,
+          "mean_ms": 335.381,
+          "p95_ms": 348.948,
+          "p99_ms": 348.948,
+          "max_ms": 348.948
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 3,
+          "min_ms": 0.088,
+          "p50_ms": 0.126,
+          "mean_ms": 0.154,
+          "p95_ms": 0.249,
+          "p99_ms": 0.249,
+          "max_ms": 0.249
+        },
+        "export_pdf_reportlab": {
+          "n": 1,
+          "min_ms": 47085.255,
+          "p50_ms": 47085.255,
+          "mean_ms": 47085.255,
+          "p95_ms": 47085.255,
+          "p99_ms": 47085.255,
+          "max_ms": 47085.255
+        },
+        "export_markdown": {
+          "n": 2,
+          "min_ms": 63.899,
+          "p50_ms": 63.899,
+          "mean_ms": 65.915,
+          "p95_ms": 67.932,
+          "p99_ms": 67.932,
+          "max_ms": 67.932
+        },
+        "export_html": {
+          "n": 2,
+          "min_ms": 101.141,
+          "p50_ms": 101.141,
+          "mean_ms": 107.246,
+          "p95_ms": 113.351,
+          "p99_ms": 113.351,
+          "max_ms": 113.351
+        },
+        "create_cpu_user_ms": 5026.582,
+        "create_cpu_sys_ms": 254.241,
+        "peak_traced_python_mb": 59.488,
+        "process_max_rss_mb": 585.477
+      }
+    }
+  ],
+  "repetitive_baseline_scaling": [
+    {
+      "target_pages": 1,
+      "actual_pdf_pages": 1,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 4125,
+        "plain_text_bytes": 1314,
+        "extracted_pdf_text_bytes": 1458,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 2.879,
+        "character_count": 1314,
+        "token_count_chars_div4": 329,
+        "token_count_whitespace": 214,
+        "embedded_image_bytes": 0,
+        "document_objects_count": 2,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 2398,
+        "markdown": 1660,
+        "html": 4358,
+        "portable_exdf": 2740,
+        "exdfref": 1387,
+        "exdf_compression_ratio_vs_canonical": 1.505,
+        "exdf_compression_ratio_vs_plaintext": 0.48
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 8.005,
+        "revise_v1_to_v2_ms": 5.732,
+        "warm_reindex_ms": 1.92,
+        "cold_retrieval_ms": 0.374,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.216,
+          "p50_ms": 0.241,
+          "mean_ms": 0.248,
+          "p95_ms": 0.335,
+          "p99_ms": 0.348,
+          "max_ms": 0.348
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.317,
+          "p50_ms": 0.341,
+          "mean_ms": 0.376,
+          "p95_ms": 0.66,
+          "p99_ms": 0.66,
+          "max_ms": 0.66
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.376,
+          "p50_ms": 0.448,
+          "mean_ms": 1.375,
+          "p95_ms": 7.598,
+          "p99_ms": 7.598,
+          "max_ms": 7.598
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.086,
+          "p50_ms": 0.089,
+          "mean_ms": 0.098,
+          "p95_ms": 0.154,
+          "p99_ms": 0.154,
+          "max_ms": 0.154
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 2.649,
+          "p50_ms": 3.192,
+          "mean_ms": 3.377,
+          "p95_ms": 4.29,
+          "p99_ms": 4.29,
+          "max_ms": 4.29
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.006,
+          "p50_ms": 0.007,
+          "mean_ms": 0.01,
+          "p95_ms": 0.02,
+          "p99_ms": 0.02,
+          "max_ms": 0.02
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.015,
+          "p50_ms": 0.018,
+          "mean_ms": 0.021,
+          "p95_ms": 0.031,
+          "p99_ms": 0.031,
+          "max_ms": 0.031
+        },
+        "create_cpu_user_ms": 4.343,
+        "create_cpu_sys_ms": 0.109,
+        "peak_traced_python_mb": 0.017,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 10,
+      "actual_pdf_pages": 11,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 25145,
+        "plain_text_bytes": 19590,
+        "extracted_pdf_text_bytes": 20172,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 42.518,
+        "character_count": 19590,
+        "token_count_chars_div4": 4898,
+        "token_count_whitespace": 3207,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 22,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 11868,
+        "markdown": 20515,
+        "html": 33624,
+        "portable_exdf": 9779,
+        "exdfref": 1454,
+        "exdf_compression_ratio_vs_canonical": 2.571,
+        "exdf_compression_ratio_vs_plaintext": 2.003
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 14.471,
+        "revise_v1_to_v2_ms": 17.965,
+        "warm_reindex_ms": 2.589,
+        "cold_retrieval_ms": 0.594,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.44,
+          "p50_ms": 0.5,
+          "mean_ms": 0.652,
+          "p95_ms": 0.599,
+          "p99_ms": 3.916,
+          "max_ms": 3.916
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.658,
+          "p50_ms": 0.693,
+          "mean_ms": 0.774,
+          "p95_ms": 1.325,
+          "p99_ms": 1.325,
+          "max_ms": 1.325
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 0.555,
+          "p50_ms": 0.575,
+          "mean_ms": 0.6,
+          "p95_ms": 0.714,
+          "p99_ms": 0.714,
+          "max_ms": 0.714
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.082,
+          "p50_ms": 0.085,
+          "mean_ms": 0.089,
+          "p95_ms": 0.113,
+          "p99_ms": 0.113,
+          "max_ms": 0.113
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 36.428,
+          "p50_ms": 41.53,
+          "mean_ms": 42.193,
+          "p95_ms": 48.62,
+          "p99_ms": 48.62,
+          "max_ms": 48.62
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.05,
+          "p50_ms": 0.061,
+          "mean_ms": 0.065,
+          "p95_ms": 0.095,
+          "p99_ms": 0.095,
+          "max_ms": 0.095
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.106,
+          "p50_ms": 0.109,
+          "mean_ms": 0.155,
+          "p95_ms": 0.333,
+          "p99_ms": 0.333,
+          "max_ms": 0.333
+        },
+        "create_cpu_user_ms": 10.784,
+        "create_cpu_sys_ms": 0.064,
+        "peak_traced_python_mb": 0.079,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 33,
+      "actual_pdf_pages": 34,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 76251,
+        "plain_text_bytes": 64532,
+        "extracted_pdf_text_bytes": 66241,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 117.246,
+        "character_count": 64532,
+        "token_count_chars_div4": 16133,
+        "token_count_whitespace": 10567,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 68,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 34387,
+        "markdown": 66699,
+        "html": 86271,
+        "portable_exdf": 12454,
+        "exdfref": 1454,
+        "exdf_compression_ratio_vs_canonical": 6.123,
+        "exdf_compression_ratio_vs_plaintext": 5.182
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 25.496,
+        "revise_v1_to_v2_ms": 17.318,
+        "warm_reindex_ms": 4.547,
+        "cold_retrieval_ms": 0.911,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.614,
+          "p50_ms": 0.675,
+          "mean_ms": 0.759,
+          "p95_ms": 1.081,
+          "p99_ms": 1.366,
+          "max_ms": 1.366
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 1.313,
+          "p50_ms": 1.485,
+          "mean_ms": 1.702,
+          "p95_ms": 2.318,
+          "p99_ms": 2.318,
+          "max_ms": 2.318
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 1.196,
+          "p50_ms": 1.301,
+          "mean_ms": 1.898,
+          "p95_ms": 6.434,
+          "p99_ms": 6.434,
+          "max_ms": 6.434
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.092,
+          "p50_ms": 0.102,
+          "mean_ms": 0.201,
+          "p95_ms": 1.019,
+          "p99_ms": 1.019,
+          "max_ms": 1.019
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 116.063,
+          "p50_ms": 117.469,
+          "mean_ms": 119.344,
+          "p95_ms": 124.5,
+          "p99_ms": 124.5,
+          "max_ms": 124.5
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.167,
+          "p50_ms": 0.174,
+          "mean_ms": 0.292,
+          "p95_ms": 0.767,
+          "p99_ms": 0.767,
+          "max_ms": 0.767
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 0.331,
+          "p50_ms": 0.38,
+          "mean_ms": 0.405,
+          "p95_ms": 0.579,
+          "p99_ms": 0.579,
+          "max_ms": 0.579
+        },
+        "create_cpu_user_ms": 20.6,
+        "create_cpu_sys_ms": 0.0,
+        "peak_traced_python_mb": 0.217,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 100,
+      "actual_pdf_pages": 101,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 225130,
+        "plain_text_bytes": 195452,
+        "extracted_pdf_text_bytes": 200445,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 448.36,
+        "character_count": 195452,
+        "token_count_chars_div4": 48863,
+        "token_count_whitespace": 32007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 202,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 1,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 100360,
+        "markdown": 201238,
+        "html": 239640,
+        "portable_exdf": 19892,
+        "exdfref": 1455,
+        "exdf_compression_ratio_vs_canonical": 11.318,
+        "exdf_compression_ratio_vs_plaintext": 9.826
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 86.826,
+        "revise_v1_to_v2_ms": 31.721,
+        "warm_reindex_ms": 9.267,
+        "cold_retrieval_ms": 5.975,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 0.96,
+          "p50_ms": 1.057,
+          "mean_ms": 1.186,
+          "p95_ms": 2.153,
+          "p99_ms": 2.507,
+          "max_ms": 2.507
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 3.033,
+          "p50_ms": 3.298,
+          "mean_ms": 4.928,
+          "p95_ms": 16.117,
+          "p99_ms": 16.117,
+          "max_ms": 16.117
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 2.838,
+          "p50_ms": 3.032,
+          "mean_ms": 4.146,
+          "p95_ms": 8.258,
+          "p99_ms": 8.258,
+          "max_ms": 8.258
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.09,
+          "p50_ms": 0.115,
+          "mean_ms": 0.14,
+          "p95_ms": 0.25,
+          "p99_ms": 0.25,
+          "max_ms": 0.25
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 350.575,
+          "p50_ms": 418.323,
+          "mean_ms": 409.453,
+          "p95_ms": 459.462,
+          "p99_ms": 459.462,
+          "max_ms": 459.462
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 0.586,
+          "p50_ms": 0.665,
+          "mean_ms": 0.803,
+          "p95_ms": 1.354,
+          "p99_ms": 1.354,
+          "max_ms": 1.354
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 1.143,
+          "p50_ms": 1.241,
+          "mean_ms": 1.232,
+          "p95_ms": 1.294,
+          "p99_ms": 1.294,
+          "max_ms": 1.294
+        },
+        "create_cpu_user_ms": 60.287,
+        "create_cpu_sys_ms": 8.082,
+        "peak_traced_python_mb": 0.617,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 500,
+      "actual_pdf_pages": 501,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 1114331,
+        "plain_text_bytes": 977452,
+        "extracted_pdf_text_bytes": 1002045,
+        "pdf_extract_scope": "all_pages",
+        "pdf_extract_ms": 2211.675,
+        "character_count": 977452,
+        "token_count_chars_div4": 244363,
+        "token_count_whitespace": 160007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 1002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 3,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 494389,
+        "markdown": 1004838,
+        "html": 1155640,
+        "portable_exdf": 61347,
+        "exdfref": 1455,
+        "exdf_compression_ratio_vs_canonical": 18.164,
+        "exdf_compression_ratio_vs_plaintext": 15.933
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 338.839,
+        "revise_v1_to_v2_ms": 161.423,
+        "warm_reindex_ms": 57.82,
+        "cold_retrieval_ms": 4.574,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 4.209,
+          "p50_ms": 5.434,
+          "mean_ms": 6.429,
+          "p95_ms": 10.585,
+          "p99_ms": 14.76,
+          "max_ms": 14.76
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 18.139,
+          "p50_ms": 18.393,
+          "mean_ms": 21.045,
+          "p95_ms": 26.458,
+          "p99_ms": 26.458,
+          "max_ms": 26.458
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 15.696,
+          "p50_ms": 16.129,
+          "mean_ms": 17.229,
+          "p95_ms": 20.553,
+          "p99_ms": 20.553,
+          "max_ms": 20.553
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.105,
+          "p50_ms": 0.11,
+          "mean_ms": 0.129,
+          "p95_ms": 0.248,
+          "p99_ms": 0.248,
+          "max_ms": 0.248
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 2214.21,
+          "p50_ms": 2260.879,
+          "mean_ms": 2245.468,
+          "p95_ms": 2261.316,
+          "p99_ms": 2261.316,
+          "max_ms": 2261.316
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 2.89,
+          "p50_ms": 3.303,
+          "mean_ms": 3.39,
+          "p95_ms": 4.28,
+          "p99_ms": 4.28,
+          "max_ms": 4.28
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 4.885,
+          "p50_ms": 5.351,
+          "mean_ms": 5.445,
+          "p95_ms": 6.387,
+          "p99_ms": 6.387,
+          "max_ms": 6.387
+        },
+        "create_cpu_user_ms": 314.667,
+        "create_cpu_sys_ms": 12.179,
+        "peak_traced_python_mb": 3.009,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 1000,
+      "actual_pdf_pages": 1001,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 2225835,
+        "plain_text_bytes": 1954954,
+        "extracted_pdf_text_bytes": 1917725,
+        "pdf_extract_scope": "stratified_every_50th_page (21/1001)",
+        "pdf_extract_ms": 224.961,
+        "character_count": 1954954,
+        "token_count_chars_div4": 488739,
+        "token_count_whitespace": 320007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 2002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 5,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 990104,
+        "markdown": 2009341,
+        "html": 2300646,
+        "portable_exdf": 113074,
+        "exdfref": 1456,
+        "exdf_compression_ratio_vs_canonical": 19.685,
+        "exdf_compression_ratio_vs_plaintext": 17.289
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 572.433,
+        "revise_v1_to_v2_ms": 197.369,
+        "warm_reindex_ms": 101.811,
+        "cold_retrieval_ms": 7.38,
+        "warm_retrieval": {
+          "n": 25,
+          "min_ms": 6.465,
+          "p50_ms": 7.227,
+          "mean_ms": 8.014,
+          "p95_ms": 11.209,
+          "p99_ms": 12.801,
+          "max_ms": 12.801
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 10,
+          "min_ms": 28.667,
+          "p50_ms": 33.853,
+          "mean_ms": 33.709,
+          "p95_ms": 38.679,
+          "p99_ms": 38.679,
+          "max_ms": 38.679
+        },
+        "unpack_portable_exdf": {
+          "n": 10,
+          "min_ms": 25.839,
+          "p50_ms": 29.94,
+          "mean_ms": 33.913,
+          "p95_ms": 71.504,
+          "p99_ms": 71.504,
+          "max_ms": 71.504
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 10,
+          "min_ms": 0.095,
+          "p50_ms": 0.103,
+          "mean_ms": 0.152,
+          "p95_ms": 0.357,
+          "p99_ms": 0.357,
+          "max_ms": 0.357
+        },
+        "export_pdf_reportlab": {
+          "n": 3,
+          "min_ms": 3425.222,
+          "p50_ms": 3457.871,
+          "mean_ms": 3652.824,
+          "p95_ms": 4075.379,
+          "p99_ms": 4075.379,
+          "max_ms": 4075.379
+        },
+        "export_markdown": {
+          "n": 5,
+          "min_ms": 6.599,
+          "p50_ms": 9.168,
+          "mean_ms": 9.769,
+          "p95_ms": 13.925,
+          "p99_ms": 13.925,
+          "max_ms": 13.925
+        },
+        "export_html": {
+          "n": 5,
+          "min_ms": 12.287,
+          "p50_ms": 16.25,
+          "mean_ms": 16.696,
+          "p95_ms": 22.308,
+          "p99_ms": 22.308,
+          "max_ms": 22.308
+        },
+        "create_cpu_user_ms": 539.652,
+        "create_cpu_sys_ms": 20.582,
+        "peak_traced_python_mb": 5.999,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 5000,
+      "actual_pdf_pages": 5001,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 11426837,
+        "plain_text_bytes": 10083954,
+        "extracted_pdf_text_bytes": 10336126,
+        "pdf_extract_scope": "stratified_every_50th_page (101/5001)",
+        "pdf_extract_ms": 967.282,
+        "character_count": 10083954,
+        "token_count_chars_div4": 2520989,
+        "token_count_whitespace": 1650007,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 10002,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 22,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 4997590,
+        "markdown": 10364341,
+        "html": 11799646,
+        "portable_exdf": 529544,
+        "exdfref": 1456,
+        "exdf_compression_ratio_vs_canonical": 21.579,
+        "exdf_compression_ratio_vs_plaintext": 19.043
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 3221.999,
+        "revise_v1_to_v2_ms": 1039.612,
+        "warm_reindex_ms": 529.081,
+        "cold_retrieval_ms": 36.134,
+        "warm_retrieval": {
+          "n": 10,
+          "min_ms": 29.8,
+          "p50_ms": 34.587,
+          "mean_ms": 36.575,
+          "p95_ms": 48.448,
+          "p99_ms": 48.448,
+          "max_ms": 48.448
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 3,
+          "min_ms": 197.691,
+          "p50_ms": 200.506,
+          "mean_ms": 200.896,
+          "p95_ms": 204.489,
+          "p99_ms": 204.489,
+          "max_ms": 204.489
+        },
+        "unpack_portable_exdf": {
+          "n": 3,
+          "min_ms": 169.253,
+          "p50_ms": 184.86,
+          "mean_ms": 192.968,
+          "p95_ms": 224.79,
+          "p99_ms": 224.79,
+          "max_ms": 224.79
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 3,
+          "min_ms": 0.124,
+          "p50_ms": 0.137,
+          "mean_ms": 0.185,
+          "p95_ms": 0.292,
+          "p99_ms": 0.292,
+          "max_ms": 0.292
+        },
+        "export_pdf_reportlab": {
+          "n": 1,
+          "min_ms": 27456.324,
+          "p50_ms": 27456.324,
+          "mean_ms": 27456.324,
+          "p95_ms": 27456.324,
+          "p99_ms": 27456.324,
+          "max_ms": 27456.324
+        },
+        "export_markdown": {
+          "n": 2,
+          "min_ms": 35.837,
+          "p50_ms": 35.837,
+          "mean_ms": 37.135,
+          "p95_ms": 38.433,
+          "p99_ms": 38.433,
+          "max_ms": 38.433
+        },
+        "export_html": {
+          "n": 2,
+          "min_ms": 62.091,
+          "p50_ms": 62.091,
+          "mean_ms": 62.211,
+          "p95_ms": 62.33,
+          "p99_ms": 62.33,
+          "max_ms": 62.33
+        },
+        "create_cpu_user_ms": 3092.171,
+        "create_cpu_sys_ms": 156.102,
+        "peak_traced_python_mb": 30.267,
+        "process_max_rss_mb": 585.477
+      }
+    },
+    {
+      "target_pages": 10000,
+      "actual_pdf_pages": 10000,
+      "content_regime": "repetitive_baseline",
+      "document_metrics": {
+        "original_canonical_json_bytes": 22849555,
+        "plain_text_bytes": 20166938,
+        "extracted_pdf_text_bytes": 20674100,
+        "pdf_extract_scope": "stratified_every_50th_page (200/10000)",
+        "pdf_extract_ms": 2430.674,
+        "character_count": 20166938,
+        "token_count_chars_div4": 5041735,
+        "token_count_whitespace": 3299677,
+        "embedded_image_bytes": 5890,
+        "document_objects_count": 20000,
+        "document_revisions_tested": 2,
+        "xlmp_shard_count": 44,
+        "storage_dependencies": {
+          "exdf": "self_contained (zero external dependencies)",
+          "exdfref": "external_repository_required (offline_recoverable=false)"
+        }
+      },
+      "artifact_sizes_bytes": {
+        "pdf_reportlab": 10026687,
+        "markdown": 20727270,
+        "html": 23587293,
+        "portable_exdf": 1047920,
+        "exdfref": 1457,
+        "exdf_compression_ratio_vs_canonical": 21.805,
+        "exdf_compression_ratio_vs_plaintext": 19.245
+      },
+      "execution_telemetry": {
+        "create_and_cold_index_ms": 6726.344,
+        "revise_v1_to_v2_ms": 2044.974,
+        "warm_reindex_ms": 956.648,
+        "cold_retrieval_ms": 48.889,
+        "warm_retrieval": {
+          "n": 10,
+          "min_ms": 46.919,
+          "p50_ms": 48.665,
+          "mean_ms": 50.336,
+          "p95_ms": 54.908,
+          "p99_ms": 54.908,
+          "max_ms": 54.908
+        },
+        "warm_retrieval_nonempty_rate": 1.0,
+        "pack_portable_exdf": {
+          "n": 3,
+          "min_ms": 279.311,
+          "p50_ms": 308.151,
+          "mean_ms": 314.641,
+          "p95_ms": 356.46,
+          "p99_ms": 356.46,
+          "max_ms": 356.46
+        },
+        "unpack_portable_exdf": {
+          "n": 3,
+          "min_ms": 297.645,
+          "p50_ms": 315.591,
+          "mean_ms": 330.015,
+          "p95_ms": 376.809,
+          "p99_ms": 376.809,
+          "max_ms": 376.809
+        },
+        "unpack_error": null,
+        "pack_exdfref": {
+          "n": 3,
+          "min_ms": 0.107,
+          "p50_ms": 0.116,
+          "mean_ms": 0.165,
+          "p95_ms": 0.273,
+          "p99_ms": 0.273,
+          "max_ms": 0.273
+        },
+        "export_pdf_reportlab": {
+          "n": 1,
+          "min_ms": 44828.808,
+          "p50_ms": 44828.808,
+          "mean_ms": 44828.808,
+          "p95_ms": 44828.808,
+          "p99_ms": 44828.808,
+          "max_ms": 44828.808
+        },
+        "export_markdown": {
+          "n": 2,
+          "min_ms": 75.897,
+          "p50_ms": 75.897,
+          "mean_ms": 88.69,
+          "p95_ms": 101.484,
+          "p99_ms": 101.484,
+          "max_ms": 101.484
+        },
+        "export_html": {
+          "n": 2,
+          "min_ms": 167.594,
+          "p50_ms": 167.594,
+          "mean_ms": 168.937,
+          "p95_ms": 170.28,
+          "p99_ms": 170.28,
+          "max_ms": 170.28
+        },
+        "create_cpu_user_ms": 6490.839,
+        "create_cpu_sys_ms": 234.242,
+        "peak_traced_python_mb": 60.392,
+        "process_max_rss_mb": 618.039
+      }
+    }
+  ],
+  "guardrail_ceiling_probes": {
+    "max_blocks_probe": {
+      "limit": 10000,
+      "triggered": true,
+      "error": "Document exceeds 10000 blocks"
+    },
+    "max_canonical_json_probe": {
+      "limit_bytes": 33554432,
+      "triggered": true,
+      "error": "Canonical JSON exceeds 33554432 bytes"
+    }
+  }
+}

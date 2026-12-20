@@ -1,0 +1,236 @@
+{
+  "benchmark_id": "EDT-BENCH-017",
+  "timestamp_utc": "2026-12-12T12:09:38Z",
+  "corpus_stats": {
+    "sections": 50,
+    "plain_text_chars": 69855,
+    "estimated_full_tokens": 17464,
+    "rendered_pdf_pages": 33,
+    "doc_id": "xdf_ind_msa_001",
+    "v1_version_root": "8fb5a45036ce5e4d9b463096f64fb4c3c274168ac08a0af99e0187649703ef8f",
+    "v1_xlmp_root": "e83e7b027247b56f1970db8d4fb66a072201d01a8810af64dda62b7bcf7f51d1",
+    "v2_version_root": "06ef2b6c8b508b1f3986da5ac1bc8dc1a0ea692f915469a15a14b090f149bc7b"
+  },
+  "interoperability_exports": {
+    "markdown": {
+      "latency_ms": 1.11,
+      "size_bytes": 70376,
+      "sha256": "4adf5a52705ba743d547d584c30c98e50389e9dda9c66f60fd1abe9b615fae1d",
+      "version_root_bound": true
+    },
+    "html": {
+      "latency_ms": 1.01,
+      "size_bytes": 80023,
+      "sha256": "c8407c2cca4fd84d28f829a24890d3cd7533519d8fa3e32b6c296943bffca76d",
+      "version_root_bound": true
+    },
+    "docx": {
+      "latency_ms": 45.52,
+      "size_bytes": 41124,
+      "sha256": "e9501998a15a8adcda34ef65e9453d9f1ae799f7b76150fbf64bd052e376a2fe",
+      "version_root_bound": true
+    },
+    "pdf": {
+      "latency_ms": 548.39,
+      "size_bytes": 62303,
+      "sha256": "7b67ed1a9ca1d148ee6b2c313d9a29b4707b0656e98733aa785b674c2004c9c8",
+      "version_root_bound": true,
+      "rendered_pages": 33
+    },
+    "exdf": {
+      "latency_ms": 2.65,
+      "size_bytes": 9738,
+      "sha256": "b70d306ec3f96af5826a5e84201fb3c87cf7c4c9eee8d5be7a3581d5e4cf6e86",
+      "version_root_bound": true
+    },
+    "exdfref": {
+      "latency_ms": 0.87,
+      "size_bytes": 1414,
+      "sha256": "edfbdf5348196256c2c6c48f7a1ed12290590f412a5ffdc20c1ab09bb64d867d",
+      "version_root_bound": true
+    }
+  },
+  "encrypted_portable_xdf": {
+    "pack_ms": 1.49,
+    "unpack_ms": 1.2,
+    "package_bytes": 14156,
+    "offline_recoverable": true,
+    "root_verified": true
+  },
+  "reimports": {
+    "markdown": {
+      "latency_ms": 1.53,
+      "sections_recovered": 52,
+      "original_sha256": "4adf5a52705ba743d547d584c30c98e50389e9dda9c66f60fd1abe9b615fae1d",
+      "lossless_structure": true
+    },
+    "html": {
+      "latency_ms": 0.74,
+      "sections_recovered": 1,
+      "original_sha256": "c8407c2cca4fd84d28f829a24890d3cd7533519d8fa3e32b6c296943bffca76d",
+      "lossless_structure": false
+    },
+    "docx": {
+      "latency_ms": 58.29,
+      "sections_recovered": 50,
+      "original_sha256": "1b32a097e39d608a4979dd4cc76bd41f41a1584392beb90f475d515720b4a0d2",
+      "lossless_structure": true
+    },
+    "pdf": {
+      "latency_ms": 552.92,
+      "sections_recovered": 33,
+      "original_sha256": "7b67ed1a9ca1d148ee6b2c313d9a29b4707b0656e98733aa785b674c2004c9c8",
+      "lossless_structure": false
+    }
+  },
+  "matched_10q_local_harness": {
+    "arm_a_conventional_full_doc": {
+      "model_calls": 10,
+      "prompt_tokens": 174773,
+      "correct": 10,
+      "total_ms": 0.253
+    },
+    "arm_b_xdf_xlmp_gen0": {
+      "model_calls": 10,
+      "prompt_tokens": 5175,
+      "token_reduction_pct": 97.04,
+      "correct": 10,
+      "mean_retrieval_ms": 0.336,
+      "total_ms": 3.678
+    },
+    "arm_c_xdf_xlmp_gen1": {
+      "model_calls": 6,
+      "verified_reuses": 4,
+      "prompt_tokens": 3171,
+      "token_reduction_pct_vs_conv": 98.19,
+      "call_reduction_pct_vs_conv": 40.0,
+      "correct": 10,
+      "total_ms": 24.271
+    },
+    "version_invalidation_check": {
+      "edited_section": "sec_014",
+      "v2_decision": "ADMIT_VERIFIED_COGNITION",
+      "v2_model_invoked": true,
+      "v2_answer": "$4,000,000 USD per incident / $10,000,000 USD annual aggregate",
+      "stale_lease_reused": false
+    }
+  },
+  "live_vanguard_pro_exergycode_probes": {
+    "conventional_full_50sec": {
+      "returncode": 1,
+      "wall_ms": 15042.49,
+      "architecture": "gen0",
+      "session_id": null,
+      "response": "",
+      "usage": {},
+      "monetary": {},
+      "termination_state": null,
+      "stderr_summary": " xLMP context firewall blocked outbound request before HTTP transmission (stage=local_context_firewall, outboundHttpAttempted=false, policy=standard, taskProfile=recon, estimated=21255 > ceiling=8192; breakdown: immutableSys=258, protocol=36, optionalSys=0, framing=12, toolSchemas=197 [2/47], workflow=232, vmn=0, activeTurn=19507, safetyMargin=1013). (traceId: e83b8ba9-5816-4cc4-8917-c3f990359fc7)"
+    },
+    "conventional_15sec_subset": {
+      "returncode": 0,
+      "wall_ms": 19352.5,
+      "architecture": "gen0",
+      "session_id": "sess_ebfb6ea3-ede8-44ba-b3cc-2ba4c406538f",
+      "response": "The aggregate liability cap per incident is $2,500,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 6072,
+        "outputTokens": 20,
+        "totalTokens": 6092,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 24608000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0246 (managed)",
+        "currentTurnCostNanoUsd": 24608000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 24608000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "termination_state": "completed",
+      "stderr_summary": ""
+    },
+    "xdf_xlmp_section_context_gen0": {
+      "returncode": 0,
+      "wall_ms": 16113.57,
+      "architecture": "gen0",
+      "session_id": "sess_efe2845d-8d96-4989-9430-57748b76d19e",
+      "response": "The aggregate liability cap per incident is $2,500,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 1402,
+        "outputTokens": 20,
+        "totalTokens": 1422,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 5928000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0059 (managed)",
+        "currentTurnCostNanoUsd": 5928000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 5928000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "termination_state": "completed",
+      "stderr_summary": ""
+    },
+    "xdf_xlmp_section_context_gen1": {
+      "returncode": 0,
+      "wall_ms": 16402.77,
+      "architecture": "gen1",
+      "session_id": "sess_a3f9ff7f-1125-4c28-9b5b-d761298e0146",
+      "response": "The aggregate liability cap per incident is $2,500,000 USD.",
+      "usage": {
+        "source": "provider",
+        "modelRequestCount": 1,
+        "inputTokens": 1402,
+        "outputTokens": 20,
+        "totalTokens": 1422,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "webFetchRequests": 0,
+        "webSearchRequests": 0
+      },
+      "monetary": {
+        "sessionCostNanoUsd": 5928000,
+        "sessionCostStatus": "MANAGED_COST",
+        "sessionCostFormatted": "$0.0059 (managed)",
+        "currentTurnCostNanoUsd": 5928000,
+        "currentTurnCostStatus": "MANAGED_COST",
+        "currentTurnReceiptCount": 1,
+        "lastTurnTerminationState": "completed",
+        "exergynetManagedCostNanoUsd": 5928000,
+        "externalByokCostNanoUsd": 0,
+        "unknownCostRequests": 0
+      },
+      "termination_state": "completed",
+      "stderr_summary": ""
+    },
+    "xdf_gen1_warm_reuse_local": {
+      "model_calls": 0,
+      "input_tokens": 0,
+      "cost_usd": 0.0,
+      "note": "Verified lease reuse executes without external model invocation once admitted for identical version_root & section_roots."
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "EDT-PUB-STD-001-v1.2",
+  "benchmark_id": "EDT-BENCH-023",
+  "title": "Matched SGF vs. ExergyNet (xLMP GEN0 & DEL) Competitive Qualification on RULER (4K-4M)",
+  "resource_type": {
+    "edt_object_class": "benchmark_dataset",
+    "zenodo_type": "dataset",
+    "zenodo_subtype": null,
+    "datacite_general": "Dataset",
+    "schema_org_type": "Dataset"
+  },
+  "publication_version": "1.0.0",
+  "qualification_status": "QUALIFIED_WITH_LIMITATIONS",
+  "publication_date": "2026-12-20",
+  "attribution": {
+    "creators": [
+      {
+        "name": "Ezumba, Seven",
+        "name_type": "Personal",
+        "affiliation": "ExergyNet Research, EDT INC, Indianapolis, IN, USA",
+        "orcid": "0009-0008-4212-1739",
+        "role": "ScientificAuthor"
+      },
+      {
+        "name": "EDT INC",
+        "name_type": "Organizational",
+        "affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+        "role": "InstitutionalCreator"
+      }
+    ],
+    "institutional_affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+    "publisher": "ExergyNet Research",
+    "research_brand": "ExergyNet Research",
+    "external_engagement_entity": "EDT INC",
+    "contact_email": "ai@exergynet.org"
+  },
+  "scientific_abstract": {
+    "paragraphs": [
+      "We evaluate ExergyNet bounded external memory (xLMP GEN0) and deterministic native routing (DEL) against matched Tesla T4 Full-KV and published Semantic Gravity Fields (SGF) baselines across all 715 NVIDIA/RULER samples spanning 4,096 to 4,194,304 tokens using identical Gemma 4 E2B Q8_0 weights and greedy decoding.",
+      "In fresh end-to-end confirmatory execution across 715 samples, Native DEL plus xLMP achieved 93.71% macro accuracy (95% CI [92.31, 95.10]) versus 80.14% historical GEN0 and 85.34% vendor-reported SGF, resolving 165/165 deterministic tasks (cwe, fwe, vt) with zero model calls and 440/440 8-NIAH samples at 100.00% accuracy while reducing total prompt tokens by 243.3x versus SGF. On 337 completed within-hardware Tesla T4 samples (4K-128K), DEL plus xLMP scored 94.96% versus 85.23% Full-KV with 20.01x lower GPU energy.",
+      "Key limitations are preserved: open-ended QA trailed SGF (qa_1 70.91% vs 81.82%; qa_2 47.27% vs 52.73%), 259/715 samples matched SGF input hashes byte-for-byte, SGF ran on an RTX 5070 Ti rather than a T4, and separate 35-snapshot GEN1 reuse results (93.71%, 14.56 ms) exclude open-ended RULER bypasses."
+    ],
+    "html": "<p>We evaluate ExergyNet bounded external memory (xLMP GEN0) and deterministic native routing (DEL) against matched Tesla T4 Full-KV and published Semantic Gravity Fields (SGF) baselines across all 715 NVIDIA/RULER samples spanning 4,096 to 4,194,304 tokens using identical Gemma 4 E2B Q8_0 weights and greedy decoding.</p>\n\n<p>In fresh end-to-end confirmatory execution across 715 samples, Native DEL plus xLMP achieved 93.71% macro accuracy (95% CI [92.31, 95.10]) versus 80.14% historical GEN0 and 85.34% vendor-reported SGF, resolving 165/165 deterministic tasks (cwe, fwe, vt) with zero model calls and 440/440 8-NIAH samples at 100.00% accuracy while reducing total prompt tokens by 243.3x versus SGF. On 337 completed within-hardware Tesla T4 samples (4K-128K), DEL plus xLMP scored 94.96% versus 85.23% Full-KV with 20.01x lower GPU energy.</p>\n\n<p>Key limitations are preserved: open-ended QA trailed SGF (qa_1 70.91% vs 81.82%; qa_2 47.27% vs 52.73%), 259/715 samples matched SGF input hashes byte-for-byte, SGF ran on an RTX 5070 Ti rather than a T4, and separate 35-snapshot GEN1 reuse results (93.71%, 14.56 ms) exclude open-ended RULER bypasses.</p>",
+    "plain_text": "We evaluate ExergyNet bounded external memory (xLMP GEN0) and deterministic native routing (DEL) against matched Tesla T4 Full-KV and published Semantic Gravity Fields (SGF) baselines across all 715 NVIDIA/RULER samples spanning 4,096 to 4,194,304 tokens using identical Gemma 4 E2B Q8_0 weights and greedy decoding.\n\nIn fresh end-to-end confirmatory execution across 715 samples, Native DEL plus xLMP achieved 93.71% macro accuracy (95% CI [92.31, 95.10]) versus 80.14% historical GEN0 and 85.34% vendor-reported SGF, resolving 165/165 deterministic tasks (cwe, fwe, vt) with zero model calls and 440/440 8-NIAH samples at 100.00% accuracy while reducing total prompt tokens by 243.3x versus SGF. On 337 completed within-hardware Tesla T4 samples (4K-128K), DEL plus xLMP scored 94.96% versus 85.23% Full-KV with 20.01x lower GPU energy.\n\nKey limitations are preserved: open-ended QA trailed SGF (qa_1 70.91% vs 81.82%; qa_2 47.27% vs 52.73%), 259/715 samples matched SGF input hashes byte-for-byte, SGF ran on an RTX 5070 Ti rather than a T4, and separate 35-snapshot GEN1 reuse results (93.71%, 14.56 ms) exclude open-ended RULER bypasses.",
+    "word_count": 168,
+    "justified_length_exception": false
+  },
+  "keywords": [
+    "ExergyNet",
+    "xLMP",
+    "RULER",
+    "long-context",
+    "deterministic routing",
+    "energy efficiency",
+    "EDT-BENCH-023"
+  ],
+  "license": {
+    "primary_spdx": "CC-BY-4.0",
+    "commercial_eligible": true,
+    "third_party_attributions": []
+  },
+  "identifiers": {
+    "zenodo_id": "25440973",
+    "doi": "10.5281/zenodo.25440973",
+    "concept_doi": "10.5281/zenodo.25440972",
+    "nlm_dataset_id": null,
+    "canonical_url": "https://exergynet.org/benchmarks/edt-bench-023/",
+    "github_url": "https://github.com/ezumba/exergynet-research/tree/main/benchmarks/EDT-BENCH-023",
+    "huggingface_url": null,
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.24685204",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Dataset"
+      },
+      {
+        "identifier": "10.5281/zenodo.24901532",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Dataset"
+      }
+    ]
+  },
+  "citation": {
+    "preferred_citation": "Ezumba, Seven, & EDT INC (2026). Matched SGF vs. ExergyNet (xLMP GEN0 & DEL) Competitive Qualification on RULER (4K-4M). ExergyNet Research / EDT INC. DOI: 10.5281/zenodo.25440973.",
+    "bibtex_key": "edt_25440973"
+  },
+  "research_objects": [
+    "scientific_abstract",
+    "research_report",
+    "benchmark_dataset",
+    "evaluation_methodology",
+    "machine_readable_metadata",
+    "citation_information"
+  ],
+  "limitations": [
+    "RULER byte-for-byte input_sha256 parity is 259/715 (397/715 reference parity) due to essay-corpus drift and 1-token rounding.",
+    "Open-ended semantic QA trailed SGF (qa_1 70.91% vs 81.82%; qa_2 47.27% vs 52.73% and -1.82 pp vs GEN0 49.09%); GEN0 without DEL scored 5.27% on cwe.",
+    "Cross-hardware boundary: SGF ran on desktop RTX 5070 Ti vs cloud Tesla T4; matched T4 Full-KV halted at 348/390 (11/23 128K timeouts, OOM >=256K).",
+    "Separate 35-snapshot GEN1 track (93.71%, 14.56 ms, 0 calls) is never blended into 715 macro; production GEN1 sidecar uses MODEL_ONLY_BYPASS on open RULER queries.",
+    "Zero model calls on 165 CPU samples accounts separately for CPU execution and 5.984 GiB peak temp disk; no universal claim asserted."
+  ],
+  "scientific_integrity": {
+    "status": "CANONICAL_CURRENT",
+    "universal_claim": false,
+    "negative_findings_preserved": true,
+    "supersedes_dois": []
+  },
+  "artifacts": [
+    {
+      "filename": "COMPARATIVE_METRICS.json",
+      "sha256": "f622975dc07ad0f7de2acc3a3f1356f4b63c4e6079de50aa3c097751eedc4979",
+      "size_bytes": 18158,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "EDT_BENCH_023_PUBLIC_MANUSCRIPT.md",
+      "sha256": "8b7055e8244f26f795f8f3dc9999e1e3ede09484bbf47318123afe9b70aac285",
+      "size_bytes": 2115,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "EVIDENCE_SUMMARY.json",
+      "sha256": "630716c7fe02829d5ea89f66c6432fdd161fce5d4c132bcde74e17d582416cfa",
+      "size_bytes": 2180,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "EXACT_MATCHED_COHORT_METRICS.json",
+      "sha256": "0223da8becbe9d814deebff3bebd0f56cb467878a01779ee9331efc6989c1de7",
+      "size_bytes": 4743,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "8b7055e8244f26f795f8f3dc9999e1e3ede09484bbf47318123afe9b70aac285",
+      "size_bytes": 2115,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "RESOURCE_ACCOUNTING.json",
+      "sha256": "3a8a596684bc9a5e44be798284ef30cad6119a6e353dc0ba0e1e3f127cdd89f1",
+      "size_bytes": 2455,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "SANITIZED_DEL_06_RESULTS_715.jsonl.gz",
+      "sha256": "cd11d86a29db862ace25590803a0380a4d97a8ece92e72eb3c3d97dac676bd2d",
+      "size_bytes": 201188,
+      "object_class": "benchmark_dataset"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "ExergyNet XDF Extended Multi-Document Qualification (500-Page Corpus, Heterogeneous Classes, and Latency Distributions)",
+  "description": "We report standalone empirical qualification results for EDT-BENCH-018 evaluating ExergyNet XDF on a 500-page engineering manual (1,913,937 characters, 478,485 estimated tokens) alongside scanned PDFs, image-heavy blobs, multilingual text, OMML equations, and a 24-query matched comparison.\n\nAcross n=5 repeated exports, portable .exdf packaging completed in 40.315 ms median (83,641 bytes) and .exdfref in 19.844 ms median (1,453 bytes). In the 24-query 500-page harness, XDF GEN0 Top-3 reduced prompt tokens by 39.05% versus BM25 Top-5 (68,816 vs 112,904 tokens) and XDF GEN1 reduced prompt tokens by 69.52% (34,408 tokens, 50.0% fewer calls) with 24/24 accuracy and verified cross-tenant and revision invalidation. In live Vanguard Pro 500-page probes, XDF reduced input tokens by 29.16% (4,556 vs 6,431) and exact nanoUSD cost by 28.6741% (USD 0.018656 vs USD 0.026156).\n\nAudited amendments and envelope bounds are preserved explicitly: the 128K full-context Arm A baseline was analytical rather than executed (truncation would drop 9/12 late-manual targets), BM25/TF-IDF latency included per-query chunk re-tokenization unlike pre-indexed FTS5, and physical energy telemetry was ENERGY_NOT_OBSERVABLE.",
+  "datePublished": "2026-12-20",
+  "version": "1.0.0",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Ezumba, Seven",
+      "sameAs": "https://orcid.org/0009-0008-4212-1739",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "EDT INC",
+      "url": "https://exergynet.org"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "ExergyNet Research",
+    "url": "https://exergynet.org"
+  },
+  "keywords": [
+    "ExergyNet",
+    "XDF",
+    "500-page corpus",
+    "BM25",
+    "latency distribution",
+    "multilingual",
+    "EDT-BENCH-018"
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.25440977",
+  "sameAs": "https://doi.org/10.5281/zenodo.25440977",
+  "url": "https://exergynet.org/benchmarks/edt-bench-018/",
+  "license": "CC-BY-4.0"
+}

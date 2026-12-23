@@ -1,0 +1,121 @@
+{
+  "data": {
+    "type": "dois",
+    "attributes": {
+      "doi": "10.5281/zenodo.25440872",
+      "prefix": "10.5281",
+      "suffix": "zenodo.25440872",
+      "identifiers": [
+        {
+          "identifier": "EDT-BILI-EXTERNAL-002",
+          "identifierType": "EDT_BENCHMARK_ID"
+        }
+      ],
+      "creators": [
+        {
+          "name": "Ezumba, Seven",
+          "nameType": "Personal",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, EDT INC, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": [
+            {
+              "nameIdentifier": "https://orcid.org/0009-0008-4212-1739",
+              "nameIdentifierScheme": "ORCID",
+              "schemeUri": "https://orcid.org"
+            }
+          ]
+        },
+        {
+          "name": "EDT INC",
+          "nameType": "Organizational",
+          "affiliation": [
+            {
+              "name": "ExergyNet Research, Indianapolis, IN, USA"
+            }
+          ],
+          "nameIdentifiers": []
+        }
+      ],
+      "titles": [
+        {
+          "title": "The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations"
+        }
+      ],
+      "publisher": "ExergyNet Research",
+      "publicationYear": 2026,
+      "subjects": [
+        {
+          "subject": "Bounded Information-Load Intelligence"
+        },
+        {
+          "subject": "BILI"
+        },
+        {
+          "subject": "ExergyNet"
+        },
+        {
+          "subject": "xLMP"
+        },
+        {
+          "subject": "EPIES-001"
+        },
+        {
+          "subject": "Billion-Token Scaling"
+        },
+        {
+          "subject": "GPU"
+        },
+        {
+          "subject": "Cloud TPU"
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-23",
+          "dateType": "Issued"
+        }
+      ],
+      "language": "en",
+      "types": {
+        "resourceTypeGeneral": "Report",
+        "resourceType": "research_report"
+      },
+      "relatedIdentifiers": [
+        {
+          "relatedIdentifier": "10.5281/zenodo.25440871",
+          "relatedIdentifierType": "DOI",
+          "relationType": "IsVersionOf",
+          "resourceTypeGeneral": "Report"
+        },
+        {
+          "relatedIdentifier": "10.5281/zenodo.25440973",
+          "relatedIdentifierType": "DOI",
+          "relationType": "References",
+          "resourceTypeGeneral": "Dataset"
+        },
+        {
+          "relatedIdentifier": "10.5281/zenodo.24763046",
+          "relatedIdentifierType": "DOI",
+          "relationType": "References",
+          "resourceTypeGeneral": "Text"
+        }
+      ],
+      "version": "2.0.0",
+      "descriptions": [
+        {
+          "description": "Contemporary language-model deployments commonly assume that expanding the external information domain N accessible to an inference system requires proportionally expanding active model context K and accelerator memory. We formalize Bounded Information-Load Intelligence (BILI) and evaluate its empirical scaling over an adversarial domain expanded 129.36x from 8,293,006 to 1,072,766,383 verified tiktoken cl100k_base BPE tokens.\n\nAcross the five-point scaling ladder, pre-inference staged context K_staged expanded by only 1.024x (+2.4%, 749.78 to 767.77 tokens; OLS alpha_K = 0.0048, 95% CI [-0.0078, 0.0175]), while warm retrieval stayed within 7.23 to 12.03 ms (p50) and 11.40 to 28.91 ms (p95). In complete single-accelerator evaluation on NVIDIA A10G (Gemma-4-E2B-it-Q8_0, 1,490 prompts), positive 1B holdout correctness reached 996/1,000 (0.9960, 95% CI [0.9898, 0.9984]) at 925.21 mean actual prompt tokens alongside 100/100 raw absent-information abstention and 200/200 governed abstention. Across a matched 150-prompt cohort spanning NVIDIA T4, A10G, and L40S (Q8_0) and Google Cloud TPU v5e and TPU v6e Trillium (BF16_XLA via vllm_tpu), all five configurations achieved 60/60 (1.0000) 1B holdout correctness at 924.25 mean prompt tokens, with holdout mean inference latency accelerating 6.50x from 256.75 ms (T4) to 39.51 ms (TPU v6e).\n\nDisclosed boundaries are preserved verbatim: frozen v2 scored 0/100 empty-context retrieval gates on Q5_ABSENT (0 target-entity leaks, remediated in isolated v3); GPU Q8_0 and TPU BF16_XLA differ in precision; NVML covers 50 ms query-window GPU board energy only while TPU guest-VM telemetry is UNAVAILABLE_ON_TPU_GUEST_VM; TPU v7 Ironwood is NOT_LISTED_BLOCKED; asymptotic N to infinity remains unproved; external replication is pending; and 10B break-point testing remains unexecuted.",
+          "descriptionType": "Abstract"
+        }
+      ],
+      "rightsList": [
+        {
+          "rights": "CC-BY-4.0",
+          "rightsIdentifier": "CC-BY-4.0"
+        }
+      ]
+    }
+  }
+}

@@ -19,6 +19,12 @@ All four affected benchmark campaigns completed live corrective execution, cross
 
 ## Historical & Foundational Research Papers
 
+### BILI Billion-Token Cross-Architecture Study (2026-12-23)
+
+- **EDT-BILI-EXTERNAL-002 (`10.5281/zenodo.25440872`):** The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations -- `1.073B` BPE domain, `1.024x` `K_staged`, `996/1,000` (`0.9960`) A10G holdout (`925.21` PT), `60/60` matched holdout across NVIDIA T4/A10G/L40S (`Q8_0`) & Google Cloud TPU v5e/v6e (`BF16_XLA`, `39.51 ms` on v6e). [PDF](publications/BILI-1B-2026/EDT_BILI_EXTERNAL_POSITION_PAPER_V2.pdf) · [Brief](publications/BILI-1B-2026/EDT_BILI_RESEARCH_BRIEF_V2.pdf) · [Web](https://exergynet.org/research/bili/) · [HF](https://huggingface.co/datasets/exergynet/ExergyNet-BILI-1B-Cross-Architecture)
+
+---
+
 ### GEN1 Scientific Research Portfolio & EPIES-001 Track F (2026-12-06)
 
 Four pre-registered GEN1 manuscripts and sanitized supporting bundles published under strict `WHAT-not-HOW` boundaries (USPTO Prov. 64/213,152), preserving all negative gates (`PCQ R1` and `ACQ-003 3B`) and physical telemetry boundaries (`ENERGY_NOT_OBSERVABLE` in PCQ; `ACQ-L1` GPU-board NVML only in ACQ; `ACQ-L2` CPU RAPL/BMC/PDU `UNAVAILABLE_CLOUD_VM`):

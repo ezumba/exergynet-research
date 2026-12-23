@@ -1,0 +1,10 @@
+{
+  "datmm_version": "6.0.0",
+  "compatible": true,
+  "dataset_catalog_eligible": false,
+  "plain_text_word_count": 250,
+  "errors": [],
+  "warnings": [
+    "NON_DATASET_RESOURCE_TYPE_PRESERVED:Report"
+  ]
+}

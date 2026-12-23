@@ -1,0 +1,353 @@
+{
+  "schema_version": "EDT-PUB-STD-001-v1.2",
+  "benchmark_id": "EDT-BILI-EXTERNAL-002",
+  "title": "The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations",
+  "resource_type": {
+    "edt_object_class": "research_report",
+    "zenodo_type": "publication",
+    "zenodo_subtype": "article",
+    "datacite_general": "Report",
+    "schema_org_type": "ScholarlyArticle"
+  },
+  "publication_version": "2.0.0",
+  "qualification_status": "QUALIFIED_WITH_LIMITATIONS",
+  "publication_date": "2026-12-23",
+  "attribution": {
+    "creators": [
+      {
+        "name": "Ezumba, Seven",
+        "name_type": "Personal",
+        "affiliation": "ExergyNet Research, EDT INC, Indianapolis, IN, USA",
+        "orcid": "0009-0008-4212-1739",
+        "role": "ScientificAuthor"
+      },
+      {
+        "name": "EDT INC",
+        "name_type": "Organizational",
+        "affiliation": "ExergyNet Research, Indianapolis, IN, USA",
+        "role": "InstitutionalCreator"
+      }
+    ],
+    "institutional_affiliation": "ExergyNet Research, EDT INC, Indianapolis, IN, USA",
+    "publisher": "ExergyNet Research",
+    "research_brand": "ExergyNet Research",
+    "external_engagement_entity": "EDT INC",
+    "contact_email": "ai@exergynet.org"
+  },
+  "scientific_abstract": {
+    "paragraphs": [
+      "Contemporary language-model deployments commonly assume that expanding the external information domain N accessible to an inference system requires proportionally expanding active model context K and accelerator memory. We formalize Bounded Information-Load Intelligence (BILI) and evaluate its empirical scaling over an adversarial domain expanded 129.36x from 8,293,006 to 1,072,766,383 verified tiktoken cl100k_base BPE tokens.",
+      "Across the five-point scaling ladder, pre-inference staged context K_staged expanded by only 1.024x (+2.4%, 749.78 to 767.77 tokens; OLS alpha_K = 0.0048, 95% CI [-0.0078, 0.0175]), while warm retrieval stayed within 7.23 to 12.03 ms (p50) and 11.40 to 28.91 ms (p95). In complete single-accelerator evaluation on NVIDIA A10G (Gemma-4-E2B-it-Q8_0, 1,490 prompts), positive 1B holdout correctness reached 996/1,000 (0.9960, 95% CI [0.9898, 0.9984]) at 925.21 mean actual prompt tokens alongside 100/100 raw absent-information abstention and 200/200 governed abstention. Across a matched 150-prompt cohort spanning NVIDIA T4, A10G, and L40S (Q8_0) and Google Cloud TPU v5e and TPU v6e Trillium (BF16_XLA via vllm_tpu), all five configurations achieved 60/60 (1.0000) 1B holdout correctness at 924.25 mean prompt tokens, with holdout mean inference latency accelerating 6.50x from 256.75 ms (T4) to 39.51 ms (TPU v6e).",
+      "Disclosed boundaries are preserved verbatim: frozen v2 scored 0/100 empty-context retrieval gates on Q5_ABSENT (0 target-entity leaks, remediated in isolated v3); GPU Q8_0 and TPU BF16_XLA differ in precision; NVML covers 50 ms query-window GPU board energy only while TPU guest-VM telemetry is UNAVAILABLE_ON_TPU_GUEST_VM; TPU v7 Ironwood is NOT_LISTED_BLOCKED; asymptotic N to infinity remains unproved; external replication is pending; and 10B break-point testing remains unexecuted."
+    ],
+    "html": "<p>Contemporary language-model deployments commonly assume that expanding the external information domain N accessible to an inference system requires proportionally expanding active model context K and accelerator memory. We formalize Bounded Information-Load Intelligence (BILI) and evaluate its empirical scaling over an adversarial domain expanded 129.36x from 8,293,006 to 1,072,766,383 verified tiktoken cl100k_base BPE tokens.</p>\n\n<p>Across the five-point scaling ladder, pre-inference staged context K_staged expanded by only 1.024x (+2.4%, 749.78 to 767.77 tokens; OLS alpha_K = 0.0048, 95% CI [-0.0078, 0.0175]), while warm retrieval stayed within 7.23 to 12.03 ms (p50) and 11.40 to 28.91 ms (p95). In complete single-accelerator evaluation on NVIDIA A10G (Gemma-4-E2B-it-Q8_0, 1,490 prompts), positive 1B holdout correctness reached 996/1,000 (0.9960, 95% CI [0.9898, 0.9984]) at 925.21 mean actual prompt tokens alongside 100/100 raw absent-information abstention and 200/200 governed abstention. Across a matched 150-prompt cohort spanning NVIDIA T4, A10G, and L40S (Q8_0) and Google Cloud TPU v5e and TPU v6e Trillium (BF16_XLA via vllm_tpu), all five configurations achieved 60/60 (1.0000) 1B holdout correctness at 924.25 mean prompt tokens, with holdout mean inference latency accelerating 6.50x from 256.75 ms (T4) to 39.51 ms (TPU v6e).</p>\n\n<p>Disclosed boundaries are preserved verbatim: frozen v2 scored 0/100 empty-context retrieval gates on Q5_ABSENT (0 target-entity leaks, remediated in isolated v3); GPU Q8_0 and TPU BF16_XLA differ in precision; NVML covers 50 ms query-window GPU board energy only while TPU guest-VM telemetry is UNAVAILABLE_ON_TPU_GUEST_VM; TPU v7 Ironwood is NOT_LISTED_BLOCKED; asymptotic N to infinity remains unproved; external replication is pending; and 10B break-point testing remains unexecuted.</p>",
+    "plain_text": "Contemporary language-model deployments commonly assume that expanding the external information domain N accessible to an inference system requires proportionally expanding active model context K and accelerator memory. We formalize Bounded Information-Load Intelligence (BILI) and evaluate its empirical scaling over an adversarial domain expanded 129.36x from 8,293,006 to 1,072,766,383 verified tiktoken cl100k_base BPE tokens.\n\nAcross the five-point scaling ladder, pre-inference staged context K_staged expanded by only 1.024x (+2.4%, 749.78 to 767.77 tokens; OLS alpha_K = 0.0048, 95% CI [-0.0078, 0.0175]), while warm retrieval stayed within 7.23 to 12.03 ms (p50) and 11.40 to 28.91 ms (p95). In complete single-accelerator evaluation on NVIDIA A10G (Gemma-4-E2B-it-Q8_0, 1,490 prompts), positive 1B holdout correctness reached 996/1,000 (0.9960, 95% CI [0.9898, 0.9984]) at 925.21 mean actual prompt tokens alongside 100/100 raw absent-information abstention and 200/200 governed abstention. Across a matched 150-prompt cohort spanning NVIDIA T4, A10G, and L40S (Q8_0) and Google Cloud TPU v5e and TPU v6e Trillium (BF16_XLA via vllm_tpu), all five configurations achieved 60/60 (1.0000) 1B holdout correctness at 924.25 mean prompt tokens, with holdout mean inference latency accelerating 6.50x from 256.75 ms (T4) to 39.51 ms (TPU v6e).\n\nDisclosed boundaries are preserved verbatim: frozen v2 scored 0/100 empty-context retrieval gates on Q5_ABSENT (0 target-entity leaks, remediated in isolated v3); GPU Q8_0 and TPU BF16_XLA differ in precision; NVML covers 50 ms query-window GPU board energy only while TPU guest-VM telemetry is UNAVAILABLE_ON_TPU_GUEST_VM; TPU v7 Ironwood is NOT_LISTED_BLOCKED; asymptotic N to infinity remains unproved; external replication is pending; and 10B break-point testing remains unexecuted.",
+    "word_count": 250,
+    "justified_length_exception": false
+  },
+  "keywords": [
+    "Bounded Information-Load Intelligence",
+    "BILI",
+    "ExergyNet",
+    "xLMP",
+    "EPIES-001",
+    "Billion-Token Scaling",
+    "GPU",
+    "Cloud TPU"
+  ],
+  "license": {
+    "primary_spdx": "CC-BY-4.0",
+    "commercial_eligible": true,
+    "third_party_attributions": []
+  },
+  "identifiers": {
+    "zenodo_id": "25440872",
+    "doi": "10.5281/zenodo.25440872",
+    "concept_doi": "10.5281/zenodo.25440871",
+    "nlm_dataset_id": null,
+    "canonical_url": "https://exergynet.org/research/bili/",
+    "github_url": "https://github.com/ezumba/exergynet-research/tree/main/publications/BILI-1B-2026",
+    "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-BILI-1B-Cross-Architecture",
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.25440871",
+        "scheme": "doi",
+        "relation_type": "IsVersionOf",
+        "resource_type_general": "Report"
+      },
+      {
+        "identifier": "10.5281/zenodo.25440973",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Dataset"
+      },
+      {
+        "identifier": "10.5281/zenodo.24763046",
+        "scheme": "doi",
+        "relation_type": "References",
+        "resource_type_general": "Text"
+      }
+    ]
+  },
+  "citation": {
+    "preferred_citation": "Ezumba, Seven, & EDT INC (2026). The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations. ExergyNet Research / EDT INC. DOI: 10.5281/zenodo.25440872.",
+    "bibtex_key": "edt_25440872"
+  },
+  "research_objects": [
+    "scientific_abstract",
+    "research_report",
+    "benchmark_dataset",
+    "evaluation_methodology",
+    "machine_readable_metadata",
+    "citation_information"
+  ],
+  "limitations": [
+    "Asymptotic scaling as N approaches infinity is not proved; finite observations up to 1.073B BPE tokens support near-constant context over the tested regime only.",
+    "Frozen v2 failed the strict empty-context retrieval gate on Q5_ABSENT (0/100; 0 target-entity leaks; 999/1,100 = 0.9082 overall retrieval), remediated separately in isolated v3 (200/200 governed abstention on A10G; 19/20 raw on T4/L40S).",
+    "NVIDIA GPUs executed Gemma-4-E2B-it-Q8_0 GGUF while Google Cloud TPUs executed BF16_XLA via vllm_tpu 0.35.0; precision differences are preserved.",
+    "NVML 50 ms trapezoidal energy covers GPU board power over per-query HTTP windows only (excludes CPU/RAM/NVMe/PSU/idle); TPU energy is UNAVAILABLE_ON_TPU_GUEST_VM.",
+    "TPU v7 Ironwood is NOT_LISTED_BLOCKED across 87 GCP locations; L4/A100/H100/B200/Rubin remain unexecuted; multi-seed replications are internal only; external replication is pending; 10B break-point testing remains unexecuted."
+  ],
+  "scientific_integrity": {
+    "status": "CANONICAL_CURRENT",
+    "universal_claim": false,
+    "negative_findings_preserved": true,
+    "supersedes_dois": []
+  },
+  "artifacts": [
+    {
+      "filename": "BILI_ANNOUNCEMENT.md",
+      "sha256": "6dcbc840a473f158e961c51cc169fb009a8b367e0fd7f285e0f8203df5724509",
+      "size_bytes": 1323,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "CITATION.cff",
+      "sha256": "a5c7ec8162fd1d95a5d3b3426e084b8043891d78e4351498fff54b12853024a3",
+      "size_bytes": 530,
+      "object_class": "citation_information"
+    },
+    {
+      "filename": "DATACITE.json",
+      "sha256": "98b14921580daf043d56e6bcebe8ea7791511bc8541627538f6edbfa023054b8",
+      "size_bytes": 4832,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "DATMM_COMPATIBILITY.json",
+      "sha256": "23d2c8b65a79068b6648c78784eb0bf4feb0c6ee4129fbb8631b7602dcebda96",
+      "size_bytes": 208,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "EDT_BILI_EXTERNAL_POSITION_PAPER_V2.md",
+      "sha256": "7850d3f0353dcf553adb6823f6a3f5f14f556486426f838b0b52dae4fe50e1e2",
+      "size_bytes": 9618,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "EDT_BILI_EXTERNAL_POSITION_PAPER_V2.pdf",
+      "sha256": "57396dcceebcdda73a6fb760a543ca958aaf566241f4cdc8f30b9ab67598b412",
+      "size_bytes": 2190963,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "EDT_BILI_RESEARCH_BRIEF_V2.pdf",
+      "sha256": "26a2563ad8379c927f0880781eab6a8c86bf9d255ee722ba42cd82b1001f0fb0",
+      "size_bytes": 911495,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "5865b782b2a5b93110d13f03e869f5340355269b7fda23e4a005097efc729575",
+      "size_bytes": 2067,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "SCHEMA_ORG.jsonld",
+      "sha256": "ffb35c1589c68995d06ec1f439fdb19d9e83314355ffcc91c8db762ddedfc90f",
+      "size_bytes": 3007,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "data/a10g_1490_cohort_summary.csv",
+      "sha256": "0db284afd7a10da673b67fd4e040eb0ec7ca1e075f7b83d2fb96dbcc57eb9a4b",
+      "size_bytes": 511,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/a10g_1490_cohort_summary.json",
+      "sha256": "06239f99707660fa49d59e7ba4e859301627e4703f53b144152eac692d59888a",
+      "size_bytes": 1744,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/cross_architecture_150_matrix.csv",
+      "sha256": "74e84f62b4e829b76db50dd844f8e35c20e95a94ae465c02b7fd67d58231db19",
+      "size_bytes": 942,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/cross_architecture_150_matrix.json",
+      "sha256": "8f2be909d759ee4c2e38637b4efd43d7d9f0ed2b15e90071ad30ba5f75c71223",
+      "size_bytes": 3481,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/replication_and_baselines.csv",
+      "sha256": "d6759ecdb2ccc9fab3d4622f17b8e14ac0cbda567b1fe0e0f4557014d06d5e14",
+      "size_bytes": 639,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/replication_and_baselines.json",
+      "sha256": "1325b18caf52926c13d752121847d3c6c8762b16a61c278078d62ea7adf59e88",
+      "size_bytes": 1685,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/scaling_ladder_5pt.csv",
+      "sha256": "81fd6e3e746fcd7d405817bbb029a111139c46baceb69e79d921cf812dae9ea5",
+      "size_bytes": 611,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "data/scaling_ladder_5pt.json",
+      "sha256": "7a3d6cc943f166b27161bd695bd3d398f0d9e663230e53851f7187653ce84943",
+      "size_bytes": 4876,
+      "object_class": "benchmark_dataset"
+    },
+    {
+      "filename": "docs/LIMITATIONS_AND_NEGATIVE_CONTROLS.md",
+      "sha256": "f55468a809ed34da8b455ba10de78942c81c72ac8597ce6d002ef6189601bab3",
+      "size_bytes": 667,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "docs/METHODOLOGY.md",
+      "sha256": "17c870fb042da51dbef2c30371553afbaad02c43b6a97ce45fd8edbf5a1f6d23",
+      "size_bytes": 453,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "docs/REPRODUCIBILITY_AND_PROVENANCE.md",
+      "sha256": "94e8b23af29ccb809a4f4173d322dfc06a7572334df8abcdf86337fe769e1b5e",
+      "size_bytes": 437,
+      "object_class": "research_report"
+    },
+    {
+      "filename": "figures/fig1_domain_vs_context.png",
+      "sha256": "7f4227ad206a458cbfdfa776fba02aedf713922b1afbba6c04dc4cbf2e41a29a",
+      "size_bytes": 294036,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig1_domain_vs_context.svg",
+      "sha256": "8c16c3494d74bb568887eec8a00383aa5c5d092b39fdf1964127a9f3d1add637",
+      "size_bytes": 58355,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig2_prompt_token_distribution.png",
+      "sha256": "2522523f914c0679e0ccfc19ec4d8665b5eb70d646516302850bd0c015c86850",
+      "size_bytes": 221465,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig2_prompt_token_distribution.svg",
+      "sha256": "f7b7b120a661c490a1da7e146fcad4821cf07ee797005cedb2ab4ca45bbf3e03",
+      "size_bytes": 42021,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig3_retrieval_latency_scaling.png",
+      "sha256": "d92ac36e2052abed710bc261a431b1652ab7a7b85342b281f8f78f9058589e11",
+      "size_bytes": 231673,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig3_retrieval_latency_scaling.svg",
+      "sha256": "56f160928e04e02562ff6298e8d9dcd294ee457ec8b4ed2eb0d285f3dd548f52",
+      "size_bytes": 23349,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig4_five_accel_latency.png",
+      "sha256": "98471201e37867447f8691000834887245792f1452a1238f88ae8fdc157c9a41",
+      "size_bytes": 214906,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig4_five_accel_latency.svg",
+      "sha256": "703d163daa16926d564497987508d7e72383dd28e1f97f433fd967faa6991cad",
+      "size_bytes": 16919,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig5_accuracy_confidence_intervals.png",
+      "sha256": "8f6a3986bb4c7d83c83eb71fe037a5ee2e77867f0f599342c41658d244bbf115",
+      "size_bytes": 312451,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig5_accuracy_confidence_intervals.svg",
+      "sha256": "9b17f5972ae7821555d7f9964003cbf13a8d0c9a94cacc19423ac54c54cb2630",
+      "size_bytes": 22689,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig6_gpu_energy_accounting.png",
+      "sha256": "335bb9a07faee0f2824a4fe9bc6e3dff616ed6a59bf63a93d7b843b6dece2ff2",
+      "size_bytes": 196012,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig6_gpu_energy_accounting.svg",
+      "sha256": "29f6cd0c838546e048159b8f9f15ed63a8e18d2d926020d0734cd2704ff3663c",
+      "size_bytes": 25480,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig7_seeded_replication.png",
+      "sha256": "76a267e873eeaf42cac82f061ec0ab4a7b7719d0d2c7ca4455f0ff55d338c973",
+      "size_bytes": 260047,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig7_seeded_replication.svg",
+      "sha256": "313eb468e5258e9a55e69331e7b435b730302672688fa0adee3bee6f8a912477",
+      "size_bytes": 31477,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig8_conceptual_operating_envelope.png",
+      "sha256": "eb0c7cef4e7832944b3e8f208aa23716b3d41a057ef9516fad456290aafb43f2",
+      "size_bytes": 271593,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/fig8_conceptual_operating_envelope.svg",
+      "sha256": "d39f22526478a4d4dcdbdf2dfe9ac89fc1161d23657f7c167eeb9101eaccf050",
+      "size_bytes": 9471,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/graphical_abstract.png",
+      "sha256": "0b0659587d89b206130dd9d1038751e66ecc3144405bdf267ee975437e1c9ca8",
+      "size_bytes": 221256,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "figures/graphical_abstract.svg",
+      "sha256": "81c14537470a009e3b06daf358cd2c3789f86b206b13a7814e158b234fd77f1e",
+      "size_bytes": 35061,
+      "object_class": "machine_readable_metadata"
+    },
+    {
+      "filename": "references.bib",
+      "sha256": "2ed3abef9da906c822ecfbf04f3f46869a5b5f7fd3546fcc1a54728b95abc03c",
+      "size_bytes": 308,
+      "object_class": "citation_information"
+    }
+  ]
+}

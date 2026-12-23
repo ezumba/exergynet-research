@@ -3,7 +3,7 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-23",
   "publication_standard": {
     "standard_id": "EDT-PUB-STD-001",
     "version": "1.2",
@@ -13,6 +13,26 @@
     "spec_path": "standards/EDT-PUB-STD-001/README.md"
   },
   "publications": [
+    {
+      "id": "EDT-BILI-EXTERNAL-002",
+      "title": "The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-23",
+      "version": "2.0.0",
+      "doi": "10.5281/zenodo.25440872",
+      "concept_doi": "10.5281/zenodo.25440871",
+      "doi_url": "https://doi.org/10.5281/zenodo.25440872",
+      "zenodo_url": "https://zenodo.org/records/25440872",
+      "exergynet_url": "https://exergynet.org/research/bili/",
+      "benchmark_url": "https://exergynet.org/benchmarks/edt-bili-external-002/",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-BILI-1B-Cross-Architecture",
+      "github_path": "publications/BILI-1B-2026/EDT_BILI_EXTERNAL_POSITION_PAPER_V2.pdf",
+      "github_url": "https://github.com/ezumba/exergynet-research/tree/main/publications/BILI-1B-2026",
+      "datacite_verified": true,
+      "openaire_harvested": true,
+      "status": "PUBLISHED",
+      "release_sha256sums_sha256": "cb1de0f7d0ce58a6900926a3f76f5952f8d1da1264c2e486cd34544d56d6fe25"
+    },
     {
       "id": "EDT-BENCH-023",
       "title": "Matched SGF vs. ExergyNet (xLMP GEN0 & DEL) Competitive Qualification on RULER (4K-4M)",

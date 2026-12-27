@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\title{Computational Productivity Beyond Model Scaling: An Empirical Evaluation of Persistent Computational Reuse, Lifecycle Amortization and Physical Energy Reduction in ExergyNet GEN1}
+\author{EDT Research Group (ExergyNet)}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Large language model deployments invoke full neural inference repeatedly on recurring structured obligations, causing inference expenditure and GPU energy consumption to scale linearly with volume. This paper evaluates ExergyNet GEN1 as computational infrastructure—distinct from an inference model—establishing: (1) CORE R2 aggregate correctness of 99.861\% (719/720, 619/620 productive) and 7,332.1251 outcomes/USD (20.2940$\times$ Conventional 361.2952/USD, 9.9723$\times$ GEN0 735.2509/USD, -88.978\% inference debit, -73.871\% invocations); and (2) directly observed economic crossover at $N=2$ on AWS Bedrock GPT-OSS 20B (192/192 vs 163/192 Conventional). Eight separated evidence classes, canonical five-model costs (\$0.043571 vs \$0.023644, -45.73\%), analytical infrastructure sensitivity scenarios ($20.2940\times$, $12.7017\times$, $2.6790\times$), pure-prose mature cost reduction (-92.10\%), LongMemEval-S (14/24 vs 10/24, $p=0.2188$), and Tesla T4 NVML GPU energy (-65.83\% per item, -72.27\% per correct outcome) are reported under CC BY 4.0.
+\end{abstract}
+\section{Foundational Scientific Framework and Definitions}
+Monetary cost uses $C$ (USD) and physical energy uses $E$ (Joules), with $C_{\text{life}} = C_{\text{infer}} + C_{\text{construct}} + C_{\text{infra}}$ and $\Pi = C_+ / C_{\text{life}}$.
+\section{CORE R2 Unseen Confirmatory and Analytical Sensitivity}
+\begin{table}[h]\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Arm & All-720 & Prod $C_+$ & Calls & $C_{\text{infer}}$ (\$) & $C_{\text{infra}}$ (\$) & $C_{\text{life}}$ (\$) / $\Pi$ \\
+\midrule
+Conventional & 632/720 & 532 & 620 & 1.472336 & 0.000144 & 1.472480 / 361.2952 \\
+GEN0 (xLMP+VMN) & 626/720 & 526 & 620 & 0.715080 & 0.000322 & 0.715402 / 735.2509 \\
+GEN1 Cold & 719/720 & 619 & 162 & 0.078816 & 0.005607 & 0.084423 / 7332.1251 \\
+GEN1 Mature & 719/720 & 619 & 151+11 & 0.078816 & 0.005722 & 0.084538 / 7322.1510 \\
+\bottomrule
+\end{tabular}
+\caption{CORE R2 Unseen Confirmatory Reconciliation (4,723,484 uUSDC total campaign ledger, 0 uUSDC discrepancy).}
+\end{table}
+Holding 619 productive outcomes and \$1.472480 Conventional expenditure constant, analytical sensitivity scenarios for GEN1 Cold modeled $C_{\text{infra}}$ give $20.2940\times$ (reported \$0.005607), $12.7017\times$ ($10\times$, \$0.056070), and $2.6790\times$ ($100\times$, \$0.560700).
+\section{Empirical Figures}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig01_core_r2_productivity.png}\caption{CORE R2 unseen confirmatory computational productivity (n=720/arm).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig02_core_r2_correctness_decomposition.png}\caption{CORE R2 aggregate vs productive vs adversarial correctness.}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig03_core_r2_invocation_attribution.png}\caption{CORE R2 productive invocation avoidance attribution (458 avoided calls).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig04_five_model_portability.png}\caption{Five-model portability under canonical tariffs ($0.043571 vs $0.023644).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig05_bedrock_192_amortization.png}\caption{Measured AWS Bedrock compilation amortization (N=12..192).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig06_bedrock_192_correctness.png}\caption{Model-specific AWS Bedrock correctness (N=12..192).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig07_adjacent_crossover.png}\caption{Direct adjacent crossover on GPT-OSS 20B (N=2) and Nova 2 Lite (N=4..7).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig08_cold_vs_mature_prose36.png}\caption{Pure-prose 36-task heterogeneous pilot: Cold vs Mature inference spend.}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig09_finite_horizon_projection.png}\caption{Analytical finite-horizon amortization projection (conditional on valid reuse).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig10_gpu_energy_per_item.png}\caption{ACQ-004 V2 measured GPU-board energy per attempted item (Tesla T4 NVML).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig11_gpu_energy_per_correct.png}\caption{ACQ-004 V2 measured Joules per correct outcome and analytical warming amortization.}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig12_longmemeval_24.png}\caption{LongMemEval-S stratified retrieval pilot (n=24, p=0.2188 non-significant).}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.86\linewidth]{../figures/fig13_functional_architecture_overview.png}\caption{ExergyNet GEN1 functional infrastructure overview (Tier-1 public abstraction).}\end{figure}
+\section{References}
+\begin{thebibliography}{5}
+\bibitem{corer2} ExergyNet Research (2026). CORE R2 Confirmatory Evidence. Zenodo \texttt{10.5281/zenodo.24901526}.
+\bibitem{comp} ExergyNet Research (2026). Competitive Baseline Qualification Dataset. Zenodo \texttt{10.5281/zenodo.24901528}.
+\bibitem{acq4} ExergyNet Research (2026). ACQ-004 Physical GPU Energy on Tesla T4. Zenodo \texttt{10.5281/zenodo.24901532}.
+\bibitem{epies} ExergyNet Research (2026). EPIES Track F Energy Specification. Zenodo \texttt{10.5281/zenodo.24901534}.
+\bibitem{lme} ExergyNet Research (2026). EDT-BENCH-003 LongMemEval-S Evaluation. Zenodo \texttt{10.5281/zenodo.24685204}.
+\end{thebibliography}
+\end{document}

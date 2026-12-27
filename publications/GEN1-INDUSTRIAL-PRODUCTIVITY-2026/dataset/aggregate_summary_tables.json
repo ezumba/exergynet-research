@@ -1,0 +1,370 @@
+{
+  "schema_version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "core_r2_unseen": {
+    "n_total": 720,
+    "n_productive": 620,
+    "n_adversarial": 100,
+    "arms": {
+      "Conventional": {
+        "agg_correct": 632,
+        "prod_correct": 532,
+        "calls": 620,
+        "c_infer": 1.472336,
+        "c_infra_modeled": 0.000144,
+        "c_life": 1.47248
+      },
+      "GEN0": {
+        "agg_correct": 626,
+        "prod_correct": 526,
+        "calls": 620,
+        "c_infer": 0.71508,
+        "c_infra_modeled": 0.000322,
+        "c_life": 0.715402
+      },
+      "GEN1_Cold": {
+        "agg_correct": 719,
+        "prod_correct": 619,
+        "calls": 162,
+        "c_infer": 0.078816,
+        "c_infra_modeled": 0.005607,
+        "c_life": 0.084423
+      },
+      "GEN1_Mature": {
+        "agg_correct": 719,
+        "prod_correct": 619,
+        "eval_calls": 151,
+        "warm_calls": 11,
+        "c_infer": 0.078816,
+        "c_infra_modeled": 0.005722,
+        "c_life": 0.084538
+      }
+    },
+    "campaign_ledger_uUSDC": 4723484,
+    "avoided_calls_458": {
+      "executable_reuse": 274,
+      "coalescence": 143,
+      "lease_reuse": 41
+    },
+    "aggregate_uplift_pp": {
+      "vs_gen0": 12.917,
+      "vs_conv": 12.083
+    }
+  },
+  "five_model_canonical_portability": {
+    "n_per_model": 12,
+    "total_evals": 60,
+    "models": {
+      "openai.gpt-oss-20b-1:0": {
+        "conv_correct": 12,
+        "conv_calls": 12,
+        "conv_usd": 0.000911,
+        "gen1_correct": 12,
+        "gen1_calls": 5,
+        "gen1_usd": 0.000472
+      },
+      "us.amazon.nova-2-lite-v1:0": {
+        "conv_correct": 11,
+        "conv_calls": 12,
+        "conv_usd": 0.000668,
+        "gen1_correct": 11,
+        "gen1_calls": 5,
+        "gen1_usd": 0.000936
+      },
+      "gemini-4-neon": {
+        "conv_correct": 12,
+        "conv_calls": 12,
+        "conv_usd": 0.027948,
+        "gen1_correct": 12,
+        "gen1_calls": 5,
+        "gen1_usd": 0.01452
+      },
+      "vanguard-pro": {
+        "conv_correct": 9,
+        "conv_calls": 12,
+        "conv_usd": 0.004564,
+        "gen1_correct": 9,
+        "gen1_calls": 6,
+        "gen1_usd": 0.002716
+      },
+      "vanguard-ultra": {
+        "conv_correct": 12,
+        "conv_calls": 12,
+        "conv_usd": 0.00948,
+        "gen1_correct": 12,
+        "gen1_calls": 5,
+        "gen1_usd": 0.005
+      }
+    },
+    "totals": {
+      "conv_correct": 56,
+      "gen1_correct": 56,
+      "conv_calls": 60,
+      "gen1_calls": 26,
+      "conv_canonical_usd": 0.043571,
+      "gen1_canonical_usd": 0.023644
+    }
+  },
+  "adjacent_crossover_observations": {
+    "oss20b_N1": {
+      "depth": 1,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "1/1",
+      "gen1_infer_usd": 7.7e-05,
+      "gen1_modeled_full_usd": 9e-05,
+      "conv_ok": "1/1",
+      "conv_usd": 6.9e-05,
+      "infer_cheaper": false,
+      "modeled_full_cheaper": false
+    },
+    "oss20b_N2": {
+      "depth": 2,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "2/2",
+      "gen1_infer_usd": 7.7e-05,
+      "gen1_modeled_full_usd": 0.000102,
+      "conv_ok": "2/2",
+      "conv_usd": 0.000142,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "oss20b_N3": {
+      "depth": 3,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "3/3",
+      "gen1_infer_usd": 7.7e-05,
+      "gen1_modeled_full_usd": 0.000115,
+      "conv_ok": "3/3",
+      "conv_usd": 0.00022,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "oss20b_N4": {
+      "depth": 4,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "4/4",
+      "gen1_infer_usd": 7.7e-05,
+      "gen1_modeled_full_usd": 0.000127,
+      "conv_ok": "4/4",
+      "conv_usd": 0.000292,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "oss20b_N5": {
+      "depth": 5,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "5/5",
+      "gen1_infer_usd": 7.7e-05,
+      "gen1_modeled_full_usd": 0.00014,
+      "conv_ok": "5/5",
+      "conv_usd": 0.000364,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "nova2lite_N4": {
+      "depth": 4,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "4/4",
+      "gen1_infer_usd": 8e-05,
+      "gen1_modeled_full_usd": 0.00013,
+      "conv_ok": "4/4",
+      "conv_usd": 0.000228,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "nova2lite_N5": {
+      "depth": 5,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "5/5",
+      "gen1_infer_usd": 8e-05,
+      "gen1_modeled_full_usd": 0.000143,
+      "conv_ok": "5/5",
+      "conv_usd": 0.000285,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "nova2lite_N6": {
+      "depth": 6,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "6/6",
+      "gen1_infer_usd": 8e-05,
+      "gen1_modeled_full_usd": 0.000155,
+      "conv_ok": "6/6",
+      "conv_usd": 0.000342,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    },
+    "nova2lite_N7": {
+      "depth": 7,
+      "expr": "x * 9 / 5 + 32",
+      "gen1_ok": "7/7",
+      "gen1_infer_usd": 8e-05,
+      "gen1_modeled_full_usd": 0.000167,
+      "conv_ok": "7/7",
+      "conv_usd": 0.000399,
+      "infer_cheaper": true,
+      "modeled_full_cheaper": true
+    }
+  },
+  "pure_prose_36_pilot": {
+    "ARM_A_CONVENTIONAL": {
+      "correct": "36/36",
+      "calls": 36,
+      "cost_usd": 0.003114
+    },
+    "ARM_C_DET_WITH_FALLBACK": {
+      "correct": "36/36",
+      "calls": 6,
+      "cost_usd": 0.00057
+    },
+    "ARM_E_GEN1_COLD_PROSE_AUTON": {
+      "correct": "36/36",
+      "calls": 20,
+      "cost_usd": 0.003223
+    },
+    "ARM_F_GEN1_MATURE": {
+      "correct": "36/36",
+      "calls": 3,
+      "cost_usd": 0.000246
+    }
+  },
+  "acq_004_v2_tesla_t4_nvml": {
+    "reconciled_utc": "2026-12-25T23:37:04Z",
+    "source": "EDT_GEN1_PUBLICATION_ACTIVATION_002/evidence/acq/acq_004_14b_summary.json",
+    "hardware": "NVIDIA Tesla T4 15,360 MiB (ACQ-L1 NVML GPU-board only; ACQ-L2 UNAVAILABLE_CLOUD_VM)",
+    "n_items": 72,
+    "conventional": {
+      "gross_j": 13106.62,
+      "j_per_item": 182.0364,
+      "correct": 56,
+      "j_per_correct": 234.0468
+    },
+    "gen0_xlmp": {
+      "gross_j": 6939.91,
+      "j_per_item": 96.3876,
+      "correct": 63,
+      "j_per_correct": 110.1573
+    },
+    "gen1_cold": {
+      "gross_j": 3994.41,
+      "j_per_item": 55.4779,
+      "correct": 69,
+      "j_per_correct": 57.89
+    },
+    "gen1_mature": {
+      "total_measured_lifecycle_j": 4478.01,
+      "total_measured_lifecycle_j_per_item": 62.1946,
+      "warming_energy_mean_j": 945.112,
+      "warming_energy_j_per_item": 13.1266,
+      "marginal_mature_eval_j": 3532.898,
+      "marginal_mature_eval_j_per_item": 49.068,
+      "correct": 69,
+      "total_j_per_correct": 64.8987,
+      "marginal_j_per_correct": 51.2014
+    },
+    "erratum_note": "38.94 J/item (2803.32/72) was an ungrounded A05 transcription error. Exact raw NVML mature values are 62.1946 J/item total measured lifecycle (4,478.01 J incl. 945.112 J warming) and 49.0680 J/item marginal mature evaluation (3,532.898 J excl. warming)."
+  },
+  "longmemeval_24": {
+    "experiment_id": "EDT-BENCH-007-LME-CORR-24-OSS20B",
+    "executed_utc": "2026-12-26T14:23:39Z",
+    "subset_note": "Part 1 (Q1-12) used max_tok=256 (preserved unmodified); Part 2 (Q13-24) used max_tok=512. Both subsets reported separately and pooled.",
+    "part2_12_arms": {
+      "arm_a_bm25_conv": {
+        "n": 12,
+        "correct": 5,
+        "acc_pct": 41.67,
+        "prompt_tokens": 156996
+      },
+      "arm_b_vmn212_xlmp": {
+        "n": 12,
+        "correct": 7,
+        "acc_pct": 58.33,
+        "prompt_tokens": 18649
+      },
+      "arm_c_oracle": {
+        "n": 12,
+        "correct": 5,
+        "acc_pct": 41.67,
+        "prompt_tokens": 70997
+      }
+    },
+    "arms_24_pooled": {
+      "arm_a_bm25_conv": {
+        "n": 24,
+        "correct": 10,
+        "acc_pct": 41.67,
+        "prompt_tokens": 339161,
+        "gen_cost_usd": 0.05405,
+        "by_category": {
+          "knowledge-update": "2/4",
+          "multi-session": "0/4",
+          "single-session-assistant": "3/4",
+          "single-session-preference": "1/4",
+          "single-session-user": "3/4",
+          "temporal-reasoning": "1/4"
+        }
+      },
+      "arm_b_vmn212_xlmp": {
+        "n": 24,
+        "correct": 14,
+        "acc_pct": 58.33,
+        "prompt_tokens": 37020,
+        "gen_cost_usd": 0.008766,
+        "by_category": {
+          "knowledge-update": "3/4",
+          "multi-session": "2/4",
+          "single-session-assistant": "2/4",
+          "single-session-preference": "1/4",
+          "single-session-user": "3/4",
+          "temporal-reasoning": "3/4"
+        }
+      },
+      "arm_c_oracle": {
+        "n": 24,
+        "correct": 10,
+        "acc_pct": 41.67,
+        "prompt_tokens": 142554,
+        "gen_cost_usd": 0.024714,
+        "by_category": {
+          "knowledge-update": "1/4",
+          "multi-session": "0/4",
+          "single-session-assistant": "4/4",
+          "single-session-preference": "0/4",
+          "single-session-user": "4/4",
+          "temporal-reasoning": "1/4"
+        }
+      }
+    },
+    "paired_mcnemar_vmn_vs_bm25_24": {
+      "vmn_wins_b01": 5,
+      "bm25_wins_b10": 1,
+      "exact_two_sided_p": 0.2188
+    }
+  },
+  "uniqueness_audit": {
+    "core_r2": {
+      "dataset_file": "pcq_core_r2_unseen_dataset_720.jsonl",
+      "total_items": 720,
+      "unique_item_ids": 720,
+      "unique_clusters": 132,
+      "unique_sub_families": 18,
+      "unique_exact_prompts": 536,
+      "workload_families": {
+        "W1_RECURRING_TRANSFORMS": 200,
+        "W2_CONCURRENT_COALESCENCE": 160,
+        "W3_MUTATION_AND_INVALIDATION": 100,
+        "W4_RESTART_AND_VAULT_REHYDRATION": 40,
+        "W5_ADVERSARIAL_AND_ISOLATION": 100,
+        "W6_LOW_REUSE_CONTROL": 60,
+        "W7_ZERO_REUSE_CONTROL": 60
+      },
+      "uniqueness_boundary_note": "720/720 unique item_ids identify distinct evaluation entries across 132 clusters and 7 workload strata (with 536 unique exact prompt strings); unique item_ids do NOT prove zero duplicate inputs or distinct prompt templates across clusters."
+    },
+    "prose_36": {
+      "total": 36,
+      "unique_prompts": 36,
+      "unique_families": 12,
+      "exact_duplicates": 0
+    }
+  }
+}

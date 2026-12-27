@@ -18,6 +18,10 @@ All four affected benchmark campaigns completed live corrective execution, cross
 ---
 
 ## Historical & Foundational Research Papers
+### GEN1 Industrial Computational Productivity & Physical Energy (2026-12-27)
+
+- **EDT-BENCH-007-PCQ-GEN1 (`10.5281/zenodo.25673317`):** Computational Productivity Beyond Model Scaling: An Empirical Evaluation of Persistent Computational Reuse, Lifecycle Amortization and Physical Energy Reduction in ExergyNet GEN1 -- `99.861%` CORE R2 (`7,332.13` outcomes/USD, `20.2940x` Conv), `N=2` Bedrock crossover (`GPT-OSS 20B`), `-92.10%` pure-prose mature cost, `-65.83%` T4 GPU-board energy (`62.1946 J/item` lifecycle). [PDF](publications/GEN1-INDUSTRIAL-PRODUCTIVITY-2026/GEN1_INDUSTRIAL_COMPUTATIONAL_PRODUCTIVITY.pdf) · [Package](publications/GEN1-INDUSTRIAL-PRODUCTIVITY-2026/README.md) · [Web](https://exergynet.org/benchmarks/edt-bench-007-pcq-gen1/) · [HF](https://huggingface.co/datasets/exergynet/ExergyNet-GEN1-Industrial-Productivity)
+
 
 ### BILI Billion-Token Cross-Architecture Study (2026-12-23)
 

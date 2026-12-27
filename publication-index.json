@@ -3,7 +3,7 @@
   "organization": "EDT INC",
   "repository": "exergynet-research",
   "url": "https://github.com/ezumba/exergynet-research",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-27",
   "publication_standard": {
     "standard_id": "EDT-PUB-STD-001",
     "version": "1.2",
@@ -13,6 +13,25 @@
     "spec_path": "standards/EDT-PUB-STD-001/README.md"
   },
   "publications": [
+    {
+      "id": "EDT-BENCH-007-PCQ-GEN1",
+      "title": "Computational Productivity Beyond Model Scaling: An Empirical Evaluation of Persistent Computational Reuse, Lifecycle Amortization and Physical Energy Reduction in ExergyNet GEN1",
+      "type": "scientific_manuscript_and_benchmark",
+      "date": "2026-12-27",
+      "version": "1.0.0",
+      "doi": "10.5281/zenodo.25673317",
+      "concept_doi": "10.5281/zenodo.25673316",
+      "doi_url": "https://doi.org/10.5281/zenodo.25673317",
+      "zenodo_url": "https://zenodo.org/records/25673317",
+      "exergynet_url": "https://exergynet.org/research.html",
+      "benchmark_url": "https://exergynet.org/benchmarks/edt-bench-007-pcq-gen1/",
+      "huggingface_url": "https://huggingface.co/datasets/exergynet/ExergyNet-GEN1-Industrial-Productivity",
+      "github_path": "publications/GEN1-INDUSTRIAL-PRODUCTIVITY-2026/GEN1_INDUSTRIAL_COMPUTATIONAL_PRODUCTIVITY.pdf",
+      "github_url": "https://github.com/ezumba/exergynet-research/tree/main/publications/GEN1-INDUSTRIAL-PRODUCTIVITY-2026",
+      "github_release_url": "https://github.com/ezumba/exergynet-research/releases/tag/v1.0.0-gen1-industrial-productivity",
+      "datacite_verified": true,
+      "status": "PUBLISHED"
+    },
     {
       "id": "EDT-BILI-EXTERNAL-002",
       "title": "The Law of Cognitive Exergy: Bounded-Context Intelligence Across a Billion-Token Information Domain and Five Accelerator Configurations",

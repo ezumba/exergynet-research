@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this publication or artifact, please cite it using the metadata below."
+title: "Computational Productivity Beyond Model Scaling: An Empirical Evaluation of Persistent Computational Reuse, Lifecycle Amortization and Physical Energy Reduction in ExergyNet GEN1"
+authors:
+  - family-names: "Ezumba"
+    given-names: "Seven"
+    orcid: "https://orcid.org/0009-0008-4212-1739"
+  - name: "EDT Research Group"
+version: "1.0.0"
+date-released: "2026-12-26"
+doi: "10.5281/zenodo.25673317"
+license: "CC-BY-4.0"
+url: "https://exergynet.org/benchmarks/edt-bench-007-pcq-gen1/"

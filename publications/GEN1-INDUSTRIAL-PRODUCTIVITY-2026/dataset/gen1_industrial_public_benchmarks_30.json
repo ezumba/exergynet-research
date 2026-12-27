@@ -1,0 +1,1837 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-26T14:24:20Z",
+  "institutional_classification": "COMPUTATIONAL_INFRASTRUCTURE_COMPARATIVE_QUALIFICATION",
+  "records": [
+    {
+      "record_id": "REC-PCQ-R2-UNSEEN-CONV",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-CORE-R2",
+        "benchmark_family": "PCQ-CORE-R2",
+        "task_id": "unseen_confirmatory_720",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "Qwen/Qwen2.5-14B-Instruct-AWQ"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "portal-bm25-top4",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pcq_r2_unseen_720",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 632,
+        "checks_total": 720,
+        "model_invocations": 620,
+        "input_tokens": 297604,
+        "output_tokens": 17620,
+        "total_tokens": 315224,
+        "wall_clock_seconds": 444.0,
+        "cost_usd": 1.47248,
+        "cost_per_verified_outcome_usd": 0.00233,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 720,
+        "ci_method": "WILSON_AND_CLUSTER_BOOTSTRAP_2000",
+        "notes": "Productive 532/620 (85.81%); Pi=361.30/lifecycle USD."
+      },
+      "evidence_references": [
+        "EDT_BENCH_007_PCQ_CORE_R2/PCQ_R2_UNSEEN_CONFIRMATORY_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PCQ-R2-UNSEEN-GEN0",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-CORE-R2",
+        "benchmark_family": "PCQ-CORE-R2",
+        "task_id": "unseen_confirmatory_720",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "Qwen/Qwen2.5-14B-Instruct-AWQ"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN0",
+        "runtime_revision": "xlmp-vmn-2.1.2",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pcq_r2_unseen_720",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 626,
+        "checks_total": 720,
+        "model_invocations": 620,
+        "input_tokens": 113174,
+        "output_tokens": 16399,
+        "total_tokens": 129573,
+        "wall_clock_seconds": 469.8,
+        "cost_usd": 0.715402,
+        "cost_per_verified_outcome_usd": 0.001143,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 720,
+        "ci_method": "WILSON_AND_CLUSTER_BOOTSTRAP_2000",
+        "notes": "Productive 526/620 (84.84%); Pi=735.25/lifecycle USD."
+      },
+      "evidence_references": [
+        "EDT_BENCH_007_PCQ_CORE_R2/PCQ_R2_UNSEEN_CONFIRMATORY_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PCQ-R2-UNSEEN-GEN1-COLD",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-CORE-R2",
+        "benchmark_family": "PCQ-CORE-R2",
+        "task_id": "unseen_confirmatory_720",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "Qwen/Qwen2.5-14B-Instruct-AWQ"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "exergynet-gen1-governed",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "GOVERNED_MULTI_WITNESS"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pcq_r2_unseen_720",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 719,
+        "checks_total": 720,
+        "model_invocations": 162,
+        "input_tokens": 12776,
+        "output_tokens": 1732,
+        "total_tokens": 14508,
+        "wall_clock_seconds": 364.4,
+        "cost_usd": 0.084423,
+        "cost_per_verified_outcome_usd": 0.000117,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.005607,
+        "operator_reuse_count": 274,
+        "llm_cognitive_elisions": 458,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 720,
+        "ci_method": "WILSON_AND_CLUSTER_BOOTSTRAP_2000",
+        "notes": "Productive 619/620 (99.84%); Pi=7332.13/lifecycle USD; NI CI +4.56..+21.43 pp PASS."
+      },
+      "evidence_references": [
+        "EDT_BENCH_007_PCQ_CORE_R2/PCQ_R2_UNSEEN_CONFIRMATORY_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PCQ-R2-UNSEEN-GEN1-MATURE",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-CORE-R2",
+        "benchmark_family": "PCQ-CORE-R2",
+        "task_id": "unseen_confirmatory_720",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "Qwen/Qwen2.5-14B-Instruct-AWQ"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_MATURE",
+        "runtime_revision": "exergynet-gen1-governed",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "MATURE",
+        "context_native_enabled": false,
+        "organization_topology": "GOVERNED_MULTI_WITNESS"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pcq_r2_unseen_720",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 719,
+        "checks_total": 720,
+        "model_invocations": 162,
+        "input_tokens": 12776,
+        "output_tokens": 1732,
+        "total_tokens": 14508,
+        "wall_clock_seconds": 349.1,
+        "cost_usd": 0.084538,
+        "cost_per_verified_outcome_usd": 0.000118,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.00724,
+        "operator_reuse_count": 285,
+        "llm_cognitive_elisions": 469,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 720,
+        "ci_method": "WILSON_AND_CLUSTER_BOOTSTRAP_2000",
+        "notes": "151 eval + 11 warm calls; Pi=7322.15/lifecycle USD."
+      },
+      "evidence_references": [
+        "EDT_BENCH_007_PCQ_CORE_R2/PCQ_R2_UNSEEN_CONFIRMATORY_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-ARMF-CTRL_DET_MATCHED",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "deterministic",
+        "provider": "local",
+        "underlying_weights_or_revision": "deterministic"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "CTRL_DET_MATCHED",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "NONE"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 40,
+        "checks_total": 60,
+        "model_invocations": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "wall_clock_seconds": 0.0,
+        "cost_usd": 0.0,
+        "cost_per_verified_outcome_usd": 0.0,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 60,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 40/60 (66.67%), cost=$0.0."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-PORTAL_VANGUARD_PRO_GEN0",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "vanguard-pro"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN0",
+        "runtime_revision": "PORTAL_VANGUARD_PRO_GEN0",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 36,
+        "checks_total": 60,
+        "model_invocations": 60,
+        "input_tokens": 8873,
+        "output_tokens": 628,
+        "total_tokens": 9501,
+        "wall_clock_seconds": 0.694,
+        "cost_usd": 0.04554,
+        "cost_per_verified_outcome_usd": 0.001265,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 36/60 (60.0%), cost=$0.04554."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-PORTAL_VANGUARD_ULTRA_GEN0",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-ultra",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "vanguard-ultra"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN0",
+        "runtime_revision": "PORTAL_VANGUARD_ULTRA_GEN0",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 38,
+        "checks_total": 59,
+        "model_invocations": 59,
+        "input_tokens": 8618,
+        "output_tokens": 890,
+        "total_tokens": 9508,
+        "wall_clock_seconds": 0.509,
+        "cost_usd": 0.097424,
+        "cost_per_verified_outcome_usd": 0.002564,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 59,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 38/59 (64.41%), cost=$0.097424."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-PORTAL_VANGUARD_PRO_GEN1",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "vanguard-pro",
+        "provider": "exergynet-vanguard",
+        "underlying_weights_or_revision": "vanguard-pro"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "PORTAL_VANGUARD_PRO_GEN1",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "PROMOTIONAL_CREDIT"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 42,
+        "checks_total": 60,
+        "model_invocations": 30,
+        "input_tokens": 6498,
+        "output_tokens": 279,
+        "total_tokens": 6777,
+        "wall_clock_seconds": 0.424,
+        "cost_usd": 0.030456,
+        "cost_per_verified_outcome_usd": 0.000725,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 30,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 42/60 (70.0%), cost=$0.030456."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-BEDROCK_OSS20B_CONV",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "BEDROCK_OSS20B_CONV",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 50,
+        "checks_total": 60,
+        "model_invocations": 60,
+        "input_tokens": 12650,
+        "output_tokens": 9426,
+        "total_tokens": 22076,
+        "wall_clock_seconds": 0.483,
+        "cost_usd": 0.007553,
+        "cost_per_verified_outcome_usd": 0.000151,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 50/60 (83.33%), cost=$0.007553."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-BEDROCK_OSS20B_LOCAL_JIT",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "BEDROCK_OSS20B_LOCAL_JIT",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 19,
+        "checks_total": 60,
+        "model_invocations": 52,
+        "input_tokens": 10661,
+        "output_tokens": 21479,
+        "total_tokens": 32140,
+        "wall_clock_seconds": 1.038,
+        "cost_usd": 0.014487,
+        "cost_per_verified_outcome_usd": 0.000762,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 8,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 19/60 (31.67%), cost=$0.014487."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-BEDROCK_NOVA2LITE_CONV",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "us.amazon.nova-2-lite-v1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "us.amazon.nova-2-lite-v1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "BEDROCK_NOVA2LITE_CONV",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 38,
+        "checks_total": 52,
+        "model_invocations": 52,
+        "input_tokens": 7824,
+        "output_tokens": 2442,
+        "total_tokens": 10266,
+        "wall_clock_seconds": 0.933,
+        "cost_usd": 0.008452,
+        "cost_per_verified_outcome_usd": 0.000222,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 52,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run: 38/52 (73.08%), cost=$0.008452."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-ARMF-GOOGLE_GEMINI4_NEON_CONV",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A02",
+        "benchmark_family": "STRATIFIED-ARM-F-60",
+        "task_id": "arm_f_60_tasks",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "gemini-4-neon",
+        "provider": "google",
+        "underlying_weights_or_revision": "gemini-4-neon"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "GOOGLE_GEMINI4_NEON_CONV",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "arm_f_tasks_60",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 52,
+        "checks_total": 60,
+        "model_invocations": 60,
+        "input_tokens": 11949,
+        "output_tokens": 13012,
+        "total_tokens": 24961,
+        "wall_clock_seconds": 3.659,
+        "cost_usd": 0.231027,
+        "cost_per_verified_outcome_usd": 0.004443,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 60,
+        "ci_method": "STRATIFIED_PILOT_60",
+        "notes": "Arm F R2 clean run (canonical Gemini $3/$15 tariff): 52/60 (86.67%), cost=$0.231027, Pi=225.08."
+      },
+      "evidence_references": [
+        "arm_f_pilot/ARM_F_SUMMARY_R2_CLEAN.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-AMORT192-us.amazon.nova-2-lite-v1:0-conventional",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A07",
+        "benchmark_family": "AMORTIZATION-192-CELSIUS",
+        "task_id": "amort_192",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "us.amazon.nova-2-lite-v1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "us.amazon.nova-2-lite-v1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "bedrock-converse",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "unseen_x_192",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 37,
+        "checks_total": 192,
+        "model_invocations": 192,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.00311,
+        "cost_per_verified_outcome_usd": 8.405e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 192,
+        "ci_method": "EXACT_EMPIRICAL_192",
+        "notes": "192 empirical unseen evaluations: 37/192, cost=$0.00311, BE=6.0."
+      },
+      "evidence_references": [
+        "amortization_5model/AMORTIZATION_NOVA2LITE_192.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-AMORT192-us.amazon.nova-2-lite-v1:0-gen1",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A07",
+        "benchmark_family": "AMORTIZATION-192-CELSIUS",
+        "task_id": "amort_192",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "us.amazon.nova-2-lite-v1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "us.amazon.nova-2-lite-v1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "exergynet-gen1-governed",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "unseen_x_192",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 192,
+        "checks_total": 192,
+        "model_invocations": 1,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 9.6e-05,
+        "cost_per_verified_outcome_usd": 5e-07,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 9.6e-05,
+        "operator_reuse_count": 191,
+        "llm_cognitive_elisions": 191,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 192,
+        "ci_method": "EXACT_EMPIRICAL_192",
+        "notes": "192 empirical unseen evaluations: 192/192, cost=$9.6e-05, BE=6.0."
+      },
+      "evidence_references": [
+        "amortization_5model/AMORTIZATION_NOVA2LITE_192.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-AMORT192-openai.gpt-oss-20b-1:0-conventional",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A07",
+        "benchmark_family": "AMORTIZATION-192-CELSIUS",
+        "task_id": "amort_192",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "bedrock-converse",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "unseen_x_192",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 163,
+        "checks_total": 192,
+        "model_invocations": 192,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.012459,
+        "cost_per_verified_outcome_usd": 7.644e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 192,
+        "ci_method": "EXACT_EMPIRICAL_192",
+        "notes": "192 empirical unseen evaluations: 163/192, cost=$0.012459, BE=1.49."
+      },
+      "evidence_references": [
+        "amortization_5model/AMORTIZATION_OSS20B_192.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-AMORT192-openai.gpt-oss-20b-1:0-gen1",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A07",
+        "benchmark_family": "AMORTIZATION-192-CELSIUS",
+        "task_id": "amort_192",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "exergynet-gen1-governed",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "unseen_x_192",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 192,
+        "checks_total": 192,
+        "model_invocations": 1,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 9.7e-05,
+        "cost_per_verified_outcome_usd": 5.1e-07,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 9.7e-05,
+        "operator_reuse_count": 191,
+        "llm_cognitive_elisions": 191,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 192,
+        "ci_method": "EXACT_EMPIRICAL_192",
+        "notes": "192 empirical unseen evaluations: 192/192, cost=$9.7e-05, BE=1.49."
+      },
+      "evidence_references": [
+        "amortization_5model/AMORTIZATION_OSS20B_192.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-HET24-ARM_A_CONVENTIONAL_OSS20B",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "HETEROGENEOUS-INDUSTRIAL-24",
+        "task_id": "industrial_hetero_24",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "ARM_A_CONVENTIONAL_OSS20B",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_24",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 24,
+        "checks_total": 24,
+        "model_invocations": 24,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.002466,
+        "cost_per_verified_outcome_usd": 0.000103,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_EMPIRICAL_24",
+        "notes": "Heterogeneous 24-task industrial matrix: 24/24, calls=24, cost=$0.002466."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_INDUSTRIAL_24_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-HET24-ARM_C_HANDWRITTEN_DETERMINISTIC",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "HETEROGENEOUS-INDUSTRIAL-24",
+        "task_id": "industrial_hetero_24",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "deterministic",
+        "provider": "local",
+        "underlying_weights_or_revision": "deterministic"
+      },
+      "execution_architecture": {
+        "arm_class": "CONTEXT_NATIVE_DETERMINISTIC",
+        "runtime_revision": "ARM_C_HANDWRITTEN_DETERMINISTIC",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_24",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "NONE"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 16,
+        "checks_total": 24,
+        "model_invocations": 0,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.0,
+        "cost_per_verified_outcome_usd": null,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 24,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_EMPIRICAL_24",
+        "notes": "Heterogeneous 24-task industrial matrix: 16/24, calls=0, cost=$0.0."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_INDUSTRIAL_24_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-HET24-ARM_E_GEN1_COLD_AUTONOMOUS",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "HETEROGENEOUS-INDUSTRIAL-24",
+        "task_id": "industrial_hetero_24",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "ARM_E_GEN1_COLD_AUTONOMOUS",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_24",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 24,
+        "checks_total": 24,
+        "model_invocations": 18,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.002971,
+        "cost_per_verified_outcome_usd": 0.000124,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.002215,
+        "operator_reuse_count": 12,
+        "llm_cognitive_elisions": 6,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_EMPIRICAL_24",
+        "notes": "Heterogeneous 24-task industrial matrix: 24/24, calls=18, cost=$0.002971."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_INDUSTRIAL_24_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-HET24-ARM_F_GEN1_MATURE_PERSISTENT",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "HETEROGENEOUS-INDUSTRIAL-24",
+        "task_id": "industrial_hetero_24",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_MATURE",
+        "runtime_revision": "ARM_F_GEN1_MATURE_PERSISTENT",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "MATURE",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_24",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 24,
+        "checks_total": 24,
+        "model_invocations": 4,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.000528,
+        "cost_per_verified_outcome_usd": 2.2e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 16,
+        "llm_cognitive_elisions": 20,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_EMPIRICAL_24",
+        "notes": "Heterogeneous 24-task industrial matrix: 24/24, calls=4, cost=$0.000528."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_INDUSTRIAL_24_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-LME12-arm_a_bm25_conv",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-12",
+        "task_id": "lme_corr_12",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "arm_a_bm25_conv",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 5,
+        "checks_total": 12,
+        "model_invocations": 12,
+        "input_tokens": 182165,
+        "output_tokens": null,
+        "total_tokens": 182165,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.028815,
+        "cost_per_verified_outcome_usd": 0.005763,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 12,
+        "ci_method": "EXACT_EMPIRICAL_12",
+        "notes": "LongMemEval-S 12-Q stratified: 5/12 (41.67%), prompt_tokens=182165, cost=$0.028815."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR12_BEDROCK_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-LME12-arm_b_vmn212_xlmp",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-12",
+        "task_id": "lme_corr_12",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN0",
+        "runtime_revision": "arm_b_vmn212_xlmp",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 7,
+        "checks_total": 12,
+        "model_invocations": 12,
+        "input_tokens": 18371,
+        "output_tokens": null,
+        "total_tokens": 18371,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.004105,
+        "cost_per_verified_outcome_usd": 0.000586,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 12,
+        "ci_method": "EXACT_EMPIRICAL_12",
+        "notes": "LongMemEval-S 12-Q stratified: 7/12 (58.33%), prompt_tokens=18371, cost=$0.004105."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR12_BEDROCK_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-LME12-arm_c_oracle",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A09",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-12",
+        "task_id": "lme_corr_12",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "arm_c_oracle",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 5,
+        "checks_total": 12,
+        "model_invocations": 12,
+        "input_tokens": 71557,
+        "output_tokens": null,
+        "total_tokens": 71557,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.012118,
+        "cost_per_verified_outcome_usd": 0.002424,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 12,
+        "ci_method": "EXACT_EMPIRICAL_12",
+        "notes": "LongMemEval-S 12-Q stratified: 5/12 (41.67%), prompt_tokens=71557, cost=$0.012118."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR12_BEDROCK_RESULTS.json"
+      ],
+      "qualification_status": "PILOT_MEASURED"
+    },
+    {
+      "record_id": "REC-PROSE36-ARM_A_CONVENTIONAL",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "HETEROGENEOUS-PROSE-V2-36",
+        "task_id": "industrial_hetero_120_v2_pilot36",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "ARM_A_CONVENTIONAL",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_120_v2",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "model_invocations": 36,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.003114,
+        "cost_per_verified_outcome_usd": 8.7e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 30,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 36,
+        "ci_method": "EXACT_EMPIRICAL_36",
+        "notes": "Pure-prose 12-family pilot (zero Python hints in specs): 36/36, calls=36, cost=$0.003114."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_V2_PROSE_PILOT36_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PROSE36-ARM_C_DET_WITH_FALLBACK",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "HETEROGENEOUS-PROSE-V2-36",
+        "task_id": "industrial_hetero_120_v2_pilot36",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "CONTEXT_NATIVE_DETERMINISTIC",
+        "runtime_revision": "ARM_C_DET_WITH_FALLBACK",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_120_v2",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "model_invocations": 6,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.00057,
+        "cost_per_verified_outcome_usd": 1.6e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 30,
+        "llm_cognitive_elisions": 30,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 36,
+        "ci_method": "EXACT_EMPIRICAL_36",
+        "notes": "Pure-prose 12-family pilot (zero Python hints in specs): 36/36, calls=6, cost=$0.00057."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_V2_PROSE_PILOT36_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PROSE36-ARM_E_GEN1_COLD_PROSE_AUTON",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "HETEROGENEOUS-PROSE-V2-36",
+        "task_id": "industrial_hetero_120_v2_pilot36",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_COLD",
+        "runtime_revision": "ARM_E_GEN1_COLD_PROSE_AUTON",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "COLD",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_120_v2",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "model_invocations": 20,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.003223,
+        "cost_per_verified_outcome_usd": 9e-05,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.00284,
+        "operator_reuse_count": 20,
+        "llm_cognitive_elisions": 16,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 36,
+        "ci_method": "EXACT_EMPIRICAL_36",
+        "notes": "Pure-prose 12-family pilot (zero Python hints in specs): 36/36, calls=20, cost=$0.003223."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_V2_PROSE_PILOT36_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-PROSE36-ARM_F_GEN1_MATURE",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "HETEROGENEOUS-PROSE-V2-36",
+        "task_id": "industrial_hetero_120_v2_pilot36",
+        "origin_class": "EDT_DIAGNOSTIC_WORKLOAD",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN1_MATURE",
+        "runtime_revision": "ARM_F_GEN1_MATURE",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "MATURE",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "industrial_hetero_120_v2",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": true,
+        "checks_passed": 36,
+        "checks_total": 36,
+        "model_invocations": 3,
+        "input_tokens": null,
+        "output_tokens": null,
+        "total_tokens": null,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.000246,
+        "cost_per_verified_outcome_usd": 7e-06,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 30,
+        "llm_cognitive_elisions": 33,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 36,
+        "ci_method": "EXACT_EMPIRICAL_36",
+        "notes": "Pure-prose 12-family pilot (zero Python hints in specs): 36/36, calls=3, cost=$0.000246."
+      },
+      "evidence_references": [
+        "heterogeneous_industrial/HETEROGENEOUS_V2_PROSE_PILOT36_RESULTS.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-LME24-arm_a_bm25_conv",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-24",
+        "task_id": "lme_corr_24",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "arm_a_bm25_conv",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 10,
+        "checks_total": 24,
+        "model_invocations": 24,
+        "input_tokens": 339161,
+        "output_tokens": null,
+        "total_tokens": 339161,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.05405,
+        "cost_per_verified_outcome_usd": 0.005405,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_MCNEMAR_24",
+        "notes": "LongMemEval-S 24-Q pooled (Part1 256tok + Part2 512tok): 10/24 (41.67%), McNemar p=0.2188."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR24_COMPLETE.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-LME24-arm_b_vmn212_xlmp",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-24",
+        "task_id": "lme_corr_24",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "EXERGYNET_GEN0",
+        "runtime_revision": "arm_b_vmn212_xlmp",
+        "xlmp_vmn_enabled": true,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 14,
+        "checks_total": 24,
+        "model_invocations": 24,
+        "input_tokens": 37020,
+        "output_tokens": null,
+        "total_tokens": 37020,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.008766,
+        "cost_per_verified_outcome_usd": 0.000626,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_MCNEMAR_24",
+        "notes": "LongMemEval-S 24-Q pooled (Part1 256tok + Part2 512tok): 14/24 (58.33%), McNemar p=0.2188."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR24_COMPLETE.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    },
+    {
+      "record_id": "REC-LME24-arm_c_oracle",
+      "benchmark_identity": {
+        "campaign_id": "EDT-BENCH-007-PCQ-INDUSTRY-ACTIVATION-001-A12",
+        "benchmark_family": "LONGMEMEVAL-S-CORR-24",
+        "task_id": "lme_corr_24",
+        "origin_class": "EXTERNAL_THIRD_PARTY",
+        "evaluation_tier": "DIAGNOSTIC_SUITE"
+      },
+      "model_identity": {
+        "model_id": "openai.gpt-oss-20b-1:0",
+        "provider": "aws-bedrock",
+        "underlying_weights_or_revision": "openai.gpt-oss-20b-1:0"
+      },
+      "execution_architecture": {
+        "arm_class": "NATIVE_REFERENCE",
+        "runtime_revision": "arm_c_oracle",
+        "xlmp_vmn_enabled": false,
+        "gen1_state": "DISABLED",
+        "context_native_enabled": false,
+        "organization_topology": "SINGLE_AGENT"
+      },
+      "experimental_conditions": {
+        "starting_state_sha256": "pilot24_questions",
+        "sandbox_isolation": "isolated_benchmark_harness",
+        "context_ceiling_tokens": null,
+        "hint_status": "ZERO_HINT",
+        "billing_instrument": "EXTERNAL_CASH"
+      },
+      "measured_outcomes": {
+        "compiled": true,
+        "passed": false,
+        "checks_passed": 10,
+        "checks_total": 24,
+        "model_invocations": 24,
+        "input_tokens": 142554,
+        "output_tokens": null,
+        "total_tokens": 142554,
+        "wall_clock_seconds": null,
+        "cost_usd": 0.024714,
+        "cost_per_verified_outcome_usd": 0.002471,
+        "patch_bytes": 0,
+        "patch_sha256": "NONE",
+        "physical_energy_joules": null,
+        "energy_evidence_class": "CLASS_4_UNOBSERVABLE",
+        "operator_construction_cost_usd": 0.0,
+        "operator_reuse_count": 0,
+        "llm_cognitive_elisions": 0,
+        "biological_interventions": 0,
+        "execution_integrity_status": "CLEAN_COMPLETION"
+      },
+      "statistical_uncertainty": {
+        "n_attempts": 24,
+        "ci_method": "EXACT_MCNEMAR_24",
+        "notes": "LongMemEval-S 24-Q pooled (Part1 256tok + Part2 512tok): 10/24 (41.67%), McNemar p=0.2188."
+      },
+      "evidence_references": [
+        "longmemeval_corr_pilot24/LONGMEMEVAL_CORR24_COMPLETE.json"
+      ],
+      "qualification_status": "MEASURED_CONFIRMATORY"
+    }
+  ]
+}
